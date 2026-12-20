@@ -937,11 +937,12 @@ function ageItems(category) {
   const limit = category === "counting" && plan.counting ? plan.counting : plan.limit;
   return items.slice(0, limit);
 }
-// Sultan: everything expanded at first glance. Every subgroup panel,
-// every bright category button and every card is visible on load,
-// age-wise (2-3 identification only, 3-5 everything). Nothing is
-// collapsed or hidden. Pressing a category button only gives it
-// stronger colouring and scrolls to its cards; cards never hide.
+// Sultan final: every subgroup and every bright category button is
+// visible at first glance, age-wise (2-3 identification only, 3-5
+// everything), so children see all buttons immediately. Cards open
+// only for the pressed category button, underneath it inside its
+// group box. Default: no category pressed, no cards. Pressing
+// another category switches cards; pressing the same one closes.
 let activeCategory = null;
 let openSubgroup = null;
 const CATEGORY_SUBGROUP = {};
@@ -978,32 +979,30 @@ function makeTile(category, name, pic, sound, index) {
   return button;
 }
 function renderCategoryCards() {
-  // All cards visible at first glance: every category in the subgroup
-  // renders its own labelled cards section under the category buttons,
-  // inside the same group box. Age plan decides which categories show.
-  const plan = agePlan();
+  // Cards only for the pressed category, under its buttons inside the
+  // same group box. No category pressed = no cards anywhere.
   document.querySelectorAll("#categories .category-cards-panel").forEach((panel) => {
+    const show = !!activeCategory &&
+      panel.dataset.cardsForSubgroup === CATEGORY_SUBGROUP[activeCategory];
     panel.innerHTML = "";
-    panel.hidden = false;
-    (SUBGROUP_CATS[panel.dataset.cardsForSubgroup] || []).forEach((category) => {
-      if (plan.cats && !plan.cats.includes(category)) return;
-      const section = document.createElement("div");
-      section.className = "category-cards-section";
-      section.dataset.cardsForCategory = category;
-      section.id = "cards-" + category;
-      const title = document.createElement("div");
-      title.className = "category-cards-title cat-c" + (CATEGORY_COLOUR[category] ?? 0);
-      title.dataset.catTitle = category;
-      title.textContent = UI_STRINGS[uiLang()].cats[category] || category;
-      section.appendChild(title);
-      const grid = document.createElement("div");
-      grid.className = "grid category-cards";
-      ageItems(category).forEach(([name, pic, sound], i) => {
-        grid.appendChild(makeTile(category, name, pic, sound, i));
-      });
-      section.appendChild(grid);
-      panel.appendChild(section);
+    panel.hidden = !show;
+    if (!show) return;
+    const section = document.createElement("div");
+    section.className = "category-cards-section";
+    section.dataset.cardsForCategory = activeCategory;
+    section.id = "cards-" + activeCategory;
+    const title = document.createElement("div");
+    title.className = "category-cards-title cat-c" + (CATEGORY_COLOUR[activeCategory] ?? 0);
+    title.dataset.catTitle = activeCategory;
+    title.textContent = UI_STRINGS[uiLang()].cats[activeCategory] || activeCategory;
+    section.appendChild(title);
+    const grid = document.createElement("div");
+    grid.className = "grid category-cards";
+    ageItems(activeCategory).forEach(([name, pic, sound], i) => {
+      grid.appendChild(makeTile(activeCategory, name, pic, sound, i));
     });
+    section.appendChild(grid);
+    panel.appendChild(section);
   });
 }
 function refreshCategories() {
@@ -1031,13 +1030,14 @@ function refreshCategories() {
     if (btn) {
       btn.classList.toggle("active", isActive);
       btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-      btn.setAttribute("aria-expanded", "true"); // its cards are always visible
+      btn.setAttribute("aria-expanded", isActive ? "true" : "false");
     }
   });
   renderCategoryCards();
 }
 function toggleSubgroup(id) {
-  // No collapsing: pressing a subgroup only colours it and scrolls to it.
+  // Buttons never hide: pressing a subgroup only colours it and
+  // scrolls to it. Cards stay as the pressed category left them.
   openSubgroup = id;
   refreshCategories();
   const section = document.querySelectorAll(
@@ -1046,14 +1046,16 @@ function toggleSubgroup(id) {
     section.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 function toggleCategory(category) {
-  // Cards are already visible; pressing colours the button strongly
-  // and scrolls to that category's cards. Nothing ever hides.
+  // Pressed button: strong colouring + its cards open underneath.
+  // Another button switches cards; same button again closes them.
   openSubgroup = CATEGORY_SUBGROUP[category];
-  activeCategory = category;
+  activeCategory = activeCategory === category ? null : category;
   refreshCategories();
-  const section = document.getElementById("cards-" + category);
-  if (section && section.scrollIntoView)
-    section.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (activeCategory) {
+    const section = document.getElementById("cards-" + category);
+    if (section && section.scrollIntoView)
+      section.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
 function applyAge() {
   const plan = agePlan();
@@ -1165,7 +1167,7 @@ CATEGORY_GROUPS.forEach((group) => {
     const panel = document.createElement("div");
     panel.className = "category-subgroup-panel";
     panel.id = "panel-" + sub.id;
-    panel.hidden = false; // expanded at first glance
+    panel.hidden = false; // all buttons visible at first glance
     const buttonsBox = document.createElement("div");
     buttonsBox.className = "category-buttons";
     sub.cats.forEach((category) => {
@@ -1178,7 +1180,7 @@ CATEGORY_GROUPS.forEach((group) => {
       btn.dataset.category = category;
       btn.dataset.categoryBtn = category;
       btn.setAttribute("aria-pressed", "false");
-      btn.setAttribute("aria-expanded", "true");
+      btn.setAttribute("aria-expanded", "false");
       btn.setAttribute("aria-controls", "cards-" + category);
       const title = document.createElement("span");
       title.dataset.catTitle = category;
@@ -1193,7 +1195,7 @@ CATEGORY_GROUPS.forEach((group) => {
     cardsPanel.id = "cards-" + sub.id;
     cardsPanel.className = "category-cards-panel";
     cardsPanel.dataset.cardsForSubgroup = sub.id;
-    cardsPanel.hidden = false; // all cards visible at first glance
+    cardsPanel.hidden = true; // cards only for pressed category
     panel.appendChild(cardsPanel);
     section.appendChild(panel);
     box.appendChild(section);
@@ -1211,11 +1213,11 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closePopup();
 });
 $("language").addEventListener("change", () => {
-  activeCategory = null; openSubgroup = null; // language change: all stays expanded
+  activeCategory = null; openSubgroup = null; // language change: buttons stay visible, cards close
   saveSettings(); applyLanguage(); loadVoices(); refreshCategories();
 });
 $("ageMode").addEventListener("change", () => {
-  activeCategory = null; openSubgroup = null; // age change: all stays expanded, age-wise
+  activeCategory = null; openSubgroup = null; // age change: buttons visible age-wise, cards close
   saveSettings(); applyAge();
   updateAgeLine();
 });
