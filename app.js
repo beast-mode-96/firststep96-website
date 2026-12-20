@@ -742,11 +742,11 @@ function applyLanguage() {
   set("lockBtn", t.lockAgain); set("installText", t.install); set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
-  document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
-    h.textContent = t.groups[h.dataset.groupTitle] || h.dataset.groupTitle; });
-  document.querySelectorAll("#categories [data-group-explain]").forEach((b) => {
+  document.querySelectorAll("#categories [data-cat-title]").forEach((h) => {
+    h.textContent = t.cats[h.dataset.catTitle] || h.dataset.catTitle; });
+  document.querySelectorAll("#categories [data-cat-explain]").forEach((b) => {
     b.textContent = "🔊";
-    b.setAttribute("aria-label", t.groups[b.dataset.groupExplain] || b.dataset.groupExplain); });
+    b.setAttribute("aria-label", t.cats[b.dataset.catExplain] || b.dataset.catExplain); });
   $("categories").setAttribute("aria-label", t.catsLabel);
   const popupClose = $("popupClose");
   if (popupClose) popupClose.setAttribute("aria-label", t.close);
@@ -942,18 +942,17 @@ function ageItems(category) {
   const limit = category === "counting" && plan.counting ? plan.counting : plan.limit;
   return items.slice(0, limit);
 }
-// Accordion menu (Sultan): menu break down, har group ki items us ke
-// neechay, phir doosra group. Only one subgroup open at a time; the
-// 🔊 explanation button is separate from the open/close toggle.
-// Sultan: no group stays open by default; children press a group
-// themselves and the pressed heading gets strong bright colouring.
-let openSubgroupId = null;
-function subgroupById(id) {
-  for (const group of CATEGORY_GROUPS)
-    for (const sub of group.subgroups || [])
-      if (sub.id === id) return sub;
-  return null;
-}
+// Category buttons only (Sultan final): no main group headings and no
+// subgroup headings in the menu. Just bright category buttons in one
+// box; nothing is open by default, the child presses a button and its
+// cards appear below the buttons. The pressed button gets a stronger
+// colour highlight so the child knows where they are.
+let activeCategory = null;
+// Each category reuses its subgroup explanation clip for the 🔊 button.
+const CATEGORY_EXPLAIN = {};
+CATEGORY_GROUPS.forEach((g) => (g.subgroups || []).forEach((sub) =>
+  sub.cats.forEach((c) => { CATEGORY_EXPLAIN[c] = sub.id; })));
+const ALL_CATEGORIES = CATEGORY_GROUPS.flatMap((g) => g.cats);
 function makeTile(category, name, pic, sound, index) {
   const button = document.createElement("button");
   button.type = "button";
@@ -980,71 +979,44 @@ function makeTile(category, name, pic, sound, index) {
   });
   return button;
 }
-// No category menu (Sultan): opening a subgroup shows its item cards
-// directly underneath that subgroup, then the next subgroup follows.
-function renderOpenSubgroupCards() {
-  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
-    const panel = sub.querySelector(".category-subgroup-panel");
-    if (!panel) return;
-    panel.innerHTML = "";
-    if (sub.hidden || sub.dataset.group !== openSubgroupId) return;
-    const plan = agePlan();
-    const def = subgroupById(sub.dataset.group);
-    if (!def) return;
-    const grid = document.createElement("div");
-    grid.className = "grid subgroup-cards";
-    let index = 0;
-    def.cats
-      .filter((category) => !plan.cats || plan.cats.includes(category))
-      .forEach((category) => {
-        ageItems(category).forEach(([name, pic, sound]) => {
-          grid.appendChild(makeTile(category, name, pic, sound, index++));
-        });
-      });
-    panel.appendChild(grid);
+function renderCategoryCards() {
+  const panel = document.getElementById("categoryCards");
+  if (!panel) return;
+  panel.innerHTML = "";
+  panel.hidden = !activeCategory;
+  if (!activeCategory) return;
+  const grid = document.createElement("div");
+  grid.className = "grid category-cards";
+  ageItems(activeCategory).forEach(([name, pic, sound], i) => {
+    grid.appendChild(makeTile(activeCategory, name, pic, sound, i));
   });
+  panel.appendChild(grid);
 }
-function refreshAccordion() {
-  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
-    const isOpen = !sub.hidden && sub.dataset.group === openSubgroupId;
-    sub.classList.toggle("open", isOpen);
-    sub.classList.toggle("active", isOpen);
-    const panel = sub.querySelector(".category-subgroup-panel");
-    if (panel) panel.hidden = !isOpen;
-    const toggle = sub.querySelector("[data-accordion-toggle]");
-    if (toggle) {
-      toggle.classList.toggle("active", isOpen);
-      toggle.setAttribute("aria-pressed", isOpen ? "true" : "false");
-      toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      const chevron = toggle.querySelector(".accordion-chevron");
-      if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
+function refreshCategories() {
+  document.querySelectorAll("#categories .category-item").forEach((item) => {
+    const isActive = !item.hidden && item.dataset.category === activeCategory;
+    item.classList.toggle("active", isActive);
+    const btn = item.querySelector("[data-category-btn]");
+    if (btn) {
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+      btn.setAttribute("aria-expanded", isActive ? "true" : "false");
     }
   });
-  renderOpenSubgroupCards();
+  renderCategoryCards();
 }
-function toggleSubgroup(id) {
-  openSubgroupId = openSubgroupId === id ? null : id;
-  refreshAccordion();
+function toggleCategory(category) {
+  activeCategory = activeCategory === category ? null : category;
+  refreshCategories();
 }
 function applyAge() {
   const plan = agePlan();
-  // Hide a whole group/subgroup when none of its categories are allowed
-  // for this age, so no empty heading is left on screen.
-  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
-    const def = subgroupById(sub.dataset.group);
-    sub.hidden = !def || !def.cats.some(
-      (category) => !plan.cats || plan.cats.includes(category));
+  document.querySelectorAll("#categories .category-item").forEach((item) => {
+    item.hidden = !!plan.cats && !plan.cats.includes(item.dataset.category);
   });
-  document.querySelectorAll("#categories .category-group").forEach((group) => {
-    const subs = group.querySelectorAll(".category-subgroup");
-    group.hidden = Array.from(subs).every((sub) => sub.hidden);
-  });
-  const visibleSubs = Array.from(
-    document.querySelectorAll("#categories .category-subgroup")).filter((sub) => !sub.hidden);
-  // Never auto-open a group: if the open one is hidden by age, close all.
-  if (!visibleSubs.some((sub) => sub.dataset.group === openSubgroupId))
-    openSubgroupId = null;
-  refreshAccordion();
+  if (activeCategory && plan.cats && !plan.cats.includes(activeCategory))
+    activeCategory = null;
+  refreshCategories();
 }
 
 function openPopup(category, name, pic, label) {
@@ -1072,73 +1044,44 @@ function closePopup() {
   renderPraise();
 }
 
-CATEGORY_GROUPS.forEach((group) => {
-  const section = document.createElement("section");
-  section.className = "category-group";
-  section.dataset.group = group.id;
-  // Main group row: title + separate 🔊 explanation button.
-  const header = document.createElement("div");
-  header.className = "category-group-header";
-  const heading = document.createElement("span");
-  heading.className = "category-group-heading";
-  heading.dataset.groupTitle = group.id;
-  heading.textContent = UI_STRINGS[uiLang()].groups[group.id] || group.id;
-  const groupSound = document.createElement("button");
-  groupSound.type = "button";
-  groupSound.className = "group-sound-btn";
-  groupSound.dataset.groupExplain = group.id;
-  groupSound.textContent = "🔊";
-  groupSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[group.id] || group.id);
-  groupSound.addEventListener("click", () => speakGroup(group.id));
-  header.appendChild(heading);
-  header.appendChild(groupSound);
-  section.appendChild(header);
-  if (group.subgroups) {
-    // Accordion subgroups inside the one box: heading row first, its
-    // item cards directly underneath when open, then next subgroup.
-    group.subgroups.forEach((sub) => {
-      const subSection = document.createElement("section");
-      subSection.className = "category-subgroup";
-      subSection.dataset.group = sub.id;
-      const subHeader = document.createElement("div");
-      subHeader.className = "category-subgroup-header";
-      const subHeading = document.createElement("button");
-      subHeading.type = "button";
-      subHeading.className = "category-subgroup-heading";
-      subHeading.dataset.group = sub.id;
-      subHeading.dataset.accordionToggle = sub.id;
-      subHeading.setAttribute("aria-expanded", "false");
-      subHeading.setAttribute("aria-controls", "panel-" + sub.id);
-      const subTitle = document.createElement("span");
-      subTitle.dataset.groupTitle = sub.id;
-      subTitle.textContent = UI_STRINGS[uiLang()].groups[sub.id] || sub.id;
-      const chevron = document.createElement("span");
-      chevron.className = "accordion-chevron";
-      chevron.setAttribute("aria-hidden", "true");
-      chevron.textContent = "▸";
-      subHeading.appendChild(subTitle);
-      subHeading.appendChild(chevron);
-      subHeading.addEventListener("click", () => toggleSubgroup(sub.id));
-      const subSound = document.createElement("button");
-      subSound.type = "button";
-      subSound.className = "group-sound-btn";
-      subSound.dataset.groupExplain = sub.id;
-      subSound.textContent = "🔊";
-      subSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[sub.id] || sub.id);
-      subSound.addEventListener("click", () => speakGroup(sub.id));
-      subHeader.appendChild(subHeading);
-      subHeader.appendChild(subSound);
-      const panel = document.createElement("div");
-      panel.className = "category-subgroup-panel";
-      panel.id = "panel-" + sub.id;
-      panel.hidden = true;
-      subSection.appendChild(subHeader);
-      subSection.appendChild(panel);
-      section.appendChild(subSection);
-    });
-  }
-  $("categories").appendChild(section);
+// One box of bright category buttons, two per row, each with a small
+// 🔊 beside it that explains why this category exists.
+const buttonsBox = document.createElement("div");
+buttonsBox.className = "category-buttons";
+ALL_CATEGORIES.forEach((category, index) => {
+  const item = document.createElement("div");
+  item.className = "category-item";
+  item.dataset.category = category;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "category-btn cat-c" + (index % 6);
+  btn.dataset.category = category;
+  btn.dataset.categoryBtn = category;
+  btn.setAttribute("aria-pressed", "false");
+  btn.setAttribute("aria-expanded", "false");
+  btn.setAttribute("aria-controls", "categoryCards");
+  const title = document.createElement("span");
+  title.dataset.catTitle = category;
+  title.textContent = UI_STRINGS[uiLang()].cats[category] || category;
+  btn.appendChild(title);
+  btn.addEventListener("click", () => toggleCategory(category));
+  const sound = document.createElement("button");
+  sound.type = "button";
+  sound.className = "group-sound-btn cat-sound-btn";
+  sound.dataset.catExplain = category;
+  sound.textContent = "🔊";
+  sound.setAttribute("aria-label", UI_STRINGS[uiLang()].cats[category] || category);
+  sound.addEventListener("click", () => speakGroup(CATEGORY_EXPLAIN[category]));
+  item.appendChild(btn);
+  item.appendChild(sound);
+  buttonsBox.appendChild(item);
 });
+$("categories").appendChild(buttonsBox);
+const cardsPanel = document.createElement("div");
+cardsPanel.id = "categoryCards";
+cardsPanel.className = "category-cards-panel";
+cardsPanel.hidden = true;
+$("categories").appendChild(cardsPanel);
 
 $("popupClose").addEventListener("click", closePopup);
 $("photoPopup").addEventListener("click", (event) => {
@@ -1161,11 +1104,11 @@ $("unlockBtn").addEventListener("click", () => {
 $("lockBtn").addEventListener("click", () => { $("parentPanel").hidden = true; });
 
 $("language").addEventListener("change", () => {
-  openSubgroupId = null; // language change: all groups closed again
-  saveSettings(); applyLanguage(); loadVoices(); refreshAccordion();
+  activeCategory = null; // language change: no category open again
+  saveSettings(); applyLanguage(); loadVoices(); refreshCategories();
 });
 $("ageMode").addEventListener("change", () => {
-  openSubgroupId = null; // age change: all groups closed again
+  activeCategory = null; // age change: no category open again
   saveSettings(); applyAge();
   updateAgeLine();
 });
