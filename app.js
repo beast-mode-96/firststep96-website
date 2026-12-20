@@ -1229,6 +1229,8 @@ $("ageMode").addEventListener("change", () => {
   updateAgeLine();
 });
 if (window.FIRSTSTEP_ICONS) {
+  const brandLogo = $("brandLogo");
+  if (brandLogo && window.FIRSTSTEP_ICONS["icon-192.png"]) brandLogo.src = window.FIRSTSTEP_ICONS["icon-192.png"];
   document.querySelectorAll('link[rel="apple-touch-icon"],link[rel="icon"]').forEach((l) => {
     const f = l.getAttribute("href"); if (window.FIRSTSTEP_ICONS[f]) l.href = window.FIRSTSTEP_ICONS[f];
   });
