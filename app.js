@@ -683,7 +683,7 @@ function celebrate(tile) {
 const UI_STRINGS = {
  en:{dir:"ltr",ages:"Ages 1 to 5",heading:"Tap, click and learn!",
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
-  language:"Language",age:"Age mode",years:"years",parent:"Parent lock",
+  language:"Language",age:"Age",years:"years",parent:"Parent lock",
   parentText:"Settings stay locked for children.",unlock:"Parent unlock",
   panel:"Parent area: language and learning choices are controlled by parents.",
   lockAgain:"Lock again",close:"Close",install:"Install FirstStep96 as an app (free, works offline):\n• Android / Chrome / Edge: tap the Install app button below, or browser menu → Install app / Add to Home Screen.\n• iPhone Safari: tap Share, then Add to Home Screen.\n• Desktop Chrome / Edge: click the install icon in the address bar, or menu → Install FirstStep96.",installBtn:"Install app",installed:"FirstStep96 is installed on this device.",footer:"No ads. Prototype only.",credits:"Photo credits",
@@ -692,7 +692,7 @@ const UI_STRINGS = {
   ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۱ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
-  language:"زبان",age:"عمر کا درجہ",years:"سال",parent:"والدین کا تالا",
+  language:"زبان",age:"عمر",years:"سال",parent:"والدین کا تالا",
   parentText:"ترتیبات بچوں کے لیے بند رہتی ہیں۔",unlock:"والدین کھولیں",
   panel:"والدین کا حصہ: زبان اور سیکھنے کے انتخاب والدین کے پاس ہیں۔",
   lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"FirstStep96 کو ایپ کی طرح لگائیں (مفت، آف لائن چلے گا):\n• اینڈرائیڈ / کروم / ایج: نیچے ایپ لگائیں والا بٹن دبائیں، یا براؤزر مینو سے ایپ لگائیں / ہوم اسکرین پر شامل کریں۔\n• آئی فون سفاری: شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔\n• کمپیوٹر کروم / ایج: ایڈریس بار میں انسٹال کا نشان دبائیں، یا مینو سے FirstStep96 لگائیں۔",installBtn:"ایپ لگائیں",installed:"FirstStep96 اس ڈیوائس پر لگ چکا ہے۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",
@@ -701,7 +701,7 @@ const UI_STRINGS = {
   ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
  ar:{dir:"rtl",ages:"من عمر ١ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
-  language:"اللغة",age:"الفئة العمرية",years:"سنوات",parent:"قفل الوالدين",
+  language:"اللغة",age:"العمر",years:"سنوات",parent:"قفل الوالدين",
   parentText:"الإعدادات تبقى مقفلة للأطفال.",unlock:"فتح للوالدين",
   panel:"منطقة الوالدين: اختيار اللغة والتعلم بيد الوالدين.",
   lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"ثبّت FirstStep96 كتطبيق (مجاني، يعمل دون إنترنت):\n• أندرويد / كروم / إيدج: اضغط زر تثبيت التطبيق بالأسفل، أو من قائمة المتصفح اختر تثبيت التطبيق / إضافة إلى الشاشة الرئيسية.\n• آيفون سفاري: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.\n• كمبيوتر كروم / إيدج: اضغط أيقونة التثبيت في شريط العنوان، أو من القائمة اختر تثبيت FirstStep96.",installBtn:"تثبيت التطبيق",installed:"تم تثبيت FirstStep96 على هذا الجهاز.",footer:"لا إعلانات.",credits:"مصادر الصور",
@@ -721,11 +721,14 @@ function applyLanguage() {
   set("unlockBtn", t.unlock); set("parentPanelText", t.panel);
   set("lockBtn", t.lockAgain); set("installText", t.install); set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
-    o.textContent = o.value + " " + t.years; });
+    o.textContent = o.value; });
   document.querySelectorAll("#categories button[data-category]").forEach((b) => {
     b.textContent = t.cats[b.dataset.category] || b.dataset.category; });
-  document.querySelectorAll("#categories .category-group-heading, #categories .category-subgroup-heading").forEach((h) => {
-    h.textContent = "🔊 " + (t.groups[h.dataset.group] || h.dataset.group); });
+  document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
+    h.textContent = t.groups[h.dataset.groupTitle] || h.dataset.groupTitle; });
+  document.querySelectorAll("#categories [data-group-explain]").forEach((b) => {
+    b.textContent = "🔊";
+    b.setAttribute("aria-label", t.groups[b.dataset.groupExplain] || b.dataset.groupExplain); });
   $("categories").setAttribute("aria-label", t.catsLabel);
   loadAudioPack(lang);
 }
@@ -796,7 +799,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=11";
+    script.src = "audio-" + lang + ".js?v=12";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -924,6 +927,28 @@ function ageItems(category) {
   const limit = category === "counting" && plan.counting ? plan.counting : plan.limit;
   return items.slice(0, limit);
 }
+// Accordion menu (Sultan): menu break down, har group ki items us ke
+// neechay, phir doosra group. Only one subgroup open at a time; the
+// 🔊 explanation button is separate from the open/close toggle.
+let openSubgroupId = "animalsNature";
+function refreshAccordion() {
+  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
+    const isOpen = !sub.hidden && sub.dataset.group === openSubgroupId;
+    sub.classList.toggle("open", isOpen);
+    const panel = sub.querySelector(".category-subgroup-panel");
+    if (panel) panel.hidden = !isOpen;
+    const toggle = sub.querySelector("[data-accordion-toggle]");
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      const chevron = toggle.querySelector(".accordion-chevron");
+      if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
+    }
+  });
+}
+function toggleSubgroup(id) {
+  openSubgroupId = openSubgroupId === id ? null : id;
+  refreshAccordion();
+}
 function applyAge() {
   const plan = agePlan();
   document.querySelectorAll("#categories button[data-category]").forEach((b) => {
@@ -939,6 +964,11 @@ function applyAge() {
     const buttons = group.querySelectorAll("button[data-category]");
     group.hidden = Array.from(buttons).every((b) => b.hidden);
   });
+  const visibleSubs = Array.from(
+    document.querySelectorAll("#categories .category-subgroup")).filter((sub) => !sub.hidden);
+  if (!visibleSubs.some((sub) => sub.dataset.group === openSubgroupId))
+    openSubgroupId = visibleSubs.length ? visibleSubs[0].dataset.group : null;
+  refreshAccordion();
   if (plan.cats && !plan.cats.includes(currentCategory)) currentCategory = "animals";
   document.querySelectorAll("#categories button[data-category]").forEach((b) =>
     b.classList.toggle("active", b.dataset.category === currentCategory));
@@ -1004,14 +1034,23 @@ CATEGORY_GROUPS.forEach((group) => {
   const section = document.createElement("section");
   section.className = "category-group";
   section.dataset.group = group.id;
-  const heading = document.createElement("button");
-  heading.type = "button";
+  // Main group row: title + separate 🔊 explanation button.
+  const header = document.createElement("div");
+  header.className = "category-group-header";
+  const heading = document.createElement("span");
   heading.className = "category-group-heading";
-  heading.dataset.group = group.id;
-  heading.dataset.groupExplain = group.id;
-  heading.textContent = "🔊 " + (UI_STRINGS[uiLang()].groups[group.id] || group.id);
-  heading.addEventListener("click", () => speakGroup(group.id));
-  section.appendChild(heading);
+  heading.dataset.groupTitle = group.id;
+  heading.textContent = UI_STRINGS[uiLang()].groups[group.id] || group.id;
+  const groupSound = document.createElement("button");
+  groupSound.type = "button";
+  groupSound.className = "group-sound-btn";
+  groupSound.dataset.groupExplain = group.id;
+  groupSound.textContent = "🔊";
+  groupSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[group.id] || group.id);
+  groupSound.addEventListener("click", () => speakGroup(group.id));
+  header.appendChild(heading);
+  header.appendChild(groupSound);
+  section.appendChild(header);
   const makeButtons = (cats) => {
     const buttons = document.createElement("div");
     buttons.className = "category-buttons";
@@ -1030,21 +1069,47 @@ CATEGORY_GROUPS.forEach((group) => {
     return buttons;
   };
   if (group.subgroups) {
-    // Every area grouped (Sultan): subgroup headings inside the one box,
-    // each with its own heading inside the one buttons box.
+    // Accordion subgroups inside the one box: heading row first, its
+    // category buttons directly underneath when open, then next group.
     group.subgroups.forEach((sub) => {
       const subSection = document.createElement("section");
       subSection.className = "category-subgroup";
       subSection.dataset.group = sub.id;
+      const subHeader = document.createElement("div");
+      subHeader.className = "category-subgroup-header";
       const subHeading = document.createElement("button");
       subHeading.type = "button";
       subHeading.className = "category-subgroup-heading";
       subHeading.dataset.group = sub.id;
-      subHeading.dataset.groupExplain = sub.id;
-      subHeading.textContent = "🔊 " + (UI_STRINGS[uiLang()].groups[sub.id] || sub.id);
-      subHeading.addEventListener("click", () => speakGroup(sub.id));
-      subSection.appendChild(subHeading);
-      subSection.appendChild(makeButtons(sub.cats));
+      subHeading.dataset.accordionToggle = sub.id;
+      subHeading.setAttribute("aria-expanded", "false");
+      subHeading.setAttribute("aria-controls", "panel-" + sub.id);
+      const subTitle = document.createElement("span");
+      subTitle.dataset.groupTitle = sub.id;
+      subTitle.textContent = UI_STRINGS[uiLang()].groups[sub.id] || sub.id;
+      const chevron = document.createElement("span");
+      chevron.className = "accordion-chevron";
+      chevron.setAttribute("aria-hidden", "true");
+      chevron.textContent = "▸";
+      subHeading.appendChild(subTitle);
+      subHeading.appendChild(chevron);
+      subHeading.addEventListener("click", () => toggleSubgroup(sub.id));
+      const subSound = document.createElement("button");
+      subSound.type = "button";
+      subSound.className = "group-sound-btn";
+      subSound.dataset.groupExplain = sub.id;
+      subSound.textContent = "🔊";
+      subSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[sub.id] || sub.id);
+      subSound.addEventListener("click", () => speakGroup(sub.id));
+      subHeader.appendChild(subHeading);
+      subHeader.appendChild(subSound);
+      const panel = document.createElement("div");
+      panel.className = "category-subgroup-panel";
+      panel.id = "panel-" + sub.id;
+      panel.hidden = true;
+      panel.appendChild(makeButtons(sub.cats));
+      subSection.appendChild(subHeader);
+      subSection.appendChild(panel);
       section.appendChild(subSection);
     });
   } else {
@@ -1121,7 +1186,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=11").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=12").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
