@@ -1,8 +1,8 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 
-// Pictures are inline SVG code only. No photo, PNG or JPG assets and no
-// emoji-as-picture. The pack is cached once by sw.js for offline play.
+// Real WebP photo pack for recognition categories (photos/*.webp, cached
+// once for offline play). Abstract categories keep clear SVG/text tiles.
 const data = {
     animals: [["Cat", "cat", "Meow"], ["Dog", "dog", "Woof"], ["Lion", "lion", "Roar"], ["Elephant", "elephant", "Trumpet"], ["Horse", "horse", "Neigh"], ["Cow", "cow", "Moo"], ["Monkey", "monkey", "Chatter"], ["Rabbit", "rabbit", "Hop hop"],["Bear", "bear"],["Tiger", "tiger"],["Zebra", "zebra"],["Giraffe", "giraffe"],["Kangaroo", "kangaroo"],["Penguin", "penguin"],["Owl", "owl"],["Fish", "fish"],["Butterfly", "butterfly"],["Frog", "frog"],["Duck", "duck"],["Goat", "goat"],["Sheep", "sheep"]],
     fruits: [["Apple", "apple"], ["Banana", "banana"], ["Mango", "mango"], ["Orange", "orange"], ["Grapes", "grapes"], ["Strawberry", "strawberry"], ["Pineapple", "pineapple"], ["Watermelon", "watermelon"],["Pear", "pear"],["Peach", "peach"],["Plum", "plum"],["Lemon", "lemon"],["Kiwi", "kiwi"],["Cherry", "cherry"],["Coconut", "coconut"],["Dates", "dates"]],
@@ -710,26 +710,48 @@ function speakText(text, lang) {
   speechSynthesis.speak(utterance);
 }
 function speakItem(category, name, sound) {
+  // Sultan lock: click speaks ONLY the localized name. No animal sound
+  // (no Meow/Woof/Roar), no praise spoken, no English fallback pretending.
   const selected = $("language").value;
   const lang = category === "abc" ? "en" : category === "urdu" ? "ur" :
     category === "arabic" ? "ar" : selected;
   const local = localizedName(category, name, lang);
-  const localSound = sound && lang !== "en" && LOCAL_SOUNDS[name]
-    ? LOCAL_SOUNDS[name][lang === "ur" ? 0 : 1] : sound;
   $("spoken").textContent = local;
   loadVoices();
-  if (lang !== "en" && phoneVoices.length && !pickVoice(lang)) {
-    // No Urdu/Arabic voice on this phone: say so and use English fallback.
-    updateVoiceNote();
-    speakText(sound ? name + ". " + sound : name, "en");
+  if (lang !== "en" && !pickVoice(lang)) {
+    // Voices may still be loading (voiceschanged). Retry once, then show
+    // the parent note and stay silent instead of speaking English.
+    setTimeout(() => {
+      loadVoices();
+      if (pickVoice(lang)) { speakText(local, lang); return; }
+      updateVoiceNote();
+      const note = $("voiceNote");
+      if (note) {
+        const label = lang === "ur" ? "Urdu" : "Arabic";
+        note.hidden = false;
+        note.textContent = "Parent note: this phone has no " + label +
+          " voice installed, so " + label + " cannot speak yet. Install the " +
+          label + " voice in phone text-to-speech settings.";
+      }
+    }, 700);
     return;
   }
-  speakText(localSound ? local + ". " + localSound : local, lang);
+  speakText(local, lang);
 }
 if ("speechSynthesis" in window && speechSynthesis.addEventListener) {
   speechSynthesis.addEventListener("voiceschanged", loadVoices);
 }
 
+const PHOTO_SET = new Set(window.FIRSTSTEP_PHOTOS || []);
+function photoSlug(text) {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+function photoPicture(category, name) {
+  const file = photoSlug(category) + "-" + photoSlug(name) + ".webp";
+  if (!PHOTO_SET.has(file)) return "";
+  return '<img class="photo" src="photos/' + file + '" alt="' + name +
+    '" width="256" height="256" loading="lazy" decoding="async">';
+}
 let currentCategory = "animals";
 function show(category) {
   currentCategory = category;
@@ -743,7 +765,7 @@ function show(category) {
       category === "urdu" ? "ur" : category === "arabic" ? "ar" : $("language").value);
     button.setAttribute("aria-label", label);
     // Native button + click: works with mouse click, touch tap and keyboard.
-    button.innerHTML = svgPicture(category, name, pic);
+    button.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
     button.append(document.createTextNode(label === "Orange colour" ? "Orange" : label));
     button.addEventListener("click", () => {
       celebrate(button);
