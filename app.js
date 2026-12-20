@@ -766,7 +766,15 @@ function show(category) {
     button.setAttribute("aria-label", label);
     // Native button + click: works with mouse click, touch tap and keyboard.
     button.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
-    button.append(document.createTextNode(label === "Orange colour" ? "Orange" : label));
+    const labelText = label === "Orange colour" ? "Orange" : label;
+    button.append(document.createTextNode(labelText));
+    const img = button.querySelector("img.photo");
+    if (img) img.addEventListener("error", () => {
+      // Photo not uploaded yet / offline first load: clear SVG fallback,
+      // never a broken-image icon for the child.
+      button.innerHTML = svgPicture(category, name, pic);
+      button.append(document.createTextNode(labelText));
+    });
     button.addEventListener("click", () => {
       celebrate(button);
       speakItem(category, name, sound);
