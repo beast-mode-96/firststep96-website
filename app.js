@@ -737,8 +737,6 @@ function applyLanguage() {
   set("lockBtn", t.lockAgain); set("installText", t.install); set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
-  document.querySelectorAll("#categories button[data-category]").forEach((b) => {
-    b.textContent = t.cats[b.dataset.category] || b.dataset.category; });
   document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
     h.textContent = t.groups[h.dataset.groupTitle] || h.dataset.groupTitle; });
   document.querySelectorAll("#categories [data-group-explain]").forEach((b) => {
@@ -813,7 +811,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=14";
+    script.src = "audio-" + lang + ".js?v=15";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -882,7 +880,7 @@ function photoSlug(text) {
 function photoPicture(category, name) {
   const file = photoSlug(category) + "-" + photoSlug(name) + ".webp";
   // Prefer the embedded data URI (live website), then the bundled
-  // photos/ file (Android app / local), then SVG fallback in show().
+  // photos/ file (Android app / local), then SVG fallback in makeTile().
   const src = PHOTO_DATA[file] || (PHOTO_SET.has(file) ? "photos/" + file : "");
   if (!src) return "";
   const alt = localizedName(category, name, $("language").value);
@@ -907,7 +905,7 @@ function speakGroup(id) {
     speakWithPhoneVoice("group", id, lang, text);
   });
 }
-// Category button groups with headings, shown age-wise (Sultan):
+// Groups and subgroups only, no category menu (Sultan):
 // age 2-3 sees only the identification group; age 3-5 sees every group.
 const CATEGORY_GROUPS = [
   { id: "identification", cats: ["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"], subgroups: [
@@ -943,6 +941,62 @@ function ageItems(category) {
 // neechay, phir doosra group. Only one subgroup open at a time; the
 // 🔊 explanation button is separate from the open/close toggle.
 let openSubgroupId = "animalsNature";
+function subgroupById(id) {
+  for (const group of CATEGORY_GROUPS)
+    for (const sub of group.subgroups || [])
+      if (sub.id === id) return sub;
+  return null;
+}
+function makeTile(category, name, pic, sound, index) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "tile tile-c" + (index % 6);
+  button.dataset.itemCategory = category;
+  const label = localizedName(category, name,
+    category === "urdu" ? "ur" : category === "arabic" ? "ar" : $("language").value);
+  button.setAttribute("aria-label", label);
+  // Native button + click: works with mouse click, touch tap and keyboard.
+  button.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
+  const labelText = label === "Orange colour" ? "Orange" : label;
+  button.append(document.createTextNode(labelText));
+  const img = button.querySelector("img.photo");
+  if (img) img.addEventListener("error", () => {
+    // Photo not uploaded yet / offline first load: clear SVG fallback,
+    // never a broken-image icon for the child.
+    button.innerHTML = svgPicture(category, name, pic);
+    button.append(document.createTextNode(labelText));
+  });
+  button.addEventListener("click", () => {
+    celebrate(button);
+    openPopup(category, name, pic, labelText);
+    speakItem(category, name, sound);
+  });
+  return button;
+}
+// No category menu (Sultan): opening a subgroup shows its item cards
+// directly underneath that subgroup, then the next subgroup follows.
+function renderOpenSubgroupCards() {
+  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
+    const panel = sub.querySelector(".category-subgroup-panel");
+    if (!panel) return;
+    panel.innerHTML = "";
+    if (sub.hidden || sub.dataset.group !== openSubgroupId) return;
+    const plan = agePlan();
+    const def = subgroupById(sub.dataset.group);
+    if (!def) return;
+    const grid = document.createElement("div");
+    grid.className = "grid subgroup-cards";
+    let index = 0;
+    def.cats
+      .filter((category) => !plan.cats || plan.cats.includes(category))
+      .forEach((category) => {
+        ageItems(category).forEach(([name, pic, sound]) => {
+          grid.appendChild(makeTile(category, name, pic, sound, index++));
+        });
+      });
+    panel.appendChild(grid);
+  });
+}
 function refreshAccordion() {
   document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
     const isOpen = !sub.hidden && sub.dataset.group === openSubgroupId;
@@ -956,6 +1010,7 @@ function refreshAccordion() {
       if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
     }
   });
+  renderOpenSubgroupCards();
 }
 function toggleSubgroup(id) {
   openSubgroupId = openSubgroupId === id ? null : id;
@@ -963,68 +1018,23 @@ function toggleSubgroup(id) {
 }
 function applyAge() {
   const plan = agePlan();
-  document.querySelectorAll("#categories button[data-category]").forEach((b) => {
-    b.hidden = !!(plan.cats && !plan.cats.includes(b.dataset.category));
-  });
-  // Hide a whole group (heading + buttons) when none of its categories
-  // are allowed for this age, so no empty heading is left on screen.
+  // Hide a whole group/subgroup when none of its categories are allowed
+  // for this age, so no empty heading is left on screen.
   document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
-    const buttons = sub.querySelectorAll("button[data-category]");
-    sub.hidden = Array.from(buttons).every((b) => b.hidden);
+    const def = subgroupById(sub.dataset.group);
+    sub.hidden = !def || !def.cats.some(
+      (category) => !plan.cats || plan.cats.includes(category));
   });
   document.querySelectorAll("#categories .category-group").forEach((group) => {
-    const buttons = group.querySelectorAll("button[data-category]");
-    group.hidden = Array.from(buttons).every((b) => b.hidden);
+    const subs = group.querySelectorAll(".category-subgroup");
+    group.hidden = Array.from(subs).every((sub) => sub.hidden);
   });
   const visibleSubs = Array.from(
     document.querySelectorAll("#categories .category-subgroup")).filter((sub) => !sub.hidden);
   if (!visibleSubs.some((sub) => sub.dataset.group === openSubgroupId))
     openSubgroupId = visibleSubs.length ? visibleSubs[0].dataset.group : null;
   refreshAccordion();
-  if (plan.cats && !plan.cats.includes(currentCategory)) currentCategory = "animals";
-  document.querySelectorAll("#categories button[data-category]").forEach((b) =>
-    b.classList.toggle("active", b.dataset.category === currentCategory));
 }
-
-let currentCategory = "animals";
-function scrollToCards() {
-  const cards = $("cards");
-  if (!cards || typeof cards.scrollIntoView !== "function") return;
-  const reduced = window.matchMedia &&
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  cards.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
-}
-function show(category) {
-  currentCategory = category;
-  const box = $("cards");
-  box.innerHTML = "";
-  ageItems(category).forEach(([name, pic, sound], index) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "tile tile-c" + (index % 6);
-    const label = localizedName(category, name,
-      category === "urdu" ? "ur" : category === "arabic" ? "ar" : $("language").value);
-    button.setAttribute("aria-label", label);
-    // Native button + click: works with mouse click, touch tap and keyboard.
-    button.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
-    const labelText = label === "Orange colour" ? "Orange" : label;
-    button.append(document.createTextNode(labelText));
-    const img = button.querySelector("img.photo");
-    if (img) img.addEventListener("error", () => {
-      // Photo not uploaded yet / offline first load: clear SVG fallback,
-      // never a broken-image icon for the child.
-      button.innerHTML = svgPicture(category, name, pic);
-      button.append(document.createTextNode(labelText));
-    });
-    button.addEventListener("click", () => {
-      celebrate(button);
-      openPopup(category, name, pic, labelText);
-      speakItem(category, name, sound);
-    });
-    box.appendChild(button);
-  });
-}
-
 
 function openPopup(category, name, pic, label) {
   const popup = $("photoPopup");
@@ -1072,27 +1082,9 @@ CATEGORY_GROUPS.forEach((group) => {
   header.appendChild(heading);
   header.appendChild(groupSound);
   section.appendChild(header);
-  const makeButtons = (cats) => {
-    const buttons = document.createElement("div");
-    buttons.className = "category-buttons";
-    cats.forEach((category) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.dataset.category = category;
-      button.textContent = UI_STRINGS[uiLang()].cats[category] || category;
-      button.addEventListener("click", () => {
-        document.querySelectorAll("#categories button[data-category]").forEach((b) => b.classList.remove("active"));
-        button.classList.add("active");
-        show(category);
-        scrollToCards();
-      });
-      buttons.appendChild(button);
-    });
-    return buttons;
-  };
   if (group.subgroups) {
     // Accordion subgroups inside the one box: heading row first, its
-    // category buttons directly underneath when open, then next group.
+    // item cards directly underneath when open, then next subgroup.
     group.subgroups.forEach((sub) => {
       const subSection = document.createElement("section");
       subSection.className = "category-subgroup";
@@ -1129,13 +1121,10 @@ CATEGORY_GROUPS.forEach((group) => {
       panel.className = "category-subgroup-panel";
       panel.id = "panel-" + sub.id;
       panel.hidden = true;
-      panel.appendChild(makeButtons(sub.cats));
       subSection.appendChild(subHeader);
       subSection.appendChild(panel);
       section.appendChild(subSection);
     });
-  } else {
-    section.appendChild(makeButtons(group.cats));
   }
   $("categories").appendChild(section);
 });
@@ -1161,10 +1150,10 @@ $("unlockBtn").addEventListener("click", () => {
 $("lockBtn").addEventListener("click", () => { $("parentPanel").hidden = true; });
 
 $("language").addEventListener("change", () => {
-  saveSettings(); applyLanguage(); loadVoices(); show(currentCategory);
+  saveSettings(); applyLanguage(); loadVoices(); refreshAccordion();
 });
 $("ageMode").addEventListener("change", () => {
-  saveSettings(); applyAge(); show(currentCategory);
+  saveSettings(); applyAge();
   updateAgeLine();
 });
 if (window.FIRSTSTEP_ICONS) {
@@ -1175,7 +1164,6 @@ if (window.FIRSTSTEP_ICONS) {
 restoreSettings();
 applyLanguage();
 applyAge();
-show("animals");
 loadVoices();
 
 // PWA install for all browsers: Chrome/Edge/Android offer an install
@@ -1208,7 +1196,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=14").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=15").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
