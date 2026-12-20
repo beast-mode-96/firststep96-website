@@ -681,35 +681,41 @@ function celebrate(tile) {
 // UI language: whole interface follows selected language (Urdu/Arabic RTL).
 // Selected language + age mode persist in localStorage until user changes.
 const UI_STRINGS = {
- en:{dir:"ltr",ages:"Ages 1 to 5",heading:"Tap, click and learn!",
+ en:{dir:"ltr",ages:"Ages 2 to 5",heading:"Tap, click and learn!",
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",parent:"Parent lock",
   parentText:"Settings stay locked for children.",unlock:"Parent unlock",
   panel:"Parent area: language and learning choices are controlled by parents.",
-  lockAgain:"Lock again",close:"Close",install:"Install FirstStep96 as an app (free, works offline):\n• Android / Chrome / Edge: tap the Install app button below, or browser menu → Install app / Add to Home Screen.\n• iPhone Safari: tap Share, then Add to Home Screen.\n• Desktop Chrome / Edge: click the install icon in the address bar, or menu → Install FirstStep96.",installBtn:"Install app",installed:"FirstStep96 is installed on this device.",footer:"No ads. Prototype only.",credits:"Photo credits",
+  lockAgain:"Lock again",close:"Close",install:"Install FirstStep96 as an app (free, works offline):\n• Android / Chrome / Edge: tap the Install app button below, or browser menu → Install app / Add to Home Screen.\n• iPhone Safari: tap Share, then Add to Home Screen.\n• Desktop Chrome / Edge: click the install icon in the address bar, or menu → Install FirstStep96.",installBtn:"Install app",installed:"FirstStep96 is installed on this device.",footer:"No ads. Prototype only.",credits:"Photo credits",voiceNote:"Parent note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   prompt:"Parent lock: what is 3 + 4?",unlocked:"Parent area unlocked.",locked:"Still locked.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Categories",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
   ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
- ur:{dir:"rtl",ages:"عمر ۱ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
+ ur:{dir:"rtl",ages:"عمر ۲ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",parent:"والدین کا تالا",
   parentText:"ترتیبات بچوں کے لیے بند رہتی ہیں۔",unlock:"والدین کھولیں",
   panel:"والدین کا حصہ: زبان اور سیکھنے کے انتخاب والدین کے پاس ہیں۔",
-  lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"FirstStep96 کو ایپ کی طرح لگائیں (مفت، آف لائن چلے گا):\n• اینڈرائیڈ / کروم / ایج: نیچے ایپ لگائیں والا بٹن دبائیں، یا براؤزر مینو سے ایپ لگائیں / ہوم اسکرین پر شامل کریں۔\n• آئی فون سفاری: شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔\n• کمپیوٹر کروم / ایج: ایڈریس بار میں انسٹال کا نشان دبائیں، یا مینو سے FirstStep96 لگائیں۔",installBtn:"ایپ لگائیں",installed:"FirstStep96 اس ڈیوائس پر لگ چکا ہے۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",
+  lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"FirstStep96 کو ایپ کی طرح لگائیں (مفت، آف لائن چلے گا):\n• اینڈرائیڈ / کروم / ایج: نیچے ایپ لگائیں والا بٹن دبائیں، یا براؤزر مینو سے ایپ لگائیں / ہوم اسکرین پر شامل کریں۔\n• آئی فون سفاری: شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔\n• کمپیوٹر کروم / ایج: ایڈریس بار میں انسٹال کا نشان دبائیں، یا مینو سے FirstStep96 لگائیں۔",installBtn:"ایپ لگائیں",installed:"FirstStep96 اس ڈیوائس پر لگ چکا ہے۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",voiceNote:"والدین کے لیے نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   prompt:"والدین کا تالا: 3 + 4 کتنا ہوتا ہے؟",unlocked:"والدین کا حصہ کھل گیا۔",locked:"ابھی بند ہے۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"درجے",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
   ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
- ar:{dir:"rtl",ages:"من عمر ١ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
+ ar:{dir:"rtl",ages:"من عمر ٢ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",parent:"قفل الوالدين",
   parentText:"الإعدادات تبقى مقفلة للأطفال.",unlock:"فتح للوالدين",
   panel:"منطقة الوالدين: اختيار اللغة والتعلم بيد الوالدين.",
-  lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"ثبّت FirstStep96 كتطبيق (مجاني، يعمل دون إنترنت):\n• أندرويد / كروم / إيدج: اضغط زر تثبيت التطبيق بالأسفل، أو من قائمة المتصفح اختر تثبيت التطبيق / إضافة إلى الشاشة الرئيسية.\n• آيفون سفاري: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.\n• كمبيوتر كروم / إيدج: اضغط أيقونة التثبيت في شريط العنوان، أو من القائمة اختر تثبيت FirstStep96.",installBtn:"تثبيت التطبيق",installed:"تم تثبيت FirstStep96 على هذا الجهاز.",footer:"لا إعلانات.",credits:"مصادر الصور",
+  lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"ثبّت FirstStep96 كتطبيق (مجاني، يعمل دون إنترنت):\n• أندرويد / كروم / إيدج: اضغط زر تثبيت التطبيق بالأسفل، أو من قائمة المتصفح اختر تثبيت التطبيق / إضافة إلى الشاشة الرئيسية.\n• آيفون سفاري: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.\n• كمبيوتر كروم / إيدج: اضغط أيقونة التثبيت في شريط العنوان، أو من القائمة اختر تثبيت FirstStep96.",installBtn:"تثبيت التطبيق",installed:"تم تثبيت FirstStep96 على هذا الجهاز.",footer:"لا إعلانات.",credits:"مصادر الصور",voiceNote:"ملاحظة للوالدين: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   prompt:"قفل الوالدين: كم يساوي 3 + 4؟",unlocked:"تم فتح منطقة الوالدين.",locked:"ما زال مقفلاً.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"الفئات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
   ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
+function updateAgeLine() {
+  const t = UI_STRINGS[uiLang()];
+  const age = $("ageMode") ? $("ageMode").value : "2-3";
+  const el = $("spoken");
+  if (el && t.ageModes[age]) el.textContent = t.ageModes[age];
+}
 function applyLanguage() {
   const lang = uiLang(); const t = UI_STRINGS[lang];
   document.documentElement.lang = lang === "ur" ? "ur" : lang === "ar" ? "ar" : "en";
@@ -730,6 +736,9 @@ function applyLanguage() {
     b.textContent = "🔊";
     b.setAttribute("aria-label", t.groups[b.dataset.groupExplain] || b.dataset.groupExplain); });
   $("categories").setAttribute("aria-label", t.catsLabel);
+  const popupClose = $("popupClose");
+  if (popupClose) popupClose.setAttribute("aria-label", t.close);
+  updateAgeLine();
   loadAudioPack(lang);
 }
 function restoreSettings() {
@@ -765,13 +774,8 @@ function updateVoiceNote() {
   if (!note) return;
   const lang = $("language").value;
   loadAudioPack(lang);
-  note.textContent = ""; note.hidden = true; return;
-  if (lang === "en" || pickVoice(lang)) { note.textContent = ""; note.hidden = true; return; }
-  const label = lang === "ur" ? "Urdu" : "Arabic";
-  note.hidden = false;
-  note.textContent = phoneVoices.length
-    ? "Parent note: this phone has no " + label + " voice installed, so English voice will speak. Install the " + label + " voice in phone text-to-speech settings."
-    : "Parent note: checking this phone for a " + label + " voice...";
+  // Recorded audio pack is attached offline, so no voice note is shown.
+  note.textContent = ""; note.hidden = true;
 }
 function speakText(text, lang) {
   if (!("speechSynthesis" in window)) return;
@@ -799,7 +803,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=12";
+    script.src = "audio-" + lang + ".js?v=13";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -848,11 +852,8 @@ function speakWithPhoneVoice(category, name, lang, local) {
       updateVoiceNote();
       const note = $("voiceNote");
       if (note) {
-        const label = lang === "ur" ? "Urdu" : "Arabic";
         note.hidden = false;
-        note.textContent = "Parent note: this phone has no " + label +
-          " voice installed, so " + label + " cannot speak yet. Install the " +
-          label + " voice in phone text-to-speech settings.";
+        note.textContent = UI_STRINGS[lang].voiceNote;
       }
     }, 700);
     return;
@@ -874,7 +875,8 @@ function photoPicture(category, name) {
   // photos/ file (Android app / local), then SVG fallback in show().
   const src = PHOTO_DATA[file] || (PHOTO_SET.has(file) ? "photos/" + file : "");
   if (!src) return "";
-  return '<img class="photo" src="' + src + '" alt="' + name +
+  const alt = localizedName(category, name, $("language").value);
+  return '<img class="photo" src="' + src + '" alt="' + alt +
     '" width="256" height="256" loading="lazy" decoding="async">';
 }
 
@@ -1143,7 +1145,7 @@ $("language").addEventListener("change", () => {
 });
 $("ageMode").addEventListener("change", () => {
   saveSettings(); applyAge(); show(currentCategory);
-  $("spoken").textContent = UI_STRINGS[uiLang()].ageModes[$("ageMode").value];
+  updateAgeLine();
 });
 if (window.FIRSTSTEP_ICONS) {
   document.querySelectorAll('link[rel="apple-touch-icon"],link[rel="icon"]').forEach((l) => {
@@ -1186,7 +1188,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=12").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=13").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
