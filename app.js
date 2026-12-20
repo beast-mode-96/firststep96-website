@@ -749,7 +749,8 @@ function applyLanguage() {
 }
 function restoreSettings() {
   try {
-    const lang = localStorage.getItem("firststep96-lang");
+    const urlLang = new URLSearchParams(location.search).get("lang");
+    const lang = (urlLang && UI_STRINGS[urlLang]) ? urlLang : localStorage.getItem("firststep96-lang");
     if (lang && UI_STRINGS[lang]) $("language").value = lang;
     let age = localStorage.getItem("firststep96-age");
     if (age === "1-2") age = "2-3";
