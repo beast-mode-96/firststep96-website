@@ -688,7 +688,7 @@ const UI_STRINGS = {
   panel:"Parent area: language and learning choices are controlled by parents.",
   lockAgain:"Lock again",close:"Close",install:"iPhone install: open in Safari, tap Share, then Add to Home Screen.",footer:"No ads. Prototype only.",credits:"Photo credits",
   prompt:"Parent lock: what is 3 + 4?",unlocked:"Parent area unlocked.",locked:"Still locked.",
-  cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
+  groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety"},catsLabel:"Categories",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
   ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۱ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
@@ -697,7 +697,7 @@ const UI_STRINGS = {
   panel:"والدین کا حصہ: زبان اور سیکھنے کے انتخاب والدین کے پاس ہیں۔",
   lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"آئی فون پر لگانا: سفاری میں کھولیں، شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",
   prompt:"والدین کا تالا: 3 + 4 کتنا ہوتا ہے؟",unlocked:"والدین کا حصہ کھل گیا۔",locked:"ابھی بند ہے۔",
-  cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
+  groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت"},catsLabel:"درجے",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
   ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
  ar:{dir:"rtl",ages:"من عمر ١ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
@@ -706,7 +706,7 @@ const UI_STRINGS = {
   panel:"منطقة الوالدين: اختيار اللغة والتعلم بيد الوالدين.",
   lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"التثبيت على آيفون: افتح في سفاري، اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.",footer:"لا إعلانات.",credits:"مصادر الصور",
   prompt:"قفل الوالدين: كم يساوي 3 + 4؟",unlocked:"تم فتح منطقة الوالدين.",locked:"ما زال مقفلاً.",
-  cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
+  groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة"},catsLabel:"الفئات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
   ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
@@ -724,7 +724,9 @@ function applyLanguage() {
     o.textContent = o.value + " " + t.years; });
   document.querySelectorAll("#categories button").forEach((b) => {
     b.textContent = t.cats[b.dataset.category] || b.dataset.category; });
-  $("categories").setAttribute("aria-label", t.cats.animals);
+  document.querySelectorAll("#categories .category-group-heading").forEach((h) => {
+    h.textContent = t.groups[h.dataset.group] || h.dataset.group; });
+  $("categories").setAttribute("aria-label", t.catsLabel);
   loadAudioPack(lang);
 }
 function restoreSettings() {
@@ -794,7 +796,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=7";
+    script.src = "audio-" + lang + ".js?v=8";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -871,9 +873,16 @@ function photoPicture(category, name) {
     '" width="256" height="256" loading="lazy" decoding="async">';
 }
 
+// Category button groups with headings, shown age-wise (Sultan):
+// age 2-3 sees only the identification group; age 3-5 sees every group.
+const CATEGORY_GROUPS = [
+  { id: "identification", cats: ["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"] },
+  { id: "learning", cats: ["dayNight","feelings","opposites","counting","abc","urdu","arabic"] },
+  { id: "habitsSafety", cats: ["habits","safety"] }
+];
 // Real age filtering: changing age changes categories and item counts.
 const AGE_PLAN = {
- "2-3": { cats:["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"], limit:12 },
+ "2-3": { cats: CATEGORY_GROUPS[0].cats.slice(), limit:12 },
  "3-5": { cats:null, limit:999, counting:20 }
 };
 function agePlan() { return AGE_PLAN[$("ageMode").value] || AGE_PLAN["3-5"]; }
@@ -887,6 +896,12 @@ function applyAge() {
   const plan = agePlan();
   document.querySelectorAll("#categories button").forEach((b) => {
     b.hidden = !!(plan.cats && !plan.cats.includes(b.dataset.category));
+  });
+  // Hide a whole group (heading + buttons) when none of its categories
+  // are allowed for this age, so no empty heading is left on screen.
+  document.querySelectorAll("#categories .category-group").forEach((group) => {
+    const buttons = group.querySelectorAll("button");
+    group.hidden = Array.from(buttons).every((b) => b.hidden);
   });
   if (plan.cats && !plan.cats.includes(currentCategory)) currentCategory = "animals";
   document.querySelectorAll("#categories button").forEach((b) =>
@@ -949,17 +964,31 @@ function closePopup() {
   if (currentAudio) currentAudio.pause();
 }
 
-Object.keys(data).forEach((category) => {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.dataset.category = category;
-  button.textContent = UI_STRINGS[uiLang()].cats[category] || category;
-  button.addEventListener("click", () => {
-    document.querySelectorAll("#categories button").forEach((b) => b.classList.remove("active"));
-    button.classList.add("active");
-    show(category);
+CATEGORY_GROUPS.forEach((group) => {
+  const section = document.createElement("section");
+  section.className = "category-group";
+  section.dataset.group = group.id;
+  const heading = document.createElement("h2");
+  heading.className = "category-group-heading";
+  heading.dataset.group = group.id;
+  heading.textContent = UI_STRINGS[uiLang()].groups[group.id] || group.id;
+  section.appendChild(heading);
+  const buttons = document.createElement("div");
+  buttons.className = "category-buttons";
+  group.cats.forEach((category) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.category = category;
+    button.textContent = UI_STRINGS[uiLang()].cats[category] || category;
+    button.addEventListener("click", () => {
+      document.querySelectorAll("#categories button").forEach((b) => b.classList.remove("active"));
+      button.classList.add("active");
+      show(category);
+    });
+    buttons.appendChild(button);
   });
-  $("categories").appendChild(button);
+  section.appendChild(buttons);
+  $("categories").appendChild(section);
 });
 
 $("popupClose").addEventListener("click", closePopup);
@@ -1003,7 +1032,7 @@ loadVoices();
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=3").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=8").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
