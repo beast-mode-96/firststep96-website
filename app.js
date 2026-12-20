@@ -701,7 +701,7 @@ const UI_STRINGS = {
   panel:"Parent area: language and learning choices are controlled by parents.",
   lockAgain:"Lock again",close:"Close",install:"Install FirstStep96 as an app (free, works offline):\n• Android / Chrome / Edge: tap the Install app button below, or browser menu → Install app / Add to Home Screen.\n• iPhone Safari: tap Share, then Add to Home Screen.\n• Desktop Chrome / Edge: click the install icon in the address bar, or menu → Install FirstStep96.",installBtn:"Install app",installed:"FirstStep96 is installed on this device.",footer:"No ads. Prototype only.",credits:"Photo credits",voiceNote:"Parent note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   prompt:"Parent lock: what is 3 + 4?",unlocked:"Parent area unlocked.",locked:"Still locked.",
-  groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Categories",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
+  groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
   ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۲ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
@@ -710,7 +710,7 @@ const UI_STRINGS = {
   panel:"والدین کا حصہ: زبان اور سیکھنے کے انتخاب والدین کے پاس ہیں۔",
   lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"FirstStep96 کو ایپ کی طرح لگائیں (مفت، آف لائن چلے گا):\n• اینڈرائیڈ / کروم / ایج: نیچے ایپ لگائیں والا بٹن دبائیں، یا براؤزر مینو سے ایپ لگائیں / ہوم اسکرین پر شامل کریں۔\n• آئی فون سفاری: شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔\n• کمپیوٹر کروم / ایج: ایڈریس بار میں انسٹال کا نشان دبائیں، یا مینو سے FirstStep96 لگائیں۔",installBtn:"ایپ لگائیں",installed:"FirstStep96 اس ڈیوائس پر لگ چکا ہے۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",voiceNote:"والدین کے لیے نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   prompt:"والدین کا تالا: 3 + 4 کتنا ہوتا ہے؟",unlocked:"والدین کا حصہ کھل گیا۔",locked:"ابھی بند ہے۔",
-  groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"درجے",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
+  groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
   ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
  ar:{dir:"rtl",ages:"من عمر ٢ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
@@ -719,7 +719,7 @@ const UI_STRINGS = {
   panel:"منطقة الوالدين: اختيار اللغة والتعلم بيد الوالدين.",
   lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"ثبّت FirstStep96 كتطبيق (مجاني، يعمل دون إنترنت):\n• أندرويد / كروم / إيدج: اضغط زر تثبيت التطبيق بالأسفل، أو من قائمة المتصفح اختر تثبيت التطبيق / إضافة إلى الشاشة الرئيسية.\n• آيفون سفاري: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.\n• كمبيوتر كروم / إيدج: اضغط أيقونة التثبيت في شريط العنوان، أو من القائمة اختر تثبيت FirstStep96.",installBtn:"تثبيت التطبيق",installed:"تم تثبيت FirstStep96 على هذا الجهاز.",footer:"لا إعلانات.",credits:"مصادر الصور",voiceNote:"ملاحظة للوالدين: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   prompt:"قفل الوالدين: كم يساوي 3 + 4؟",unlocked:"تم فتح منطقة الوالدين.",locked:"ما زال مقفلاً.",
-  groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"الفئات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
+  groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
   ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
@@ -742,11 +742,18 @@ function applyLanguage() {
   set("lockBtn", t.lockAgain); set("installText", t.install); set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
+  document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
+    h.textContent = t.groups[h.dataset.groupTitle] || h.dataset.groupTitle; });
+  document.querySelectorAll("#categories [data-subgroup-title]").forEach((h) => {
+    h.textContent = t.groups[h.dataset.subgroupTitle] || h.dataset.subgroupTitle; });
   document.querySelectorAll("#categories [data-cat-title]").forEach((h) => {
     h.textContent = t.cats[h.dataset.catTitle] || h.dataset.catTitle; });
-  document.querySelectorAll("#categories [data-cat-explain]").forEach((b) => {
+  document.querySelectorAll("#categories [data-group-explain]").forEach((b) => {
     b.textContent = "🔊";
-    b.setAttribute("aria-label", t.cats[b.dataset.catExplain] || b.dataset.catExplain); });
+    b.setAttribute("aria-label", t.groups[b.dataset.groupExplain] || b.dataset.groupExplain); });
+  document.querySelectorAll("#categories [data-subgroup-explain]").forEach((b) => {
+    b.textContent = "🔊";
+    b.setAttribute("aria-label", t.groups[b.dataset.subgroupExplain] || b.dataset.subgroupExplain); });
   $("categories").setAttribute("aria-label", t.catsLabel);
   const popupClose = $("popupClose");
   if (popupClose) popupClose.setAttribute("aria-label", t.close);
@@ -816,7 +823,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=15";
+    script.src = "audio-" + lang + ".js?v=18";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -910,8 +917,10 @@ function speakGroup(id) {
     speakWithPhoneVoice("group", id, lang, text);
   });
 }
-// Groups and subgroups only, no category menu (Sultan):
-// age 2-3 sees only the identification group; age 3-5 sees every group.
+// Each main group in its own separate box (Sultan, photo structure):
+// group box > subgroup pill > bright category buttons > cards inside
+// that same group box. Age 2-3 sees only the Identification box;
+// age 3-5 sees all three boxes.
 const CATEGORY_GROUPS = [
   { id: "identification", cats: ["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"], subgroups: [
     { id: "animalsNature", cats: ["animals","weather"] },
@@ -942,16 +951,15 @@ function ageItems(category) {
   const limit = category === "counting" && plan.counting ? plan.counting : plan.limit;
   return items.slice(0, limit);
 }
-// Category buttons only (Sultan final): no main group headings and no
-// subgroup headings in the menu. Just bright category buttons in one
-// box; nothing is open by default, the child presses a button and its
-// cards appear below the buttons. The pressed button gets a stronger
-// colour highlight so the child knows where they are.
+// Default: no subgroup open and no cards. The child presses a subgroup
+// pill to reveal its bright category buttons, then presses a category
+// button; its cards appear below the buttons inside that group box.
+// The pressed category button gets stronger colouring.
 let activeCategory = null;
-// Each category reuses its subgroup explanation clip for the 🔊 button.
-const CATEGORY_EXPLAIN = {};
+let openSubgroup = null;
+const CATEGORY_SUBGROUP = {};
 CATEGORY_GROUPS.forEach((g) => (g.subgroups || []).forEach((sub) =>
-  sub.cats.forEach((c) => { CATEGORY_EXPLAIN[c] = sub.id; })));
+  sub.cats.forEach((c) => { CATEGORY_SUBGROUP[c] = sub.id; })));
 const ALL_CATEGORIES = CATEGORY_GROUPS.flatMap((g) => g.cats);
 function makeTile(category, name, pic, sound, index) {
   const button = document.createElement("button");
@@ -980,19 +988,36 @@ function makeTile(category, name, pic, sound, index) {
   return button;
 }
 function renderCategoryCards() {
-  const panel = document.getElementById("categoryCards");
-  if (!panel) return;
-  panel.innerHTML = "";
-  panel.hidden = !activeCategory;
-  if (!activeCategory) return;
-  const grid = document.createElement("div");
-  grid.className = "grid category-cards";
-  ageItems(activeCategory).forEach(([name, pic, sound], i) => {
-    grid.appendChild(makeTile(activeCategory, name, pic, sound, i));
+  document.querySelectorAll("#categories .category-cards-panel").forEach((panel) => {
+    const show = !!activeCategory &&
+      panel.dataset.cardsForSubgroup === CATEGORY_SUBGROUP[activeCategory];
+    panel.innerHTML = "";
+    panel.hidden = !show;
+    if (!show) return;
+    const grid = document.createElement("div");
+    grid.className = "grid category-cards";
+    ageItems(activeCategory).forEach(([name, pic, sound], i) => {
+      grid.appendChild(makeTile(activeCategory, name, pic, sound, i));
+    });
+    panel.appendChild(grid);
   });
-  panel.appendChild(grid);
 }
 function refreshCategories() {
+  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
+    const isOpen = !sub.hidden && sub.dataset.subgroup === openSubgroup;
+    sub.classList.toggle("open", isOpen);
+    sub.classList.toggle("active", isOpen);
+    const heading = sub.querySelector("[data-subgroup-toggle]");
+    if (heading) {
+      heading.classList.toggle("active", isOpen);
+      heading.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      heading.setAttribute("aria-pressed", isOpen ? "true" : "false");
+      const chevron = heading.querySelector(".accordion-chevron");
+      if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
+    }
+    const panel = sub.querySelector(".category-subgroup-panel");
+    if (panel) panel.hidden = !isOpen;
+  });
   document.querySelectorAll("#categories .category-item").forEach((item) => {
     const isActive = !item.hidden && item.dataset.category === activeCategory;
     item.classList.toggle("active", isActive);
@@ -1005,12 +1030,31 @@ function refreshCategories() {
   });
   renderCategoryCards();
 }
+function toggleSubgroup(id) {
+  openSubgroup = openSubgroup === id ? null : id;
+  activeCategory = null; // opening a subgroup shows buttons, not cards
+  refreshCategories();
+}
 function toggleCategory(category) {
+  openSubgroup = CATEGORY_SUBGROUP[category];
   activeCategory = activeCategory === category ? null : category;
   refreshCategories();
 }
 function applyAge() {
   const plan = agePlan();
+  const allowed = (cats) => !plan.cats || cats.some((c) => plan.cats.includes(c));
+  document.querySelectorAll("#categories .group-box").forEach((box) => {
+    const group = CATEGORY_GROUPS.find((g) => g.id === box.dataset.group);
+    box.hidden = !group || !allowed(group.cats);
+  });
+  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
+    let cats = [];
+    CATEGORY_GROUPS.forEach((g) => (g.subgroups || []).forEach((x) => {
+      if (x.id === sub.dataset.subgroup) cats = x.cats;
+    }));
+    sub.hidden = !allowed(cats);
+    if (sub.hidden && openSubgroup === sub.dataset.subgroup) openSubgroup = null;
+  });
   document.querySelectorAll("#categories .category-item").forEach((item) => {
     item.hidden = !!plan.cats && !plan.cats.includes(item.dataset.category);
   });
@@ -1044,44 +1088,103 @@ function closePopup() {
   renderPraise();
 }
 
-// One box of bright category buttons, two per row, each with a small
-// 🔊 beside it that explains why this category exists.
-const buttonsBox = document.createElement("div");
-buttonsBox.className = "category-buttons";
-ALL_CATEGORIES.forEach((category, index) => {
-  const item = document.createElement("div");
-  item.className = "category-item";
-  item.dataset.category = category;
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "category-btn cat-c" + (index % 6);
-  btn.dataset.category = category;
-  btn.dataset.categoryBtn = category;
-  btn.setAttribute("aria-pressed", "false");
-  btn.setAttribute("aria-expanded", "false");
-  btn.setAttribute("aria-controls", "categoryCards");
-  const title = document.createElement("span");
-  title.dataset.catTitle = category;
-  title.textContent = UI_STRINGS[uiLang()].cats[category] || category;
-  btn.appendChild(title);
-  btn.addEventListener("click", () => toggleCategory(category));
-  const sound = document.createElement("button");
-  sound.type = "button";
-  sound.className = "group-sound-btn cat-sound-btn";
-  sound.dataset.catExplain = category;
-  sound.textContent = "🔊";
-  sound.setAttribute("aria-label", UI_STRINGS[uiLang()].cats[category] || category);
-  sound.addEventListener("click", () => speakGroup(CATEGORY_EXPLAIN[category]));
-  item.appendChild(btn);
-  item.appendChild(sound);
-  buttonsBox.appendChild(item);
+// Separate box per main group, exactly like Sultan's photo:
+// Identification box, Learning box, Habits & Safety box. Inside each
+// box: subgroup pills with 🔊, then bright category buttons.
+const CATEGORY_COLOUR = {animals:0,weather:5,fruits:1,vegetables:5,food:1,
+  body:3,family:0,home:4,clothes:2,transport:3,colours:2,shapes:3,
+  dayNight:4,feelings:0,opposites:2,counting:3,abc:2,urdu:5,arabic:1,
+  habits:5,safety:1};
+CATEGORY_GROUPS.forEach((group) => {
+  const box = document.createElement("section");
+  box.className = "group-box";
+  box.dataset.group = group.id;
+  const header = document.createElement("div");
+  header.className = "category-group-header";
+  const heading = document.createElement("h2");
+  heading.className = "category-group-heading";
+  heading.dataset.groupTitle = group.id;
+  heading.textContent = UI_STRINGS[uiLang()].groups[group.id] || group.id;
+  const groupSound = document.createElement("button");
+  groupSound.type = "button";
+  groupSound.className = "group-sound-btn";
+  groupSound.dataset.groupExplain = group.id;
+  groupSound.textContent = "🔊";
+  groupSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[group.id] || group.id);
+  groupSound.addEventListener("click", () => speakGroup(group.id));
+  header.appendChild(heading);
+  header.appendChild(groupSound);
+  box.appendChild(header);
+  (group.subgroups || []).forEach((sub) => {
+    const section = document.createElement("div");
+    section.className = "category-subgroup";
+    section.dataset.subgroup = sub.id;
+    const subHeader = document.createElement("div");
+    subHeader.className = "category-subgroup-header";
+    const subHeading = document.createElement("button");
+    subHeading.type = "button";
+    subHeading.className = "category-subgroup-heading";
+    subHeading.dataset.subgroupToggle = sub.id;
+    subHeading.setAttribute("aria-expanded", "false");
+    subHeading.setAttribute("aria-pressed", "false");
+    subHeading.setAttribute("aria-controls", "panel-" + sub.id);
+    const subTitle = document.createElement("span");
+    subTitle.dataset.subgroupTitle = sub.id;
+    subTitle.textContent = UI_STRINGS[uiLang()].groups[sub.id] || sub.id;
+    const chevron = document.createElement("span");
+    chevron.className = "accordion-chevron";
+    chevron.textContent = "▸";
+    subHeading.appendChild(subTitle);
+    subHeading.appendChild(chevron);
+    subHeading.addEventListener("click", () => toggleSubgroup(sub.id));
+    const subSound = document.createElement("button");
+    subSound.type = "button";
+    subSound.className = "group-sound-btn";
+    subSound.dataset.subgroupExplain = sub.id;
+    subSound.textContent = "🔊";
+    subSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[sub.id] || sub.id);
+    subSound.addEventListener("click", () => speakGroup(sub.id));
+    subHeader.appendChild(subHeading);
+    subHeader.appendChild(subSound);
+    section.appendChild(subHeader);
+    const panel = document.createElement("div");
+    panel.className = "category-subgroup-panel";
+    panel.id = "panel-" + sub.id;
+    panel.hidden = true;
+    const buttonsBox = document.createElement("div");
+    buttonsBox.className = "category-buttons";
+    sub.cats.forEach((category) => {
+      const item = document.createElement("div");
+      item.className = "category-item";
+      item.dataset.category = category;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "category-btn cat-c" + (CATEGORY_COLOUR[category] ?? 0);
+      btn.dataset.category = category;
+      btn.dataset.categoryBtn = category;
+      btn.setAttribute("aria-pressed", "false");
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-controls", "cards-" + sub.id);
+      const title = document.createElement("span");
+      title.dataset.catTitle = category;
+      title.textContent = UI_STRINGS[uiLang()].cats[category] || category;
+      btn.appendChild(title);
+      btn.addEventListener("click", () => toggleCategory(category));
+      item.appendChild(btn);
+      buttonsBox.appendChild(item);
+    });
+    panel.appendChild(buttonsBox);
+    const cardsPanel = document.createElement("div");
+    cardsPanel.id = "cards-" + sub.id;
+    cardsPanel.className = "category-cards-panel";
+    cardsPanel.dataset.cardsForSubgroup = sub.id;
+    cardsPanel.hidden = true;
+    panel.appendChild(cardsPanel);
+    section.appendChild(panel);
+    box.appendChild(section);
+  });
+  $("categories").appendChild(box);
 });
-$("categories").appendChild(buttonsBox);
-const cardsPanel = document.createElement("div");
-cardsPanel.id = "categoryCards";
-cardsPanel.className = "category-cards-panel";
-cardsPanel.hidden = true;
-$("categories").appendChild(cardsPanel);
 
 $("popupClose").addEventListener("click", closePopup);
 $("photoPopup").addEventListener("click", (event) => {
@@ -1104,11 +1207,11 @@ $("unlockBtn").addEventListener("click", () => {
 $("lockBtn").addEventListener("click", () => { $("parentPanel").hidden = true; });
 
 $("language").addEventListener("change", () => {
-  activeCategory = null; // language change: no category open again
+  activeCategory = null; openSubgroup = null; // language change: nothing open again
   saveSettings(); applyLanguage(); loadVoices(); refreshCategories();
 });
 $("ageMode").addEventListener("change", () => {
-  activeCategory = null; // age change: no category open again
+  activeCategory = null; openSubgroup = null; // age change: nothing open again
   saveSettings(); applyAge();
   updateAgeLine();
 });
@@ -1152,7 +1255,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=15").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=18").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
