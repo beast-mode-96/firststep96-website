@@ -105,3 +105,7 @@ nav button.category-btn.active{outline:6px solid #7c2d12;outline-offset:2px;filt
 .category-cards-panel{margin-top:1rem}
 [dir="rtl"] .accordion-chevron{display:inline-block;transform:scaleX(-1)}
 @media(max-width:520px){.category-buttons{gap:.55rem}nav button.category-btn{font-size:1.05rem;min-height:60px;padding:.55rem .3rem}}
+.category-cards-section{display:grid;gap:.6rem;margin-top:1rem;width:100%}
+.category-cards-title{justify-self:start;padding:.35rem 1rem;border-radius:999px;color:#fff;font-size:1.05rem;font-weight:900;box-shadow:0 3px 0 #0002}
+[dir="rtl"] .category-cards-title{justify-self:end}
+.category-cards-title.cat-c4{color:#713f12}
