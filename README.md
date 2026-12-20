@@ -1,2 +1,4 @@
-# firststep96-website
-FirstStep96 public website - basic education for children aged 1 to 5 in Urdu, English and Arabic
+# FirstStep96 — Public Website
+Tap-and-learn prototype for ages 1 to 5 in Urdu, English and Arabic.
+No ads, parent lock, strictly no adult content. Open `index.html`.
+Prototype only; recorded offline audio packs are not built yet.
