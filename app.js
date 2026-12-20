@@ -696,17 +696,17 @@ function celebrate(tile) {
 const UI_STRINGS = {
  en:{dir:"ltr",ages:"Ages 2 to 5",heading:"Tap, click and learn!",
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
-  language:"Language",age:"Age",years:"years",close:"Close",install:"Install FirstStep96 as an app (free, works offline):\n• Android / Chrome / Edge: tap the Install app button below, or browser menu → Install app / Add to Home Screen.\n• iPhone Safari: tap Share, then Add to Home Screen.\n• Desktop Chrome / Edge: click the install icon in the address bar, or menu → Install FirstStep96.",installBtn:"Install app",installed:"FirstStep96 is installed on this device.",footer:"No ads. Prototype only.",credits:"Photo credits",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
+  language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",footer:"No ads. Prototype only.",credits:"Photo credits",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
   ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۲ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
-  language:"زبان",age:"عمر",years:"سال",close:"بند کریں",install:"FirstStep96 کو ایپ کی طرح لگائیں (مفت، آف لائن چلے گا):\n• اینڈرائیڈ / کروم / ایج: نیچے ایپ لگائیں والا بٹن دبائیں، یا براؤزر مینو سے ایپ لگائیں / ہوم اسکرین پر شامل کریں۔\n• آئی فون سفاری: شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔\n• کمپیوٹر کروم / ایج: ایڈریس بار میں انسٹال کا نشان دبائیں، یا مینو سے FirstStep96 لگائیں۔",installBtn:"ایپ لگائیں",installed:"FirstStep96 اس ڈیوائس پر لگ چکا ہے۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
+  language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
   ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
  ar:{dir:"rtl",ages:"من عمر ٢ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
-  language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",install:"ثبّت FirstStep96 كتطبيق (مجاني، يعمل دون إنترنت):\n• أندرويد / كروم / إيدج: اضغط زر تثبيت التطبيق بالأسفل، أو من قائمة المتصفح اختر تثبيت التطبيق / إضافة إلى الشاشة الرئيسية.\n• آيفون سفاري: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.\n• كمبيوتر كروم / إيدج: اضغط أيقونة التثبيت في شريط العنوان، أو من القائمة اختر تثبيت FirstStep96.",installBtn:"تثبيت التطبيق",installed:"تم تثبيت FirstStep96 على هذا الجهاز.",footer:"لا إعلانات.",credits:"مصادر الصور",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
+  language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",footer:"لا إعلانات.",credits:"مصادر الصور",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
   ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
 };
@@ -725,7 +725,7 @@ function applyLanguage() {
   const set = (id, text) => { const el = $(id); if (el) el.textContent = text; };
   set("agesBadge", t.ages); set("mainHeading", t.heading); set("introText", t.intro);
   set("languageLabel", t.language); set("ageLabel", t.age);
-  set("installText", t.install); set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
+  set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
   document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
@@ -1231,9 +1231,8 @@ applyLanguage();
 applyAge();
 loadVoices();
 
-// PWA install for all browsers: Chrome/Edge/Android offer an install
-// prompt (install button, always visible section); iPhone Safari and desktop use the
-// localized instructions above. No store, no money.
+// PWA install: only the localized Install app button is shown;
+// Chrome/Edge/Android offer the install prompt. No store, no money.
 let deferredInstallPrompt = null;
 function isStandaloneApp() {
   return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) ||
@@ -1247,7 +1246,6 @@ window.addEventListener("beforeinstallprompt", (event) => {
 window.addEventListener("appinstalled", () => {
   deferredInstallPrompt = null;
   $("installBtn").hidden = true;
-  $("installText").textContent = UI_STRINGS[uiLang()].installed;
 });
 $("installBtn").addEventListener("click", async () => {
   if (!deferredInstallPrompt) return;
@@ -1261,7 +1259,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=18").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=22").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });

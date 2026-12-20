@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "firststep96-v21";
+const CACHE_NAME = "firststep96-v22";
 const CACHE_FILES = ["./", "index.html", "theme.css?v=21", "app.js?v=21", "manifest.webmanifest", "photos-manifest.js?v=21", "photos-data.js?v=21", "credits.html", "icons-data.js?v=21", "icon.svg", "audio-ur.js?v=21", "audio-ar.js?v=21", "audio-en.js?v=21"];
 
 self.addEventListener("install", (event) => {
