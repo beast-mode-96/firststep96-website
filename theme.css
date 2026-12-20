@@ -64,3 +64,6 @@ footer{text-align:center;padding:1rem;color:#475569;font-weight:700}
 #popupPraise{font-size:1.6rem;font-weight:900;color:#db2777;min-height:2.2rem;margin:.2rem 0}
 #popupClose{position:absolute;top:.7rem;inset-inline-end:.7rem;width:64px;height:64px;min-height:64px;
  border-radius:50%;font-size:1.7rem;display:flex;align-items:center;justify-content:center;padding:0}
+
+#installText{white-space:pre-line;line-height:1.55}
+#installBtn{margin:.4rem 0}
