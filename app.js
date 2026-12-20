@@ -666,15 +666,23 @@ const praiseWords = {
   ar: ["أحسنت!", "رائع!", "ممتاز!", "جميل!", "لقد فعلتها!"]
 };
 let praiseIndex = 0;
+let lastPraiseIndex = null;
+function renderPraise() {
+  if (lastPraiseIndex === null) return;
+  const words = praiseWords[uiLang()] || praiseWords.en;
+  const word = words[lastPraiseIndex % words.length];
+  const html = '<span class="star" aria-hidden="true">★</span> ' + word +
+    ' <span class="star" aria-hidden="true">★</span>';
+  $("praise").innerHTML = html;
+  const popupPraise = $("popupPraise");
+  if (popupPraise) popupPraise.innerHTML = html;
+}
 function celebrate(tile) {
   tile.classList.remove("bounce");
   void tile.offsetWidth; // restart the gentle bounce animation
   tile.classList.add("bounce");
-  const words = praiseWords[$("language").value] || praiseWords.en;
-  const word = words[praiseIndex++ % words.length];
-  $("praise").innerHTML =
-    '<span class="star" aria-hidden="true">★</span> ' + word +
-    ' <span class="star" aria-hidden="true">★</span>';
+  lastPraiseIndex = praiseIndex++;
+  renderPraise();
 }
 
 
@@ -713,7 +721,8 @@ function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value
 function updateAgeLine() {
   const t = UI_STRINGS[uiLang()];
   const age = $("ageMode") ? $("ageMode").value : "2-3";
-  const el = $("spoken");
+  // Age line has its own element: praise/spoken name must never replace it.
+  const el = $("ageLine") || $("spoken");
   if (el && t.ageModes[age]) el.textContent = t.ageModes[age];
 }
 function applyLanguage() {
@@ -739,6 +748,7 @@ function applyLanguage() {
   const popupClose = $("popupClose");
   if (popupClose) popupClose.setAttribute("aria-label", t.close);
   updateAgeLine();
+  renderPraise();
   loadAudioPack(lang);
 }
 function restoreSettings() {
@@ -803,7 +813,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=13";
+    script.src = "audio-" + lang + ".js?v=14";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -977,6 +987,13 @@ function applyAge() {
 }
 
 let currentCategory = "animals";
+function scrollToCards() {
+  const cards = $("cards");
+  if (!cards || typeof cards.scrollIntoView !== "function") return;
+  const reduced = window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  cards.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+}
 function show(category) {
   currentCategory = category;
   const box = $("cards");
@@ -1030,6 +1047,8 @@ function closePopup() {
   if (typeof popup.close === "function" && popup.open) popup.close();
   else popup.removeAttribute("open");
   if (currentAudio) currentAudio.pause();
+  updateAgeLine();
+  renderPraise();
 }
 
 CATEGORY_GROUPS.forEach((group) => {
@@ -1065,6 +1084,7 @@ CATEGORY_GROUPS.forEach((group) => {
         document.querySelectorAll("#categories button[data-category]").forEach((b) => b.classList.remove("active"));
         button.classList.add("active");
         show(category);
+        scrollToCards();
       });
       buttons.appendChild(button);
     });
@@ -1188,7 +1208,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=13").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=14").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
