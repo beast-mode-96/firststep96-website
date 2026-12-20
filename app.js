@@ -722,6 +722,12 @@ function applyLanguage() {
   const lang = uiLang(); const t = UI_STRINGS[lang];
   document.documentElement.lang = lang === "ur" ? "ur" : lang === "ar" ? "ar" : "en";
   document.documentElement.dir = t.dir;
+  const SEO_TITLES = {
+    en: "FirstStep96 – Free Learning App for Kids Ages 2 to 5 | Urdu, English, Arabic",
+    ur: "FirstStep96 – بچوں کے لیے مفت تعلیمی ایپ | اردو، انگریزی، عربی",
+    ar: "FirstStep96 – تطبيق تعليمي مجاني للأطفال | العربية والأردية والإنجليزية"
+  };
+  document.title = SEO_TITLES[lang] || SEO_TITLES.en;
   const set = (id, text) => { const el = $(id); if (el) el.textContent = text; };
   set("agesBadge", t.ages); set("mainHeading", t.heading); set("introText", t.intro);
   set("languageLabel", t.language); set("ageLabel", t.age);
