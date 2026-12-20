@@ -678,6 +678,11 @@ function renderPraise() {
   if (popupPraise) popupPraise.innerHTML = html;
 }
 function celebrate(tile) {
+  document.querySelectorAll(".tile.active").forEach((t) => {
+    t.classList.remove("active"); t.removeAttribute("aria-pressed");
+  });
+  tile.classList.add("active");
+  tile.setAttribute("aria-pressed", "true");
   tile.classList.remove("bounce");
   void tile.offsetWidth; // restart the gentle bounce animation
   tile.classList.add("bounce");
@@ -940,7 +945,9 @@ function ageItems(category) {
 // Accordion menu (Sultan): menu break down, har group ki items us ke
 // neechay, phir doosra group. Only one subgroup open at a time; the
 // 🔊 explanation button is separate from the open/close toggle.
-let openSubgroupId = "animalsNature";
+// Sultan: no group stays open by default; children press a group
+// themselves and the pressed heading gets strong bright colouring.
+let openSubgroupId = null;
 function subgroupById(id) {
   for (const group of CATEGORY_GROUPS)
     for (const sub of group.subgroups || [])
@@ -1001,10 +1008,13 @@ function refreshAccordion() {
   document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
     const isOpen = !sub.hidden && sub.dataset.group === openSubgroupId;
     sub.classList.toggle("open", isOpen);
+    sub.classList.toggle("active", isOpen);
     const panel = sub.querySelector(".category-subgroup-panel");
     if (panel) panel.hidden = !isOpen;
     const toggle = sub.querySelector("[data-accordion-toggle]");
     if (toggle) {
+      toggle.classList.toggle("active", isOpen);
+      toggle.setAttribute("aria-pressed", isOpen ? "true" : "false");
       toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
       const chevron = toggle.querySelector(".accordion-chevron");
       if (chevron) chevron.textContent = isOpen ? "▾" : "▸";
@@ -1031,8 +1041,9 @@ function applyAge() {
   });
   const visibleSubs = Array.from(
     document.querySelectorAll("#categories .category-subgroup")).filter((sub) => !sub.hidden);
+  // Never auto-open a group: if the open one is hidden by age, close all.
   if (!visibleSubs.some((sub) => sub.dataset.group === openSubgroupId))
-    openSubgroupId = visibleSubs.length ? visibleSubs[0].dataset.group : null;
+    openSubgroupId = null;
   refreshAccordion();
 }
 
@@ -1150,9 +1161,11 @@ $("unlockBtn").addEventListener("click", () => {
 $("lockBtn").addEventListener("click", () => { $("parentPanel").hidden = true; });
 
 $("language").addEventListener("change", () => {
+  openSubgroupId = null; // language change: all groups closed again
   saveSettings(); applyLanguage(); loadVoices(); refreshAccordion();
 });
 $("ageMode").addEventListener("change", () => {
+  openSubgroupId = null; // age change: all groups closed again
   saveSettings(); applyAge();
   updateAgeLine();
 });
