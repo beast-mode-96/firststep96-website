@@ -1,6 +1,6 @@
 # FirstStep96 — Public Website
 Tap-or-click-and-learn prototype for ages 1 to 5 in Urdu, English and
-Arabic. Recognition pictures are an illustrative WebP pack near the original photos (Sultan, 2026-12-20) embedded as data URIs
+Arabic. Recognition pictures are the original real WebP photo pack (illustrative version rejected by Sultan, 2026-12-20, reverted) embedded as data URIs
 in photos-data.js (generated, do not hand-edit); abstract categories
 keep inline SVG tiles.
 After first load the service worker caches the app for offline play.
