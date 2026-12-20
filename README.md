@@ -7,3 +7,7 @@ After first load the service worker caches the app for offline play.
 Mouse click, touch and keyboard all work. No ads, parent lock, strictly
 no adult content. Open `index.html`. Prototype only; Google Drive pack
 backup/restore and recorded offline audio packs are not built yet.
+
+Roadmap (day-wise): Day 1 matching, Day 2 find different, Day 3 tracing,
+Day 4 colouring/drawing, Day 5 memory, Day 6 puzzle, Day 7 rhymes,
+Day 8 moral stories, Day 9 human audio, Day 10 Drive backup.
