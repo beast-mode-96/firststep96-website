@@ -1,6 +1,6 @@
 "use strict";
-const CACHE_NAME = "firststep96-v6";
-const CACHE_FILES = ["./", "index.html", "theme.css?v=6", "app.js?v=6", "manifest.webmanifest", "photos-manifest.js?v=6", "photos-data.js?v=6", "credits.html"];
+const CACHE_NAME = "firststep96-v7";
+const CACHE_FILES = ["./", "index.html", "theme.css?v=7", "app.js?v=7", "manifest.webmanifest", "photos-manifest.js?v=7", "photos-data.js?v=7", "credits.html", "icons-data.js?v=7", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "audio-ur.js?v=7", "audio-ar.js?v=7", "audio-en.js?v=7"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

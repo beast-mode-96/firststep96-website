@@ -677,6 +677,73 @@ function celebrate(tile) {
     ' <span class="star" aria-hidden="true">★</span>';
 }
 
+
+// UI language: whole interface follows selected language (Urdu/Arabic RTL).
+// Selected language + age mode persist in localStorage until user changes.
+const UI_STRINGS = {
+ en:{dir:"ltr",ages:"Ages 1 to 5",heading:"Tap, click and learn!",
+  intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
+  language:"Language",age:"Age mode",years:"years",parent:"Parent lock",
+  parentText:"Settings stay locked for children.",unlock:"Parent unlock",
+  panel:"Parent area: language and learning choices are controlled by parents.",
+  lockAgain:"Lock again",close:"Close",install:"iPhone install: open in Safari, tap Share, then Add to Home Screen.",footer:"No ads. Prototype only.",credits:"Photo credits",
+  prompt:"Parent lock: what is 3 + 4?",unlocked:"Parent area unlocked.",locked:"Still locked.",
+  cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
+  ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
+ ur:{dir:"rtl",ages:"عمر ۱ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
+  intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
+  language:"زبان",age:"عمر کا درجہ",years:"سال",parent:"والدین کا تالا",
+  parentText:"ترتیبات بچوں کے لیے بند رہتی ہیں۔",unlock:"والدین کھولیں",
+  panel:"والدین کا حصہ: زبان اور سیکھنے کے انتخاب والدین کے پاس ہیں۔",
+  lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"آئی فون پر لگانا: سفاری میں کھولیں، شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",
+  prompt:"والدین کا تالا: 3 + 4 کتنا ہوتا ہے؟",unlocked:"والدین کا حصہ کھل گیا۔",locked:"ابھی بند ہے۔",
+  cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
+  ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
+ ar:{dir:"rtl",ages:"من عمر ١ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
+  intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
+  language:"اللغة",age:"الفئة العمرية",years:"سنوات",parent:"قفل الوالدين",
+  parentText:"الإعدادات تبقى مقفلة للأطفال.",unlock:"فتح للوالدين",
+  panel:"منطقة الوالدين: اختيار اللغة والتعلم بيد الوالدين.",
+  lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"التثبيت على آيفون: افتح في سفاري، اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.",footer:"لا إعلانات.",credits:"مصادر الصور",
+  prompt:"قفل الوالدين: كم يساوي 3 + 4؟",unlocked:"تم فتح منطقة الوالدين.",locked:"ما زال مقفلاً.",
+  cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
+  ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
+};
+function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
+function applyLanguage() {
+  const lang = uiLang(); const t = UI_STRINGS[lang];
+  document.documentElement.lang = lang === "ur" ? "ur" : lang === "ar" ? "ar" : "en";
+  document.documentElement.dir = t.dir;
+  const set = (id, text) => { const el = $(id); if (el) el.textContent = text; };
+  set("agesBadge", t.ages); set("mainHeading", t.heading); set("introText", t.intro);
+  set("languageLabel", t.language); set("ageLabel", t.age);
+  set("parentHeading", t.parent); set("parentText", t.parentText);
+  set("unlockBtn", t.unlock); set("parentPanelText", t.panel);
+  set("lockBtn", t.lockAgain); set("installText", t.install); set("footerText", t.footer); set("creditsLink", t.credits);
+  document.querySelectorAll("#ageMode option").forEach((o) => {
+    o.textContent = o.value + " " + t.years; });
+  document.querySelectorAll("#categories button").forEach((b) => {
+    b.textContent = t.cats[b.dataset.category] || b.dataset.category; });
+  $("categories").setAttribute("aria-label", t.cats.animals);
+  loadAudioPack(lang);
+}
+function restoreSettings() {
+  try {
+    const lang = localStorage.getItem("firststep96-lang");
+    if (lang && UI_STRINGS[lang]) $("language").value = lang;
+    let age = localStorage.getItem("firststep96-age");
+    if (age === "1-2") age = "2-3";
+    if (age === "3-4" || age === "4-5") age = "3-5";
+    if (age && UI_STRINGS.en.ageModes[age]) $("ageMode").value = age;
+  } catch (e) { /* storage unavailable: English first-time default */ }
+}
+function saveSettings() {
+  try {
+    localStorage.setItem("firststep96-lang", $("language").value);
+    localStorage.setItem("firststep96-age", $("ageMode").value);
+  } catch (e) { /* ignore */ }
+}
+
 let phoneVoices = [];
 function loadVoices() {
   if (!("speechSynthesis" in window) || !speechSynthesis.getVoices) return;
@@ -692,6 +759,8 @@ function updateVoiceNote() {
   const note = $("voiceNote");
   if (!note) return;
   const lang = $("language").value;
+  loadAudioPack(lang);
+  note.textContent = ""; note.hidden = true; return;
   if (lang === "en" || pickVoice(lang)) { note.textContent = ""; note.hidden = true; return; }
   const label = lang === "ur" ? "Urdu" : "Arabic";
   note.hidden = false;
@@ -710,6 +779,43 @@ function speakText(text, lang) {
   speechSynthesis.cancel();
   speechSynthesis.speak(utterance);
 }
+// Recorded audio pack: Urdu/Arabic/English name audio attached offline.
+// Website loads audio-<lang>.js (embedded Opus data URIs, cached once);
+// Android bundles audio/<lang>/<key>.opus. Phone TTS is fallback only.
+const audioPacks = {};
+let currentAudio = null;
+function audioKey(category, name) {
+  const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return slug(category) + "-" + slug(name);
+}
+function loadAudioPack(lang) {
+  if (audioPacks[lang]) return audioPacks[lang];
+  audioPacks[lang] = new Promise((resolve) => {
+    const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
+    if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
+    const script = document.createElement("script");
+    script.src = "audio-" + lang + ".js?v=7";
+    script.onload = done; script.onerror = () => resolve(null);
+    document.head.appendChild(script);
+  });
+  return audioPacks[lang];
+}
+async function playRecorded(category, name, lang) {
+  const key = audioKey(category, name);
+  const pack = await loadAudioPack(lang);
+  const src = (pack && pack[key]) || ("audio/" + lang + "/" + key + ".opus");
+  return new Promise((resolve) => {
+    try {
+      if (currentAudio) { currentAudio.pause(); }
+      currentAudio = new Audio(src);
+      currentAudio.onended = () => resolve(true);
+      currentAudio.onerror = () => resolve(false);
+      const p = currentAudio.play();
+      if (p && p.catch) p.catch(() => resolve(false));
+      setTimeout(() => resolve(true), 4000);
+    } catch (e) { resolve(false); }
+  });
+}
 function speakItem(category, name, sound) {
   // Sultan lock: click speaks ONLY the localized name. No animal sound
   // (no Meow/Woof/Roar), no praise spoken, no English fallback pretending.
@@ -718,6 +824,13 @@ function speakItem(category, name, sound) {
     category === "arabic" ? "ar" : selected;
   const local = localizedName(category, name, lang);
   $("spoken").textContent = local;
+  // Recorded pack first (attached offline), phone TTS only as fallback.
+  playRecorded(category, name, lang).then((played) => {
+    if (played) return;
+    speakWithPhoneVoice(category, name, lang, local);
+  });
+}
+function speakWithPhoneVoice(category, name, lang, local) {
   loadVoices();
   if (lang !== "en" && !pickVoice(lang)) {
     // Voices may still be loading (voiceschanged). Retry once, then show
@@ -757,12 +870,35 @@ function photoPicture(category, name) {
   return '<img class="photo" src="' + src + '" alt="' + name +
     '" width="256" height="256" loading="lazy" decoding="async">';
 }
+
+// Real age filtering: changing age changes categories and item counts.
+const AGE_PLAN = {
+ "2-3": { cats:["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"], limit:12 },
+ "3-5": { cats:null, limit:999, counting:20 }
+};
+function agePlan() { return AGE_PLAN[$("ageMode").value] || AGE_PLAN["3-5"]; }
+function ageItems(category) {
+  const plan = agePlan();
+  const items = data[category] || [];
+  const limit = category === "counting" && plan.counting ? plan.counting : plan.limit;
+  return items.slice(0, limit);
+}
+function applyAge() {
+  const plan = agePlan();
+  document.querySelectorAll("#categories button").forEach((b) => {
+    b.hidden = !!(plan.cats && !plan.cats.includes(b.dataset.category));
+  });
+  if (plan.cats && !plan.cats.includes(currentCategory)) currentCategory = "animals";
+  document.querySelectorAll("#categories button").forEach((b) =>
+    b.classList.toggle("active", b.dataset.category === currentCategory));
+}
+
 let currentCategory = "animals";
 function show(category) {
   currentCategory = category;
   const box = $("cards");
   box.innerHTML = "";
-  data[category].forEach(([name, pic, sound], index) => {
+  ageItems(category).forEach(([name, pic, sound], index) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "tile tile-c" + (index % 6);
@@ -782,16 +918,42 @@ function show(category) {
     });
     button.addEventListener("click", () => {
       celebrate(button);
+      openPopup(category, name, pic, labelText);
       speakItem(category, name, sound);
     });
     box.appendChild(button);
   });
 }
 
+
+function openPopup(category, name, pic, label) {
+  const popup = $("photoPopup");
+  if (!popup) return;
+  $("popupPicture").innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
+  const img = $("popupPicture").querySelector("img.photo");
+  if (img) img.addEventListener("error", () => {
+    $("popupPicture").innerHTML = svgPicture(category, name, pic);
+  });
+  $("popupName").textContent = label;
+  $("popupPraise").innerHTML = $("praise").innerHTML;
+  $("popupClose").setAttribute("aria-label", UI_STRINGS[uiLang()].close);
+  if (typeof popup.showModal === "function") { if (!popup.open) popup.showModal(); }
+  else popup.setAttribute("open", "");
+  $("popupClose").focus();
+}
+function closePopup() {
+  const popup = $("photoPopup");
+  if (!popup) return;
+  if (typeof popup.close === "function" && popup.open) popup.close();
+  else popup.removeAttribute("open");
+  if (currentAudio) currentAudio.pause();
+}
+
 Object.keys(data).forEach((category) => {
   const button = document.createElement("button");
   button.type = "button";
-  button.textContent = (category[0].toUpperCase() + category.slice(1)).replace(/([a-z])([A-Z])/g, "$1 $2");
+  button.dataset.category = category;
+  button.textContent = UI_STRINGS[uiLang()].cats[category] || category;
   button.addEventListener("click", () => {
     document.querySelectorAll("#categories button").forEach((b) => b.classList.remove("active"));
     button.classList.add("active");
@@ -800,25 +962,41 @@ Object.keys(data).forEach((category) => {
   $("categories").appendChild(button);
 });
 
+$("popupClose").addEventListener("click", closePopup);
+$("photoPopup").addEventListener("click", (event) => {
+  const r = $("photoPopup").getBoundingClientRect();
+  if (event.clientX < r.left || event.clientX > r.right ||
+      event.clientY < r.top || event.clientY > r.bottom) closePopup();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closePopup();
+});
 $("unlockBtn").addEventListener("click", () => {
-  const answer = prompt("Parent lock: what is 3 + 4?");
+  const answer = prompt(UI_STRINGS[uiLang()].prompt);
   if (answer === "7") {
     $("parentPanel").hidden = false;
-    $("spoken").textContent = "Parent area unlocked.";
+    $("spoken").textContent = UI_STRINGS[uiLang()].unlocked;
   } else {
-    $("spoken").textContent = "Still locked.";
+    $("spoken").textContent = UI_STRINGS[uiLang()].locked;
   }
 });
 $("lockBtn").addEventListener("click", () => { $("parentPanel").hidden = true; });
 
-const ageModes = {
-  "1-2": "Age 1-2: tap a big picture and hear its name and sound.",
-  "2-3": "Age 2-3: recognize objects, colours and shapes.",
-  "3-4": "Age 3-4: matching, counting and letters.",
-  "4-5": "Age 4-5: tracing, phonics, small words and simple questions."
-};
-$("language").addEventListener("change", () => { loadVoices(); show(currentCategory); });
-$("ageMode").addEventListener("change", () => { $("spoken").textContent = ageModes[$("ageMode").value]; });
+$("language").addEventListener("change", () => {
+  saveSettings(); applyLanguage(); loadVoices(); show(currentCategory);
+});
+$("ageMode").addEventListener("change", () => {
+  saveSettings(); applyAge(); show(currentCategory);
+  $("spoken").textContent = UI_STRINGS[uiLang()].ageModes[$("ageMode").value];
+});
+if (window.FIRSTSTEP_ICONS) {
+  document.querySelectorAll('link[rel="apple-touch-icon"],link[rel="icon"]').forEach((l) => {
+    const f = l.getAttribute("href"); if (window.FIRSTSTEP_ICONS[f]) l.href = window.FIRSTSTEP_ICONS[f];
+  });
+}
+restoreSettings();
+applyLanguage();
+applyAge();
 show("animals");
 loadVoices();
 
