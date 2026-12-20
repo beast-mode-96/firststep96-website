@@ -100,6 +100,18 @@ function svgPicture(category, name, pic) {
   return svgWrap(letterTile(name[0], palette[category] || "#7c3aed"), name);
 }
 
+const praiseWords = ["Well done!", "Great job!", "Super!", "Wonderful!", "You did it!"];
+let praiseIndex = 0;
+function celebrate(tile) {
+  tile.classList.remove("bounce");
+  void tile.offsetWidth; // restart the gentle bounce animation
+  tile.classList.add("bounce");
+  const word = praiseWords[praiseIndex++ % praiseWords.length];
+  $("praise").innerHTML =
+    '<span class="star" aria-hidden="true">★</span> ' + word +
+    ' <span class="star" aria-hidden="true">★</span>';
+}
+
 function speak(name) {
   $("spoken").textContent = name;
   if (!("speechSynthesis" in window)) return;
@@ -113,15 +125,18 @@ function speak(name) {
 function show(category) {
   const box = $("cards");
   box.innerHTML = "";
-  data[category].forEach(([name, pic, sound]) => {
+  data[category].forEach(([name, pic, sound], index) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.className = "tile";
+    button.className = "tile tile-c" + (index % 6);
     button.setAttribute("aria-label", name);
     // Native button + click: works with mouse click, touch tap and keyboard.
     button.innerHTML = svgPicture(category, name, pic);
     button.append(document.createTextNode(name));
-    button.addEventListener("click", () => speak(sound ? name + ". " + sound : name));
+    button.addEventListener("click", () => {
+      celebrate(button);
+      speak(sound ? name + ". " + sound : name);
+    });
     box.appendChild(button);
   });
 }
@@ -130,7 +145,11 @@ Object.keys(data).forEach((category) => {
   const button = document.createElement("button");
   button.type = "button";
   button.textContent = (category[0].toUpperCase() + category.slice(1)).replace(/([a-z])([A-Z])/g, "$1 $2");
-  button.addEventListener("click", () => show(category));
+  button.addEventListener("click", () => {
+    document.querySelectorAll("#categories button").forEach((b) => b.classList.remove("active"));
+    button.classList.add("active");
+    show(category);
+  });
   $("categories").appendChild(button);
 });
 
