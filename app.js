@@ -688,7 +688,7 @@ const UI_STRINGS = {
   panel:"Parent area: language and learning choices are controlled by parents.",
   lockAgain:"Lock again",close:"Close",install:"Install FirstStep96 as an app (free, works offline):\n• Android / Chrome / Edge: tap the Install app button below, or browser menu → Install app / Add to Home Screen.\n• iPhone Safari: tap Share, then Add to Home Screen.\n• Desktop Chrome / Edge: click the install icon in the address bar, or menu → Install FirstStep96.",installBtn:"Install app",installed:"FirstStep96 is installed on this device.",footer:"No ads. Prototype only.",credits:"Photo credits",
   prompt:"Parent lock: what is 3 + 4?",unlocked:"Parent area unlocked.",locked:"Still locked.",
-  groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety"},catsLabel:"Categories",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
+  groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Categories",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
   ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۱ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
@@ -697,7 +697,7 @@ const UI_STRINGS = {
   panel:"والدین کا حصہ: زبان اور سیکھنے کے انتخاب والدین کے پاس ہیں۔",
   lockAgain:"دوبارہ بند کریں",close:"بند کریں",install:"FirstStep96 کو ایپ کی طرح لگائیں (مفت، آف لائن چلے گا):\n• اینڈرائیڈ / کروم / ایج: نیچے ایپ لگائیں والا بٹن دبائیں، یا براؤزر مینو سے ایپ لگائیں / ہوم اسکرین پر شامل کریں۔\n• آئی فون سفاری: شیئر دبائیں، پھر ہوم اسکرین پر شامل کریں۔\n• کمپیوٹر کروم / ایج: ایڈریس بار میں انسٹال کا نشان دبائیں، یا مینو سے FirstStep96 لگائیں۔",installBtn:"ایپ لگائیں",installed:"FirstStep96 اس ڈیوائس پر لگ چکا ہے۔",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",
   prompt:"والدین کا تالا: 3 + 4 کتنا ہوتا ہے؟",unlocked:"والدین کا حصہ کھل گیا۔",locked:"ابھی بند ہے۔",
-  groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت"},catsLabel:"درجے",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
+  groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"درجے",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
   ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
  ar:{dir:"rtl",ages:"من عمر ١ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
@@ -706,7 +706,7 @@ const UI_STRINGS = {
   panel:"منطقة الوالدين: اختيار اللغة والتعلم بيد الوالدين.",
   lockAgain:"اقفل مرة أخرى",close:"إغلاق",install:"ثبّت FirstStep96 كتطبيق (مجاني، يعمل دون إنترنت):\n• أندرويد / كروم / إيدج: اضغط زر تثبيت التطبيق بالأسفل، أو من قائمة المتصفح اختر تثبيت التطبيق / إضافة إلى الشاشة الرئيسية.\n• آيفون سفاري: اضغط مشاركة، ثم إضافة إلى الشاشة الرئيسية.\n• كمبيوتر كروم / إيدج: اضغط أيقونة التثبيت في شريط العنوان، أو من القائمة اختر تثبيت FirstStep96.",installBtn:"تثبيت التطبيق",installed:"تم تثبيت FirstStep96 على هذا الجهاز.",footer:"لا إعلانات.",credits:"مصادر الصور",
   prompt:"قفل الوالدين: كم يساوي 3 + 4؟",unlocked:"تم فتح منطقة الوالدين.",locked:"ما زال مقفلاً.",
-  groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة"},catsLabel:"الفئات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
+  groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"الفئات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
   ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
@@ -722,10 +722,10 @@ function applyLanguage() {
   set("lockBtn", t.lockAgain); set("installText", t.install); set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value + " " + t.years; });
-  document.querySelectorAll("#categories button").forEach((b) => {
+  document.querySelectorAll("#categories button[data-category]").forEach((b) => {
     b.textContent = t.cats[b.dataset.category] || b.dataset.category; });
-  document.querySelectorAll("#categories .category-group-heading").forEach((h) => {
-    h.textContent = t.groups[h.dataset.group] || h.dataset.group; });
+  document.querySelectorAll("#categories .category-group-heading, #categories .category-subgroup-heading").forEach((h) => {
+    h.textContent = "🔊 " + (t.groups[h.dataset.group] || h.dataset.group); });
   $("categories").setAttribute("aria-label", t.catsLabel);
   loadAudioPack(lang);
 }
@@ -796,14 +796,16 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=9";
+    script.src = "audio-" + lang + ".js?v=11";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
   return audioPacks[lang];
 }
 async function playRecorded(category, name, lang) {
-  const key = audioKey(category, name);
+  return playAudioKey(audioKey(category, name), lang);
+}
+async function playAudioKey(key, lang) {
   const pack = await loadAudioPack(lang);
   const src = (pack && pack[key]) || ("audio/" + lang + "/" + key + ".opus");
   return new Promise((resolve) => {
@@ -814,7 +816,7 @@ async function playRecorded(category, name, lang) {
       currentAudio.onerror = () => resolve(false);
       const p = currentAudio.play();
       if (p && p.catch) p.catch(() => resolve(false));
-      setTimeout(() => resolve(true), 4000);
+      setTimeout(() => resolve(true), 9000);
     } catch (e) { resolve(false); }
   });
 }
@@ -873,12 +875,42 @@ function photoPicture(category, name) {
     '" width="256" height="256" loading="lazy" decoding="async">';
 }
 
+// Why each group exists, spoken when its heading button is pressed (Sultan).
+const GROUP_EXPLAIN = {"identification": {"en": "This group helps you recognise things. Tap a picture to hear its name.", "ur": "یہ گروپ چیزوں کی پہچان کے لیے ہے۔ تصویر دباؤ اور اس کا نام سنو۔", "ar": "هذه المجموعة تساعدك على التعرّف على الأشياء. المس الصورة واسمع اسمها."}, "animalsNature": {"en": "These are animals and nature. Tap a picture to hear its name.", "ur": "یہ جانور اور قدرت کی چیزیں ہیں۔ تصویر دباؤ اور نام سنو۔", "ar": "هذه حيوانات وأشياء من الطبيعة. المس الصورة واسمع اسمها."}, "foodGroup": {"en": "This is food we eat. Tap a picture to hear its name.", "ur": "یہ کھانے کی چیزیں ہیں۔ تصویر دباؤ اور نام سنو۔", "ar": "هذا طعام نأكله. المس الصورة واسمع اسمه."}, "bodyFamily": {"en": "These are body parts and family. Tap a picture to hear its name.", "ur": "یہ جسم کے حصے اور خاندان کے لوگ ہیں۔ تصویر دباؤ اور نام سنو۔", "ar": "هذه أجزاء الجسم وأفراد العائلة. المس الصورة واسمع الاسم."}, "homeThings": {"en": "These are things at home and things we use. Tap a picture to hear its name.", "ur": "یہ گھر کی اور استعمال کی چیزیں ہیں۔ تصویر دباؤ اور نام سنو۔", "ar": "هذه أشياء في البيت وأشياء نستخدمها. المس الصورة واسمع اسمها."}, "coloursShapes": {"en": "These are colours and shapes. Tap one to hear its name.", "ur": "یہ رنگ اور شکلیں ہیں۔ ایک دباؤ اور اس کا نام سنو۔", "ar": "هذه ألوان وأشكال. المس واحداً واسمع اسمه."}, "learning": {"en": "This group helps you learn new words, letters and counting.", "ur": "یہ گروپ نئے الفاظ، حروف اور گنتی سیکھنے کے لیے ہے۔", "ar": "هذه المجموعة تساعدك على تعلّم كلمات وحروف وعدّ جديد."}, "timeFeelings": {"en": "These are day, night and feelings. Tap one to hear its name.", "ur": "یہ دن، رات اور احساسات ہیں۔ ایک دباؤ اور نام سنو۔", "ar": "هذه النهار والليل والمشاعر. المس واحداً واسمع اسمه."}, "wordsNumbers": {"en": "These are opposite words and counting. Tap one to hear it.", "ur": "یہ الٹ الفاظ اور گنتی ہے۔ ایک دباؤ اور سنو۔", "ar": "هذه كلمات الأضداد والعدّ. المس واحداً واسمعه."}, "lettersGroup": {"en": "These are letters. Tap a letter to hear its name.", "ur": "یہ حروف ہیں۔ ایک حرف دباؤ اور اس کا نام سنو۔", "ar": "هذه حروف. المس حرفاً واسمع اسمه."}, "habitsSafety": {"en": "This group teaches good habits and how to stay safe.", "ur": "یہ گروپ اچھی عادات اور محفوظ رہنا سکھاتا ہے۔", "ar": "هذه المجموعة تعلّم العادات الحسنة وكيف تبقى آمناً."}, "goodHabits": {"en": "These are good habits for every day. Tap one to hear it.", "ur": "یہ روز کی اچھی عادات ہیں۔ ایک دباؤ اور سنو۔", "ar": "هذه عادات حسنة لكل يوم. المس واحدة واسمعها."}, "staySafe": {"en": "These keep you safe. Tap one to hear it.", "ur": "یہ تمہیں محفوظ رکھتی ہیں۔ ایک دباؤ اور سنو۔", "ar": "هذه تحافظ على سلامتك. المس واحدة واسمعها."}};
+function groupAudioKey(id) {
+  return "group-" + id.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase();
+}
+function speakGroup(id) {
+  const lang = uiLang();
+  const text = (GROUP_EXPLAIN[id] && GROUP_EXPLAIN[id][lang]) || "";
+  if (!text) return;
+  $("spoken").textContent = text;
+  // Recorded explanation first, phone TTS only as honest fallback:
+  // never speak English pretending it is Urdu/Arabic.
+  playAudioKey(groupAudioKey(id), lang).then((played) => {
+    if (played) return;
+    speakWithPhoneVoice("group", id, lang, text);
+  });
+}
 // Category button groups with headings, shown age-wise (Sultan):
 // age 2-3 sees only the identification group; age 3-5 sees every group.
 const CATEGORY_GROUPS = [
-  { id: "identification", cats: ["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"] },
-  { id: "learning", cats: ["dayNight","feelings","opposites","counting","abc","urdu","arabic"] },
-  { id: "habitsSafety", cats: ["habits","safety"] }
+  { id: "identification", cats: ["animals","fruits","vegetables","food","colours","shapes","body","family","home","clothes","transport","weather"], subgroups: [
+    { id: "animalsNature", cats: ["animals","weather"] },
+    { id: "foodGroup", cats: ["fruits","vegetables","food"] },
+    { id: "bodyFamily", cats: ["body","family"] },
+    { id: "homeThings", cats: ["home","clothes","transport"] },
+    { id: "coloursShapes", cats: ["colours","shapes"] }
+  ] },
+  { id: "learning", cats: ["dayNight","feelings","opposites","counting","abc","urdu","arabic"], subgroups: [
+    { id: "timeFeelings", cats: ["dayNight","feelings"] },
+    { id: "wordsNumbers", cats: ["opposites","counting"] },
+    { id: "lettersGroup", cats: ["abc","urdu","arabic"] }
+  ] },
+  { id: "habitsSafety", cats: ["habits","safety"], subgroups: [
+    { id: "goodHabits", cats: ["habits"] },
+    { id: "staySafe", cats: ["safety"] }
+  ] }
 ];
 // Real age filtering: changing age changes categories and item counts.
 const AGE_PLAN = {
@@ -894,17 +926,21 @@ function ageItems(category) {
 }
 function applyAge() {
   const plan = agePlan();
-  document.querySelectorAll("#categories button").forEach((b) => {
+  document.querySelectorAll("#categories button[data-category]").forEach((b) => {
     b.hidden = !!(plan.cats && !plan.cats.includes(b.dataset.category));
   });
   // Hide a whole group (heading + buttons) when none of its categories
   // are allowed for this age, so no empty heading is left on screen.
+  document.querySelectorAll("#categories .category-subgroup").forEach((sub) => {
+    const buttons = sub.querySelectorAll("button[data-category]");
+    sub.hidden = Array.from(buttons).every((b) => b.hidden);
+  });
   document.querySelectorAll("#categories .category-group").forEach((group) => {
-    const buttons = group.querySelectorAll("button");
+    const buttons = group.querySelectorAll("button[data-category]");
     group.hidden = Array.from(buttons).every((b) => b.hidden);
   });
   if (plan.cats && !plan.cats.includes(currentCategory)) currentCategory = "animals";
-  document.querySelectorAll("#categories button").forEach((b) =>
+  document.querySelectorAll("#categories button[data-category]").forEach((b) =>
     b.classList.toggle("active", b.dataset.category === currentCategory));
 }
 
@@ -968,26 +1004,52 @@ CATEGORY_GROUPS.forEach((group) => {
   const section = document.createElement("section");
   section.className = "category-group";
   section.dataset.group = group.id;
-  const heading = document.createElement("h2");
+  const heading = document.createElement("button");
+  heading.type = "button";
   heading.className = "category-group-heading";
   heading.dataset.group = group.id;
-  heading.textContent = UI_STRINGS[uiLang()].groups[group.id] || group.id;
+  heading.dataset.groupExplain = group.id;
+  heading.textContent = "🔊 " + (UI_STRINGS[uiLang()].groups[group.id] || group.id);
+  heading.addEventListener("click", () => speakGroup(group.id));
   section.appendChild(heading);
-  const buttons = document.createElement("div");
-  buttons.className = "category-buttons";
-  group.cats.forEach((category) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.dataset.category = category;
-    button.textContent = UI_STRINGS[uiLang()].cats[category] || category;
-    button.addEventListener("click", () => {
-      document.querySelectorAll("#categories button").forEach((b) => b.classList.remove("active"));
-      button.classList.add("active");
-      show(category);
+  const makeButtons = (cats) => {
+    const buttons = document.createElement("div");
+    buttons.className = "category-buttons";
+    cats.forEach((category) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.category = category;
+      button.textContent = UI_STRINGS[uiLang()].cats[category] || category;
+      button.addEventListener("click", () => {
+        document.querySelectorAll("#categories button[data-category]").forEach((b) => b.classList.remove("active"));
+        button.classList.add("active");
+        show(category);
+      });
+      buttons.appendChild(button);
     });
-    buttons.appendChild(button);
-  });
-  section.appendChild(buttons);
+    return buttons;
+  };
+  if (group.subgroups) {
+    // Every area grouped (Sultan): subgroup headings inside the one box,
+    // each with its own heading inside the one buttons box.
+    group.subgroups.forEach((sub) => {
+      const subSection = document.createElement("section");
+      subSection.className = "category-subgroup";
+      subSection.dataset.group = sub.id;
+      const subHeading = document.createElement("button");
+      subHeading.type = "button";
+      subHeading.className = "category-subgroup-heading";
+      subHeading.dataset.group = sub.id;
+      subHeading.dataset.groupExplain = sub.id;
+      subHeading.textContent = "🔊 " + (UI_STRINGS[uiLang()].groups[sub.id] || sub.id);
+      subHeading.addEventListener("click", () => speakGroup(sub.id));
+      subSection.appendChild(subHeading);
+      subSection.appendChild(makeButtons(sub.cats));
+      section.appendChild(subSection);
+    });
+  } else {
+    section.appendChild(makeButtons(group.cats));
+  }
   $("categories").appendChild(section);
 });
 
@@ -1059,7 +1121,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=9").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=11").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
