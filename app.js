@@ -1,8 +1,9 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 
-// Real WebP photo pack for recognition categories (photos/*.webp, cached
-// once for offline play). Abstract categories keep clear SVG/text tiles.
+// Real WebP photo pack for recognition categories. Live website uses
+// embedded data URIs from photos-data.js (cached once for offline play);
+// the Android app bundles photos/*.webp. Abstract categories keep SVG.
 const data = {
     animals: [["Cat", "cat", "Meow"], ["Dog", "dog", "Woof"], ["Lion", "lion", "Roar"], ["Elephant", "elephant", "Trumpet"], ["Horse", "horse", "Neigh"], ["Cow", "cow", "Moo"], ["Monkey", "monkey", "Chatter"], ["Rabbit", "rabbit", "Hop hop"],["Bear", "bear"],["Tiger", "tiger"],["Zebra", "zebra"],["Giraffe", "giraffe"],["Kangaroo", "kangaroo"],["Penguin", "penguin"],["Owl", "owl"],["Fish", "fish"],["Butterfly", "butterfly"],["Frog", "frog"],["Duck", "duck"],["Goat", "goat"],["Sheep", "sheep"]],
     fruits: [["Apple", "apple"], ["Banana", "banana"], ["Mango", "mango"], ["Orange", "orange"], ["Grapes", "grapes"], ["Strawberry", "strawberry"], ["Pineapple", "pineapple"], ["Watermelon", "watermelon"],["Pear", "pear"],["Peach", "peach"],["Plum", "plum"],["Lemon", "lemon"],["Kiwi", "kiwi"],["Cherry", "cherry"],["Coconut", "coconut"],["Dates", "dates"]],
@@ -743,13 +744,17 @@ if ("speechSynthesis" in window && speechSynthesis.addEventListener) {
 }
 
 const PHOTO_SET = new Set(window.FIRSTSTEP_PHOTOS || []);
+const PHOTO_DATA = window.FIRSTSTEP_PHOTO_DATA || {};
 function photoSlug(text) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 function photoPicture(category, name) {
   const file = photoSlug(category) + "-" + photoSlug(name) + ".webp";
-  if (!PHOTO_SET.has(file)) return "";
-  return '<img class="photo" src="photos/' + file + '" alt="' + name +
+  // Prefer the embedded data URI (live website), then the bundled
+  // photos/ file (Android app / local), then SVG fallback in show().
+  const src = PHOTO_DATA[file] || (PHOTO_SET.has(file) ? "photos/" + file : "");
+  if (!src) return "";
+  return '<img class="photo" src="' + src + '" alt="' + name +
     '" width="256" height="256" loading="lazy" decoding="async">';
 }
 let currentCategory = "animals";
