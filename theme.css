@@ -41,6 +41,7 @@ nav button.active{background:linear-gradient(180deg,#f472b6,#db2777);box-shadow:
  45%{transform:scale(1.35) rotate(18deg);opacity:1}100%{transform:scale(1) rotate(0);opacity:1}}
 #praise{min-height:3.2rem;text-align:center;font-size:1.8rem;font-weight:900;color:#db2777;margin:.6rem 0 0}
 #praise .star{display:inline-block;color:#f59e0b;animation:star-pop .5s ease both}
+.voice-note{text-align:center;font-size:1rem;font-weight:700;color:#b45309;background:#fffbeb;border:3px solid #fcd34d;border-radius:18px;padding:.7rem}
 #spoken{text-align:center;font-size:1.5rem;font-weight:800;color:#0369a1;min-height:2rem}
 footer{text-align:center;padding:1rem;color:#475569;font-weight:700}
 @media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:.75rem}
