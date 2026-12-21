@@ -1098,6 +1098,7 @@ function applyAge() {
     activeCategory = null;
   refreshCategories();
   applyMatchingVisibility();
+  syncChoiceButtons();
 }
 
 // Matching game (Day 1, age 3-5 only): show one photo, tap the same
@@ -1335,6 +1336,9 @@ $("language").addEventListener("change", () => {
 $("ageMode").addEventListener("change", () => {
   activeCategory = null; openSubgroup = null; // age change: buttons visible age-wise, cards close
   saveSettings(); applyAge();
+  // Sultan 2026-12-21: selected age button colour changes on click,
+  // never on refresh. Sync highlight now, at click time.
+  syncChoiceButtons();
   updateAgeLine();
 });
 if (window.FIRSTSTEP_ICONS) {
@@ -1386,7 +1390,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=34").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=35").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
