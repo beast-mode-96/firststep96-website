@@ -828,7 +828,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=36";
+    script.src = "audio-" + lang + ".js?v=37";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -1228,10 +1228,9 @@ function closePopup() {
 // Separate box per main group, exactly like Sultan's photo:
 // Identification box, Learning box, Habits & Safety box. Inside each
 // box: subgroup pills with 🔊, then bright category buttons.
-const CATEGORY_COLOUR = {animals:0,weather:5,fruits:1,vegetables:5,food:1,
-  body:3,family:0,home:4,clothes:2,transport:3,colours:2,shapes:3,
-  dayNight:4,feelings:0,opposites:2,counting:3,abc:2,urdu:5,arabic:1,
-  habits:5,safety:1};
+// Sultan 2026-12-21: every category button its own colour, no two
+// buttons on the page share a colour (21 categories, 21 hues).
+const CATEGORY_COLOUR = {animals:0, fruits:1, vegetables:2, food:3, colours:4, shapes:5, body:6, family:7, home:8, clothes:9, transport:10, weather:11, dayNight:12, feelings:13, opposites:14, counting:15, abc:16, urdu:17, arabic:18, habits:19, safety:20};
 CATEGORY_GROUPS.forEach((group) => {
   const box = document.createElement("section");
   box.className = "group-box";
@@ -1408,7 +1407,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=36").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=37").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });

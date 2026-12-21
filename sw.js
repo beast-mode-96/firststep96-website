@@ -1,9 +1,9 @@
 "use strict";
-const CACHE_NAME = "firststep96-v36";
+const CACHE_NAME = "firststep96-v37";
 // Audio packs are NOT precached: only the selected language pack is
 // fetched by app.js on load/language change and runtime-cached by the
 // fetch handler below, so one-language users do not download all three.
-const CACHE_FILES = ["./", "index.html", "theme.css?v=36", "app.js?v=36", "manifest.webmanifest", "photos-manifest.js?v=36", "photos-data.js?v=36", "credits.html", "icons-data.js?v=36", "icon.svg"];
+const CACHE_FILES = ["./", "index.html", "theme.css?v=37", "app.js?v=37", "manifest.webmanifest", "photos-manifest.js?v=37", "photos-data.js?v=37", "credits.html", "icons-data.js?v=37", "icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

@@ -113,12 +113,27 @@ footer{text-align:center;padding:1rem;color:#475569;font-weight:700}
 .category-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;width:100%}
 .category-item{display:flex;align-items:stretch;gap:.4rem;min-width:0}
 nav button.category-btn{flex:1 1 auto;width:auto;min-width:0;min-height:64px;color:#fff;font-size:1.2rem;border:4px solid #ffffffcc}
-.cat-c0{background:linear-gradient(180deg,#ec4899,#db2777);box-shadow:0 5px 0 #9d174d}
-.cat-c1{background:linear-gradient(180deg,#fb923c,#ea580c);box-shadow:0 5px 0 #9a3412}
-.cat-c2{background:linear-gradient(180deg,#a78bfa,#7c3aed);box-shadow:0 5px 0 #5b21b6}
-.cat-c3{background:linear-gradient(180deg,#38bdf8,#0284c7);box-shadow:0 5px 0 #075985}
-.cat-c4{background:linear-gradient(180deg,#facc15,#eab308);box-shadow:0 5px 0 #a16207;color:#713f12}
-.cat-c5{background:linear-gradient(180deg,#4ade80,#16a34a);box-shadow:0 5px 0 #166534}
+.cat-c0{background:linear-gradient(180deg,hsl(0,85%,55%),hsl(0,85%,42%));box-shadow:0 5px 0 hsl(0,85%,30%)}
+.cat-c1{background:linear-gradient(180deg,hsl(17,85%,55%),hsl(17,85%,42%));box-shadow:0 5px 0 hsl(17,85%,30%)}
+.cat-c2{background:linear-gradient(180deg,hsl(34,85%,55%),hsl(34,85%,42%));box-shadow:0 5px 0 hsl(34,85%,30%)}
+.cat-c3{background:linear-gradient(180deg,hsl(51,85%,55%),hsl(51,85%,42%));box-shadow:0 5px 0 hsl(51,85%,30%)}
+.cat-c4{background:linear-gradient(180deg,hsl(68,85%,55%),hsl(68,85%,42%));box-shadow:0 5px 0 hsl(68,85%,30%)}
+.cat-c5{background:linear-gradient(180deg,hsl(85,85%,55%),hsl(85,85%,42%));box-shadow:0 5px 0 hsl(85,85%,30%)}
+.cat-c6{background:linear-gradient(180deg,hsl(102,85%,55%),hsl(102,85%,42%));box-shadow:0 5px 0 hsl(102,85%,30%)}
+.cat-c7{background:linear-gradient(180deg,hsl(119,85%,55%),hsl(119,85%,42%));box-shadow:0 5px 0 hsl(119,85%,30%)}
+.cat-c8{background:linear-gradient(180deg,hsl(136,85%,55%),hsl(136,85%,42%));box-shadow:0 5px 0 hsl(136,85%,30%)}
+.cat-c9{background:linear-gradient(180deg,hsl(153,85%,55%),hsl(153,85%,42%));box-shadow:0 5px 0 hsl(153,85%,30%)}
+.cat-c10{background:linear-gradient(180deg,hsl(170,85%,55%),hsl(170,85%,42%));box-shadow:0 5px 0 hsl(170,85%,30%)}
+.cat-c11{background:linear-gradient(180deg,hsl(187,85%,55%),hsl(187,85%,42%));box-shadow:0 5px 0 hsl(187,85%,30%)}
+.cat-c12{background:linear-gradient(180deg,hsl(204,85%,55%),hsl(204,85%,42%));box-shadow:0 5px 0 hsl(204,85%,30%)}
+.cat-c13{background:linear-gradient(180deg,hsl(221,85%,55%),hsl(221,85%,42%));box-shadow:0 5px 0 hsl(221,85%,30%)}
+.cat-c14{background:linear-gradient(180deg,hsl(238,85%,55%),hsl(238,85%,42%));box-shadow:0 5px 0 hsl(238,85%,30%)}
+.cat-c15{background:linear-gradient(180deg,hsl(255,85%,55%),hsl(255,85%,42%));box-shadow:0 5px 0 hsl(255,85%,30%)}
+.cat-c16{background:linear-gradient(180deg,hsl(272,85%,55%),hsl(272,85%,42%));box-shadow:0 5px 0 hsl(272,85%,30%)}
+.cat-c17{background:linear-gradient(180deg,hsl(289,85%,55%),hsl(289,85%,42%));box-shadow:0 5px 0 hsl(289,85%,30%)}
+.cat-c18{background:linear-gradient(180deg,hsl(306,85%,55%),hsl(306,85%,42%));box-shadow:0 5px 0 hsl(306,85%,30%)}
+.cat-c19{background:linear-gradient(180deg,hsl(323,85%,55%),hsl(323,85%,42%));box-shadow:0 5px 0 hsl(323,85%,30%)}
+.cat-c20{background:linear-gradient(180deg,hsl(340,85%,55%),hsl(340,85%,42%));box-shadow:0 5px 0 hsl(340,85%,30%)}
 nav button.category-btn.active{outline:6px solid #7c2d12;outline-offset:2px;filter:saturate(1.5) brightness(1.12);transform:scale(1.05);box-shadow:0 0 0 5px #fde68a,0 14px 28px #0004}
 .category-cards-panel{margin-top:1rem}
 [dir="rtl"] .accordion-chevron{display:inline-block;transform:scaleX(-1)}
@@ -126,7 +141,8 @@ nav button.category-btn.active{outline:6px solid #7c2d12;outline-offset:2px;filt
 .category-cards-section{display:grid;gap:.6rem;margin-top:1rem;width:100%}
 .category-cards-title{justify-self:start;padding:.35rem 1rem;border-radius:999px;color:#fff;font-size:1.05rem;font-weight:900;box-shadow:0 3px 0 #0002}
 [dir="rtl"] .category-cards-title{justify-self:end}
-.category-cards-title.cat-c4{color:#713f12}
+.category-cards-title.cat-c3,.category-cards-title.cat-c4{color:#713f12}
+nav button.category-btn.cat-c3,nav button.category-btn.cat-c4{color:#713f12}
 
 /* Matching game (Day 1): age 3-5 only, big tap targets. */
 .matching-game{display:grid;gap:.7rem;width:100%;margin:0;padding:1rem;border-radius:28px;background:linear-gradient(180deg,#fed7aa,#ffedd5);border:6px solid #ea580c;box-shadow:0 0 0 4px #ffffff,0 10px 0 #9a3412,0 18px 28px #9a341255;text-align:center}
