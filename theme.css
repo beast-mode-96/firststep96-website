@@ -118,7 +118,7 @@ nav button.category-btn.active{outline:6px solid #7c2d12;outline-offset:2px;filt
 .category-cards-title.cat-c4{color:#713f12}
 
 /* Matching game (Day 1): age 3-5 only, big tap targets. */
-.matching-game{margin:1rem auto;padding:1rem;border-radius:28px;background:#fff7ed;border:4px solid #fdba74;text-align:center;max-width:760px}
+.matching-game{display:grid;gap:.7rem;width:100%;margin:0;padding:1rem;border-radius:28px;background:linear-gradient(180deg,#fff7ed,#fdf2f8);border:4px solid #fdba74;box-shadow:inset 0 0 0 3px #ffffff88,0 6px 16px #38bdf822;text-align:center}
 .matching-game h2{margin:.2rem 0;color:#9a3412;font-size:1.8rem}
 #matchingPrompt{font-size:1.3rem;font-weight:900;color:#7c3aed;margin:.3rem 0 .8rem}
 .matching-target{display:grid;justify-items:center;margin-bottom:.9rem}
