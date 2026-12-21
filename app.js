@@ -1301,10 +1301,11 @@ CATEGORY_GROUPS.forEach((group) => {
     box.appendChild(section);
   });
   $("categories").appendChild(box);
-  // Sultan 2026-12-21: gaming part after the Learning group box,
-  // before Habits & Safety. Each group keeps its own separate box;
-  // the game is its own separate box too (hidden for age 2-3).
-  if (group.id === "learning") $("categories").appendChild($("matchingGame"));
+  // Sultan 2026-12-21: Habits & Safety above, gaming part below.
+  // Order: Identification, Learning, Habits & Safety, Matching game
+  // last. Each group keeps its own separate box; the game is its own
+  // separate box too (hidden for age 2-3).
+  if (group.id === "habitsSafety") $("categories").appendChild($("matchingGame"));
 });
 
 $("popupClose").addEventListener("click", closePopup);
