@@ -698,17 +698,17 @@ const UI_STRINGS = {
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",footer:"No ads. Prototype only.",credits:"Photo credits",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
-  ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
+  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۲ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",footer:"کوئی اشتہار نہیں۔",credits:"تصاویر کے حوالے",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
-  ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
+  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},ageModes:{"2-3":"عمر ۲-۳: تصویر دباؤ اور نام سنو۔ صرف پہچان۔","3-5":"عمر ۳-۵: سب کچھ، حروف، گنتی، عادات اور حفاظت۔"}},
  ar:{dir:"rtl",ages:"من عمر ٢ إلى ٥ سنوات",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",footer:"لا إعلانات.",credits:"مصادر الصور",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
-  ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
+  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},ageModes:{"2-3":"العمر ٢-٣: المس الصورة واسمع اسمها. التعرف فقط.","3-5":"العمر ٣-٥: كل شيء، الحروف والعد والعادات والسلامة."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
 function updateAgeLine() {
@@ -731,7 +731,8 @@ function applyLanguage() {
   const set = (id, text) => { const el = $(id); if (el) el.textContent = text; };
   set("agesBadge", t.ages); set("mainHeading", t.heading); set("introText", t.intro);
   set("languageLabel", t.language); set("ageLabel", t.age);
-  set("installBtn", t.installBtn); set("footerText", t.footer); set("creditsLink", t.credits);
+  set("installBtn", t.installBtn);
+  if (t.match) { set("matchingTitle", t.match.title); set("matchingPrompt", t.match.prompt); set("matchingNext", t.match.next); } set("footerText", t.footer); set("creditsLink", t.credits);
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
   document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
@@ -1085,6 +1086,98 @@ function applyAge() {
   if (activeCategory && plan.cats && !plan.cats.includes(activeCategory))
     activeCategory = null;
   refreshCategories();
+  applyMatchingVisibility();
+}
+
+// Matching game (Day 1, age 3-5 only): show one photo, tap the same
+// picture from 3 choices. Correct = praise star + name audio in the
+// selected language; wrong = gentle try-again, no punishment.
+// Age 2-3 stays identification only: the game section stays hidden.
+const MATCH_CATS = ["animals","fruits","vegetables","food","body","family","home","clothes","transport","weather"];
+let matchRound = null;
+function matchPool() {
+  const pool = [];
+  MATCH_CATS.forEach((cat) => (data[cat] || []).forEach(([name, pic, sound]) =>
+    pool.push({ cat, name, pic, sound })));
+  return pool;
+}
+function shuffled(list) {
+  const a = list.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function makeMatchCard(item, isChoice) {
+  const card = document.createElement(isChoice ? "button" : "div");
+  if (isChoice) card.type = "button";
+  card.className = "match-card";
+  card.dataset.matchName = item.name;
+  card.dataset.matchCategory = item.cat;
+  const label = localizedName(item.cat, item.name, $("language").value);
+  card.setAttribute("aria-label", label);
+  card.innerHTML = photoPicture(item.cat, item.name) || svgPicture(item.cat, item.name, item.pic);
+  const text = document.createElement("span");
+  text.textContent = label;
+  card.appendChild(text);
+  const img = card.querySelector("img.photo");
+  if (img) img.addEventListener("error", () => {
+    card.innerHTML = svgPicture(item.cat, item.name, item.pic);
+    card.appendChild(text);
+  });
+  return card;
+}
+function newMatchRound() {
+  const pool = matchPool();
+  const target = pool[Math.floor(Math.random() * pool.length)];
+  const others = shuffled(pool.filter((x) =>
+    !(x.cat === target.cat && x.name === target.name))).slice(0, 2);
+  matchRound = { target, choices: shuffled([target].concat(others)), done: false };
+  renderMatchRound();
+}
+function renderMatchRound() {
+  const section = $("matchingGame");
+  if (!section || !matchRound) return;
+  const t = UI_STRINGS[uiLang()].match;
+  if (t) { $("matchingTitle").textContent = t.title;
+    $("matchingPrompt").textContent = t.prompt;
+    $("matchingNext").textContent = t.next; }
+  const targetBox = $("matchingTarget");
+  targetBox.innerHTML = "";
+  targetBox.appendChild(makeMatchCard(matchRound.target, false));
+  const box = $("matchingChoices");
+  box.innerHTML = "";
+  matchRound.choices.forEach((item) => {
+    const card = makeMatchCard(item, true);
+    card.addEventListener("click", () => answerMatch(item, card));
+    box.appendChild(card);
+  });
+  if (!matchRound.done) $("matchingFeedback").textContent = "";
+}
+function answerMatch(item, card) {
+  if (!matchRound || matchRound.done) return;
+  const target = matchRound.target;
+  if (item.cat === target.cat && item.name === target.name) {
+    matchRound.done = true;
+    card.classList.add("correct");
+    lastPraiseIndex = praiseIndex++;
+    renderPraise();
+    $("matchingFeedback").innerHTML = $("praise").innerHTML;
+    speakItem(target.cat, target.name, target.sound);
+  } else {
+    card.classList.add("try-again");
+    const t = UI_STRINGS[uiLang()].match;
+    $("matchingFeedback").textContent = t ? t.tryAgain : "Try again!";
+  }
+}
+function applyMatchingVisibility() {
+  const section = $("matchingGame");
+  if (!section) return;
+  const show = $("ageMode").value === "3-5";
+  section.hidden = !show;
+  if (show && !matchRound) newMatchRound();
+  else if (show) renderMatchRound();
 }
 
 function openPopup(category, name, pic, label) {
@@ -1221,7 +1314,7 @@ document.addEventListener("keydown", (event) => {
 });
 $("language").addEventListener("change", () => {
   activeCategory = null; openSubgroup = null; // language change: buttons stay visible, cards close
-  saveSettings(); applyLanguage(); loadVoices(); refreshCategories();
+  saveSettings(); applyLanguage(); loadVoices(); refreshCategories(); applyMatchingVisibility();
 });
 $("ageMode").addEventListener("change", () => {
   activeCategory = null; openSubgroup = null; // age change: buttons visible age-wise, cards close
@@ -1235,6 +1328,7 @@ if (window.FIRSTSTEP_ICONS) {
     const f = l.getAttribute("href"); if (window.FIRSTSTEP_ICONS[f]) l.href = window.FIRSTSTEP_ICONS[f];
   });
 }
+if ($("matchingNext")) $("matchingNext").addEventListener("click", newMatchRound);
 restoreSettings();
 applyLanguage();
 applyAge();
@@ -1268,7 +1362,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=27").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=31").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });

@@ -116,3 +116,19 @@ nav button.category-btn.active{outline:6px solid #7c2d12;outline-offset:2px;filt
 .category-cards-title{justify-self:start;padding:.35rem 1rem;border-radius:999px;color:#fff;font-size:1.05rem;font-weight:900;box-shadow:0 3px 0 #0002}
 [dir="rtl"] .category-cards-title{justify-self:end}
 .category-cards-title.cat-c4{color:#713f12}
+
+/* Matching game (Day 1): age 3-5 only, big tap targets. */
+.matching-game{margin:1rem auto;padding:1rem;border-radius:28px;background:#fff7ed;border:4px solid #fdba74;text-align:center;max-width:760px}
+.matching-game h2{margin:.2rem 0;color:#9a3412;font-size:1.8rem}
+#matchingPrompt{font-size:1.3rem;font-weight:900;color:#7c3aed;margin:.3rem 0 .8rem}
+.matching-target{display:grid;justify-items:center;margin-bottom:.9rem}
+.matching-target .match-card{width:min(52vw,220px);min-height:0}
+.matching-choices{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.match-card{background:#fff;border:5px solid #fcd34d;border-radius:26px;padding:.6rem;min-height:150px;display:grid;justify-items:center;gap:.35rem;font-size:1.15rem;font-weight:900;color:#334155;cursor:pointer}
+.match-card img.photo{width:100%;max-width:170px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:20px;display:block}
+.match-card svg{width:110px;height:110px}
+.match-card.correct{border-color:#22c55e;background:#dcfce7;outline:5px solid #bbf7d0}
+.match-card.try-again{border-color:#fca5a5;background:#fef2f2}
+#matchingFeedback{min-height:2.2rem;font-size:1.5rem;font-weight:900;color:#db2777;margin:.7rem 0}
+#matchingNext{min-height:64px;min-width:170px;border-radius:999px;font-size:1.3rem;font-weight:900}
+@media(max-width:520px){.matching-choices{gap:.55rem}.match-card{min-height:128px;padding:.45rem;font-size:1rem}.match-card svg{width:84px;height:84px}}
