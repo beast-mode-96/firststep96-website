@@ -696,7 +696,7 @@ function celebrate(tile) {
 const UI_STRINGS = {
  en:{dir:"ltr",ages:"Ages 2 to 5",heading:"Tap, click and learn!",
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
-  language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",footer:"No ads. Prototype only.",credits:"Photo credits",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
+  language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",footer:"No ads.",credits:"Photo credits",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
   match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},ageModes:{"2-3":"Age 2-3: tap a photo and hear its name. Identification only.","3-5":"Age 3-5: everything, letters, counting, habits and safety."}},
  ur:{dir:"rtl",ages:"عمر ۲ سے ۵ سال",heading:"دباؤ، کلک کرو اور سیکھو!",
@@ -828,7 +828,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=27";
+    script.src = "audio-" + lang + ".js?v=36";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -839,7 +839,12 @@ async function playRecorded(category, name, lang) {
 }
 async function playAudioKey(key, lang) {
   const pack = await loadAudioPack(lang);
-  const src = (pack && pack[key]) || ("audio/" + lang + "/" + key + ".opus");
+  // Embedded pack is the live route. The audio/ file fallback only
+  // exists in the local/Android bundle (file:), never on the website,
+  // so do not request it over http(s) where it would 404.
+  const src = (pack && pack[key]) ||
+    (location.protocol === "file:" ? "audio/" + lang + "/" + key + ".opus" : "");
+  if (!src) return false;
   return new Promise((resolve) => {
     try {
       if (currentAudio) { currentAudio.pause(); }
@@ -896,9 +901,12 @@ function photoSlug(text) {
 }
 function photoPicture(category, name) {
   const file = photoSlug(category) + "-" + photoSlug(name) + ".webp";
-  // Prefer the embedded data URI (live website), then the bundled
-  // photos/ file (Android app / local), then SVG fallback in makeTile().
-  const src = PHOTO_DATA[file] || (PHOTO_SET.has(file) ? "photos/" + file : "");
+  // Prefer the embedded data URI (live website). The bundled photos/
+  // file only exists in the local/Android bundle (file:), never on the
+  // website, so do not request it over http(s) where it would 404;
+  // SVG fallback in makeTile() covers a missing embedded photo.
+  const src = PHOTO_DATA[file] ||
+    (location.protocol === "file:" && PHOTO_SET.has(file) ? "photos/" + file : "");
   if (!src) return "";
   const alt = localizedName(category, name, $("language").value);
   return '<img class="photo" src="' + src + '" alt="' + alt +
@@ -1369,10 +1377,20 @@ function isStandaloneApp() {
   return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) ||
     navigator.standalone === true;
 }
+function isIOSDevice() {
+  // Apple mobile browsers never fire beforeinstallprompt, so the
+  // Install button would be dead there. Sultan's rule is only the
+  // Install app button with no instruction text on the page, so hide
+  // the button on those devices instead of showing a dead control.
+  // Release notes carry the home-screen note for parents.
+  const ua = navigator.userAgent || "";
+  return /iPhone|iPad|iPod/.test(ua) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+}
 window.addEventListener("beforeinstallprompt", (event) => {
   event.preventDefault();
   deferredInstallPrompt = event;
-  if (!isStandaloneApp()) $("installBtn").hidden = false;
+  if (!isStandaloneApp() && !isIOSDevice()) $("installBtn").hidden = false;
 });
 window.addEventListener("appinstalled", () => {
   deferredInstallPrompt = null;
@@ -1385,12 +1403,12 @@ $("installBtn").addEventListener("click", async () => {
   if (choice && choice.outcome === "accepted") $("installBtn").hidden = true;
   deferredInstallPrompt = null;
 });
-if (isStandaloneApp()) $("installBtn").hidden = true;
+if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=35").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=36").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
