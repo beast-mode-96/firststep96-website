@@ -718,6 +718,16 @@ function updateAgeLine() {
   const el = $("ageLine") || $("spoken");
   if (el && t.ageModes[age]) el.textContent = t.ageModes[age];
 }
+function syncChoiceButtons() {
+  const t = UI_STRINGS[uiLang()];
+  document.querySelectorAll(".age-btn").forEach((b) => {
+    const on = b.dataset.age === $("ageMode").value;
+    b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on));
+    b.textContent = b.dataset.age + " " + t.years; });
+  document.querySelectorAll(".lang-btn").forEach((b) => {
+    const on = b.dataset.lang === $("language").value;
+    b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
+}
 function applyLanguage() {
   const lang = uiLang(); const t = UI_STRINGS[lang];
   document.documentElement.lang = lang === "ur" ? "ur" : lang === "ar" ? "ar" : "en";
@@ -750,6 +760,7 @@ function applyLanguage() {
   $("categories").setAttribute("aria-label", t.catsLabel);
   const popupClose = $("popupClose");
   if (popupClose) popupClose.setAttribute("aria-label", t.close);
+  syncChoiceButtons();
   updateAgeLine();
   renderPraise();
   loadAudioPack(lang);
@@ -1334,6 +1345,14 @@ if (window.FIRSTSTEP_ICONS) {
   });
 }
 if ($("matchingNext")) $("matchingNext").addEventListener("click", newMatchRound);
+document.querySelectorAll(".age-btn").forEach((b) => b.addEventListener("click", () => {
+  if ($("ageMode").value === b.dataset.age) return;
+  $("ageMode").value = b.dataset.age;
+  $("ageMode").dispatchEvent(new Event("change")); }));
+document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", () => {
+  if ($("language").value === b.dataset.lang) return;
+  $("language").value = b.dataset.lang;
+  $("language").dispatchEvent(new Event("change")); }));
 restoreSettings();
 applyLanguage();
 applyAge();
@@ -1367,7 +1386,7 @@ if (isStandaloneApp()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=31").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=34").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
