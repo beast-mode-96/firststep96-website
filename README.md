@@ -1,8 +1,8 @@
-# FirstStep96 – Free Learning App for Kids Ages 2 to 5
+# FirstStep Education – Free Learning App for Kids Ages 2 to 5
 
 **Live app: https://beast-mode-96.github.io/firststep96-website/**
 
-FirstStep96 is a free early learning app for children ages 2 to 5 in
+FirstStep Education (FirstStep96) is a free early learning app for children ages 2 to 5 in
 Urdu, English and Arabic. Children tap big real photos and hear the
 name spoken in the selected language: animals, weather, fruits,
 vegetables, food, body, family, home, clothes, transport, colours,
