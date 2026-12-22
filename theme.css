@@ -197,7 +197,9 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
    the score footer below the fold until the boxes exist, so it never
    visibly jumps (measured CLS culprit was the footer). The install
    row keeps its height when the button hides on iPhone/installed.
-   Off-screen boxes skip rendering until scrolled near. */
+   Skipping off-screen box rendering was removed the same
+   day: Sultan reported the age 2-3 page broke on his phone, and a
+   skipped tall identification box can stay blank after an age
+   switch on Chrome Android. Boxes always render normally. */
 #categories{min-height:100vh}
 #installSection{min-height:60px}
-.group-box,.matching-game,.different-game,.tracing-game{content-visibility:auto;contain-intrinsic-size:auto 640px}

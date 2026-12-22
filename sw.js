@@ -1,12 +1,12 @@
 "use strict";
-const CACHE_NAME = "firststep96-v47";
+const CACHE_NAME = "firststep96-v48";
 // Click-only packs (Sultan, 2026-12-22): initial load precaches only
 // the small shell. No photo and no audio is precached. A photo/audio
 // pack file is downloaded the first time its category/item is
 // pressed, runtime-cached by the fetch handler below, and then
 // plays offline. Shell pages stay network-first so updates show.
-const CACHE_FILES = ["./", "index.html", "theme.min.css?v=47",
-  "app.min.js?v=47", "manifest.webmanifest", "icon.svg"];
+const CACHE_FILES = ["./", "index.html", "theme.min.css?v=48",
+  "app.min.js?v=48", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
