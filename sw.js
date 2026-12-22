@@ -1,9 +1,9 @@
 "use strict";
-const CACHE_NAME = "firststep96-v40";
+const CACHE_NAME = "firststep96-v41";
 // Audio packs are NOT precached: only the selected language pack is
 // fetched by app.js on load/language change and runtime-cached by the
 // fetch handler below, so one-language users do not download all three.
-const CACHE_FILES = ["./", "index.html", "theme.css?v=40", "app.js?v=40", "manifest.webmanifest", "photos-manifest.js?v=40", "photos-data.js?v=40", "credits.html", "icons-data.js?v=40", "icon.svg"];
+const CACHE_FILES = ["./", "index.html", "theme.css?v=41", "app.js?v=41", "manifest.webmanifest", "photos-manifest.js?v=41", "photos-data.js?v=41", "credits.html", "privacy.html", "icons-data.js?v=41", "icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -27,11 +27,15 @@ self.addEventListener("activate", (event) => {
 // cache fallback keeps offline play after the first load.
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  // Child safety: never intercept or cache cross-origin requests.
+  if (new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+        }
         return response;
       })
       .catch(() => caches.match(event.request, { ignoreSearch: true }))
