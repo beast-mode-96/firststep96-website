@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=60";
+    script.src = "art.min.js?v=61";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -550,7 +550,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=60";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=61";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -647,7 +647,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=60";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=61";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
@@ -746,7 +746,7 @@ const ALL_CATEGORIES = CATEGORY_GROUPS.flatMap((g) => g.cats);
 function makeTile(category, name, pic, sound, index) {
   const button = document.createElement("button");
   button.type = "button";
-  button.className = "tile tile-c" + (index % 6);
+  button.className = "tile tile-c" + index;
   button.dataset.itemCategory = category;
   const label = localizedName(category, name,
     category === "urdu" ? "ur" : category === "arabic" ? "ar" : $("language").value);
@@ -942,8 +942,8 @@ function renderMatchRound() {
   targetBox.appendChild(makeMatchCard(matchRound.target, false));
   const box = $("matchingChoices");
   box.innerHTML = "";
-  matchRound.choices.forEach((item) => {
-    const card = makeMatchCard(item, true);
+  matchRound.choices.forEach((item, i) => {
+    const card = makeMatchCard(item, true); card.classList.add("mc-c" + i);
     if (matchRound.done && item.cat === matchRound.target.cat && item.name === matchRound.target.name) card.classList.add("correct");
     card.addEventListener("click", () => answerMatch(item, card));
     box.appendChild(card);
@@ -1011,8 +1011,8 @@ function renderDiffRound() {
     $("differentNext").textContent = t.next; }
   const box = $("differentChoices");
   box.innerHTML = "";
-  diffRound.choices.forEach((item) => {
-    const card = makeMatchCard(item, true);
+  diffRound.choices.forEach((item, i) => {
+    const card = makeMatchCard(item, true); card.classList.add("dc-c" + i);
     if (diffRound.done && item.cat === diffRound.different.cat && item.name === diffRound.different.name) card.classList.add("correct");
     card.addEventListener("click", () => answerDiff(item, card));
     box.appendChild(card);
@@ -1259,9 +1259,9 @@ function newMemoryGame() {
   memoryStarted = true; memoryOpen = []; memoryMatched = 0; memoryGen++;
   if ($("memoryFeedback")) $("memoryFeedback").textContent = "";
   board.innerHTML = "";
-  shuffled(["★","♥","●","★","♥","●"]).forEach((symbol) => {
+  shuffled(["★","♥","●","★","♥","●"]).forEach((symbol, i) => {
     const card = document.createElement("button"); card.type = "button";
-    card.className = "memory-card"; card.dataset.symbol = symbol;
+    card.className = "memory-card mm-c" + i; card.dataset.symbol = symbol;
     card.textContent = "?"; card.setAttribute("aria-label", "?");
     card.addEventListener("click", () => flipMemory(card));
     board.appendChild(card);
@@ -1303,7 +1303,7 @@ let puzzlePatternIndex = Math.floor(Math.random() * PUZZLE_PATTERNS.length);
 function renderPuzzleOrder() {
   const order = $("puzzleOrder"); if (!order) return;
   order.innerHTML = puzzleOrder.map((shape, i) =>
-    `<span class="puzzle-order-chip pc-${shape.i % 6}` +
+    `<span class="puzzle-order-chip pc-${shape.i}` +
     (i < puzzleStep ? " done" : i === puzzleStep ? " current" : "") +
     `" aria-label="${shape[uiLang()] || shape.en}">${shape.symbol}</span>`).join("");
 }
@@ -1321,7 +1321,7 @@ function newPuzzle() {
       tiles.every((shape, i) => shape === puzzleOrder[i]); tries++)
     tiles = shuffled(puzzleOrder);
   board.innerHTML = tiles.map((shape) =>
-    `<button type="button" class="puzzle-tile pc-${shape.i % 6}" ` +
+    `<button type="button" class="puzzle-tile pc-${shape.i}" ` +
     `data-symbol="${shape.symbol}" aria-label="${shape[uiLang()] || shape.en}">` +
     `${shape.symbol}</button>`).join("");
 }
@@ -1518,7 +1518,8 @@ function closePopup() {
 // Sultan 2026-12-21: every category button its own colour, no two
 // buttons on the page share a colour (21 categories, 21 hues).
 const CATEGORY_COLOUR = {animals:0, fruits:1, vegetables:2, food:3, colours:4, shapes:5, body:6, family:7, home:8, clothes:9, transport:10, weather:11, dayNight:12, feelings:13, opposites:14, counting:15, abc:16, urdu:17, arabic:18, habits:19, safety:20};
-CATEGORY_GROUPS.forEach((group) => {
+let subColourIndex = 0;
+CATEGORY_GROUPS.forEach((group, groupIndex) => {
   const box = document.createElement("section");
   box.className = "group-box";
   box.dataset.group = group.id;
@@ -1530,7 +1531,7 @@ CATEGORY_GROUPS.forEach((group) => {
   heading.textContent = UI_STRINGS[uiLang()].groups[group.id] || group.id;
   const groupSound = document.createElement("button");
   groupSound.type = "button";
-  groupSound.className = "group-sound-btn";
+  groupSound.className = "group-sound-btn snd-c" + groupIndex;
   groupSound.dataset.groupExplain = group.id;
   groupSound.textContent = "🔊";
   groupSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[group.id] || group.id);
@@ -1546,7 +1547,7 @@ CATEGORY_GROUPS.forEach((group) => {
     subHeader.className = "category-subgroup-header";
     const subHeading = document.createElement("button");
     subHeading.type = "button";
-    subHeading.className = "category-subgroup-heading";
+    subHeading.className = "category-subgroup-heading sub-c" + subColourIndex;
     subHeading.dataset.subgroupToggle = sub.id;
     subHeading.setAttribute("aria-expanded", "true");
     subHeading.setAttribute("aria-pressed", "false");
@@ -1562,7 +1563,7 @@ CATEGORY_GROUPS.forEach((group) => {
     subHeading.addEventListener("click", () => toggleSubgroup(sub.id));
     const subSound = document.createElement("button");
     subSound.type = "button";
-    subSound.className = "group-sound-btn";
+    subSound.className = "group-sound-btn snd-c" + (3 + subColourIndex); subColourIndex++;
     subSound.dataset.subgroupExplain = sub.id;
     subSound.textContent = "🔊";
     subSound.setAttribute("aria-label", UI_STRINGS[uiLang()].groups[sub.id] || sub.id);
@@ -1742,7 +1743,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=60").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=61").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
