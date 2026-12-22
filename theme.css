@@ -159,3 +159,12 @@ nav button.category-btn.cat-c3,nav button.category-btn.cat-c4{color:#713f12}
 #matchingFeedback{min-height:2.2rem;font-size:1.5rem;font-weight:900;color:#db2777;margin:.7rem 0}
 #matchingNext{min-height:64px;min-width:170px;border-radius:999px;font-size:1.3rem;font-weight:900}
 @media(max-width:520px){.matching-choices{gap:.55rem}.match-card{min-height:128px;padding:.45rem;font-size:1rem}.match-card svg{width:84px;height:84px}}
+
+/* Find different game (Day 2): age 3-5 only, own separate box. */
+.different-game{display:grid;gap:.7rem;width:100%;margin:0;padding:1rem;border-radius:28px;background:linear-gradient(180deg,#99f6e4,#ccfbf1);border:6px solid #0d9488;box-shadow:0 0 0 4px #ffffff,0 10px 0 #115e59,0 18px 28px #115e5955;text-align:center}
+.different-game h2{margin:.2rem 0;color:#115e59;font-size:1.8rem}
+#differentPrompt{font-size:1.3rem;font-weight:900;color:#7c3aed;margin:.3rem 0 .8rem}
+.different-choices{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+#differentFeedback{min-height:2.2rem;font-size:1.5rem;font-weight:900;color:#db2777;margin:.7rem 0}
+#differentNext{min-height:64px;min-width:170px;border-radius:999px;font-size:1.3rem;font-weight:900}
+@media(max-width:520px){.different-choices{gap:.55rem}}
