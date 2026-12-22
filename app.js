@@ -698,17 +698,17 @@ const UI_STRINGS = {
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
-  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"}},
+  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter",prompt:"Draw over the dotted letter with your finger!",clear:"Clear",next:"Next"}},
  ur:{dir:"rtl",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
-  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"}},
+  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف پر لکیر پھیرو",prompt:"نقطوں والے حرف پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا"}},
  ar:{dir:"rtl",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
-  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"}}
+  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف",prompt:"ارسم فوق الحرف المنقّط بإصبعك!",clear:"امسح",next:"التالي"}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
 function updateAgeLine() {
@@ -738,7 +738,7 @@ function applyLanguage() {
   set("mainHeading", t.heading); set("introText", t.intro);
   set("languageLabel", t.language); set("ageLabel", t.age);
   set("installBtn", t.installBtn);
-  if (t.match) { set("matchingTitle", t.match.title); set("matchingPrompt", t.match.prompt); set("matchingNext", t.match.next); } if (t.diff) { set("differentTitle", t.diff.title); set("differentPrompt", t.diff.prompt); set("differentNext", t.diff.next); }
+  if (t.match) { set("matchingTitle", t.match.title); set("matchingPrompt", t.match.prompt); set("matchingNext", t.match.next); } if (t.diff) { set("differentTitle", t.diff.title); set("differentPrompt", t.diff.prompt); set("differentNext", t.diff.next); } if (t.trace) { set("tracingTitle", t.trace.title); set("tracingPrompt", t.trace.prompt); set("tracingClear", t.trace.clear); set("tracingNext", t.trace.next); }
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
   document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
@@ -824,7 +824,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=44";
+    script.src = "audio-" + lang + ".js?v=45";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -1101,7 +1101,7 @@ function applyAge() {
   if (activeCategory && plan.cats && !plan.cats.includes(activeCategory))
     activeCategory = null;
   refreshCategories();
-  applyMatchingVisibility(); applyDifferentVisibility();
+  applyMatchingVisibility(); applyDifferentVisibility(); applyTracingVisibility();
   syncChoiceButtons();
 }
 
@@ -1251,6 +1251,109 @@ function applyDifferentVisibility() {
   else if (show) renderDiffRound();
 }
 
+// Tracing (Day 3, age 3-5 only): big dotted letter/number on a
+// canvas, child draws over it with finger or mouse. Enough drawing
+// = praise star + that letter's recorded name. Clear wipes the
+// strokes, Next moves to the next letter. Age 2-3 stays
+// identification only: the section stays hidden. Nothing is saved
+// or sent anywhere; strokes live only on this canvas.
+let traceIndex = 0, traceDrawing = false, traceLast = null,
+    traceDistance = 0, traceDone = false;
+function traceItems() {
+  const lang = uiLang();
+  if (lang === "ur") return data.urdu.map(([name, glyph]) =>
+    ({ cat: "urdu", name, glyph }));
+  if (lang === "ar") return data.arabic.map(([name, glyph]) =>
+    ({ cat: "arabic", name, glyph }));
+  return data.abc.map(([name, glyph]) => ({ cat: "abc", name, glyph }))
+    .concat(data.counting.slice(0, 9).map(([name, glyph]) =>
+      ({ cat: "counting", name, glyph })));
+}
+function traceItem() {
+  const items = traceItems();
+  return items[traceIndex % items.length];
+}
+function drawTraceBoard() {
+  const canvas = $("tracingCanvas");
+  if (!canvas) return;
+  const item = traceItem();
+  canvas.dataset.traceGlyph = item.glyph;
+  canvas.dataset.traceName = item.name;
+  if (!canvas.getContext) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.font = "900 340px Arial, sans-serif";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillStyle = "#ede9fe";
+  ctx.fillText(item.glyph, canvas.width / 2, canvas.height / 2 + 10);
+  ctx.strokeStyle = "#a78bfa";
+  ctx.lineWidth = 7;
+  ctx.setLineDash([2, 20]);
+  ctx.lineCap = "round";
+  ctx.strokeText(item.glyph, canvas.width / 2, canvas.height / 2 + 10);
+  ctx.setLineDash([]);
+}
+function resetTrace() {
+  traceDistance = 0; traceDone = false; traceDrawing = false;
+  traceLast = null;
+  if ($("tracingFeedback")) $("tracingFeedback").textContent = "";
+  drawTraceBoard();
+}
+function renderTrace() {
+  const t = UI_STRINGS[uiLang()].trace;
+  if (t) { $("tracingTitle").textContent = t.title;
+    $("tracingPrompt").textContent = t.prompt;
+    $("tracingClear").textContent = t.clear;
+    $("tracingNext").textContent = t.next; }
+  resetTrace();
+}
+function tracePoint(event) {
+  const canvas = $("tracingCanvas");
+  const r = canvas.getBoundingClientRect ?
+    canvas.getBoundingClientRect() : { left: 0, top: 0, width: canvas.width, height: canvas.height };
+  const x = (event.clientX - r.left) * (canvas.width / (r.width || canvas.width));
+  const y = (event.clientY - r.top) * (canvas.height / (r.height || canvas.height));
+  return { x, y };
+}
+function traceStroke(event) {
+  const canvas = $("tracingCanvas");
+  if (!canvas || !canvas.getContext) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  const p = tracePoint(event);
+  if (traceLast) {
+    ctx.strokeStyle = "#7c3aed";
+    ctx.lineWidth = 20;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    ctx.moveTo(traceLast.x, traceLast.y);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+    traceDistance += Math.hypot(p.x - traceLast.x, p.y - traceLast.y);
+  }
+  traceLast = p;
+  if (!traceDone && traceDistance >= 500) {
+    traceDone = true;
+    const item = traceItem();
+    lastPraiseIndex = praiseIndex++;
+    renderPraise();
+    $("tracingFeedback").innerHTML = $("praise").innerHTML;
+    speakItem(item.cat, item.name);
+  }
+}
+function applyTracingVisibility() {
+  const section = $("tracingGame");
+  if (!section) return;
+  const show = $("ageMode").value === "3-5";
+  section.hidden = !show;
+  if (show) renderTrace();
+}
+
 function openPopup(category, name, pic, label) {
   const popup = $("photoPopup");
   if (!popup) return;
@@ -1375,7 +1478,7 @@ CATEGORY_GROUPS.forEach((group) => {
   // Order: Identification, Learning, Habits & Safety, Matching game
   // last. Each group keeps its own separate box; the game is its own
   // separate box too (hidden for age 2-3).
-  if (group.id === "habitsSafety") { $("categories").appendChild($("matchingGame")); $("categories").appendChild($("differentGame")); }
+  if (group.id === "habitsSafety") { $("categories").appendChild($("matchingGame")); $("categories").appendChild($("differentGame")); $("categories").appendChild($("tracingGame")); }
 });
 
 $("popupClose").addEventListener("click", closePopup);
@@ -1389,7 +1492,7 @@ document.addEventListener("keydown", (event) => {
 });
 $("language").addEventListener("change", () => {
   activeCategory = null; openSubgroup = null; // language change: buttons stay visible, cards close
-  saveSettings(); applyLanguage(); loadVoices(); refreshCategories(); applyMatchingVisibility(); applyDifferentVisibility();
+  saveSettings(); applyLanguage(); loadVoices(); refreshCategories(); applyMatchingVisibility(); applyDifferentVisibility(); applyTracingVisibility();
 });
 $("ageMode").addEventListener("change", () => {
   activeCategory = null; openSubgroup = null; // age change: buttons visible age-wise, cards close
@@ -1408,6 +1511,16 @@ if (window.FIRSTSTEP_ICONS) {
 }
 if ($("matchingNext")) $("matchingNext").addEventListener("click", newMatchRound);
 if ($("differentNext")) $("differentNext").addEventListener("click", newDiffRound);
+if ($("tracingNext")) $("tracingNext").addEventListener("click", () => { traceIndex++; renderTrace(); });
+if ($("tracingClear")) $("tracingClear").addEventListener("click", resetTrace);
+if ($("tracingCanvas")) {
+  const tc = $("tracingCanvas");
+  tc.addEventListener("pointerdown", (e) => { traceDrawing = true; traceLast = null; if (e.preventDefault) e.preventDefault(); traceStroke(e); });
+  tc.addEventListener("pointermove", (e) => { if (traceDrawing) { if (e.preventDefault) e.preventDefault(); traceStroke(e); } });
+  tc.addEventListener("pointerup", () => { traceDrawing = false; traceLast = null; });
+  tc.addEventListener("pointerleave", () => { traceDrawing = false; traceLast = null; });
+  tc.addEventListener("pointercancel", () => { traceDrawing = false; traceLast = null; });
+}
 document.querySelectorAll(".age-btn").forEach((b) => b.addEventListener("click", () => {
   if ($("ageMode").value === b.dataset.age) return;
   $("ageMode").value = b.dataset.age;
@@ -1475,7 +1588,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=44").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=45").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
