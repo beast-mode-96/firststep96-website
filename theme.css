@@ -180,3 +180,6 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 .seo-links,.seo-items{display:grid;gap:.5rem;padding-inline-start:1.2rem;text-align:start}
 .seo-items{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));list-style:none;padding-inline-start:0}
 .seo-items li{background:#f0f9ff;border:2px solid #bae6fd;border-radius:14px;padding:.55rem .8rem;font-weight:700}
+
+/* Verified Lighthouse score footer (Sultan, 2026-12-22): score only. */
+.score-footer{max-width:980px;margin:0 auto;padding:.8rem 1rem 1.2rem;text-align:center;font-size:.85rem;font-weight:700;color:#475569;overflow-wrap:break-word}
