@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=57";
+    script.src = "art.min.js?v=58";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -554,7 +554,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=57";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=58";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -651,7 +651,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=57";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=58";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
@@ -1196,7 +1196,7 @@ function applyTracingVisibility() {
 // (stays on device, never uploaded) and a backup file the parent
 // keeps in their own Google Drive. No account, no ads, no upload.
 let colourChoice = "#ef4444", colourFilled = 0, colourIndex = 0;
-const COLOUR_PALETTE = ["#ef4444","#f97316","#facc15","#22c55e","#38bdf8","#8b5cf6","#ec4899","#92400e"];
+const COLOUR_PALETTE = ["#ef4444","#f97316","#facc15","#22c55e","#14b8a6","#38bdf8","#2563eb","#8b5cf6","#ec4899","#92400e","#111827","#ffffff"];
 function renderColouring() {
   const box = $("colourPalette"); if (!box) return;
   box.innerHTML = "";
@@ -1209,15 +1209,39 @@ function renderColouring() {
     box.appendChild(b);
   });
 }
-const COLOUR_SCENES = [
-  { sun:"", roof:"translate(-18 18)", house:"", door:"", tree:"", trunk:"" },
-  { sun:"translate(185 8)", roof:"translate(-118 30)", house:"translate(-105 0)", door:"translate(-105 0)", tree:"translate(150 22)", trunk:"translate(150 22)" },
-  { sun:"translate(95 105) scale(0.72)", roof:"translate(8 -6)", house:"translate(18 8)", door:"translate(18 8)", tree:"translate(-38 -72)", trunk:"translate(-38 -72)" }];
+// More colouring pictures (Sultan, 2026-12-22): 8 different
+// pictures, each with big tap parts, on the extended canvas.
+const COLOUR_PICTURES = [
+  { name:"house", parts:"c:sun:72,66,42;p:roof:M185 118 L290 42 L395 118 Z|translate(-22 16);r:house:205,132,132,118,10;r:door:252,178,42,72,8;c:tree:112,178,52;r:trunk:100,218,24,58,6;r:ground:18,278,364,28,14" },
+  { name:"fish", parts:"p:tail:M92 160 L28 92 L28 228 Z;e:body:205,160,122,78;p:fin:M185 108 Q230 58 272 104 Q228 128 185 108 Z;c:eye:282,138,15;c:bubble1:348,76,20;c:bubble2:318,40,13;p:seaweed:M52 306 Q30 250 58 208 Q84 252 70 306 Z;r:sand:18,284,364,24,12" },
+  { name:"butterfly", parts:"e:wing1:118,112,82,56,-24;e:wing2:282,112,82,56,24;e:wing3:128,216,68,48,22;e:wing4:272,216,68,48,-22;e:body:200,178,24,86;c:head:200,72,30;c:spot1:118,112,20;c:spot2:282,112,20" },
+  { name:"flower", parts:"c:petal1:200,58,40;c:petal2:128,104,40;c:petal3:272,104,40;c:petal4:150,176,40;c:petal5:250,176,40;c:centre:200,122,38;r:stem:188,196,24,86,10;e:leaf:252,248,46,22,-24;r:ground:18,284,364,24,12" },
+  { name:"car", parts:"c:sun:62,58,36;p:top:M112 168 L148 98 L262 98 L302 168 Z;r:window:168,112,76,48,10;r:body:52,166,300,72,26;c:wheel1:122,242,34;c:wheel2:284,242,34;c:light:330,192,14;r:road:18,282,364,24,12" },
+  { name:"boat", parts:"c:sun:66,60,38;p:sail1:M212 44 L212 188 L306 188 Z;p:sail2:M192 76 L192 188 L112 188 Z;p:flag:M212 44 L262 58 L212 76 Z;p:hull:M70 212 L334 212 L292 272 L116 272 Z;p:wave:M18 292 Q64 264 110 292 T202 292 T294 292 T386 292 L386 312 L18 312 Z" },
+  { name:"cat", parts:"p:ear1:M118 96 L104 30 L172 66 Z;p:ear2:M282 96 L296 30 L228 66 Z;c:head:200,132,88;e:body:200,268,96,46;c:eye1:166,122,13;c:eye2:234,122,13;p:nose:M186 152 L214 152 L200 170 Z;p:tail:M292 286 Q362 268 348 196 Q376 268 306 306 Z" },
+  { name:"rocket", parts:"c:moon:338,58,34;p:body:M200 22 Q258 92 252 196 L148 196 Q142 92 200 22 Z;c:window:200,118,30;p:fin1:M150 168 Q96 214 104 262 L152 226 Z;p:fin2:M250 168 Q304 214 296 262 L248 226 Z;p:flame:M168 222 Q200 312 232 222 Q200 244 168 222 Z;p:star1:M66 66 L76 92 L102 92 L81 108 L89 134 L66 118 L43 134 L51 108 L30 92 L56 92 Z;p:star2:M322 150 L330 170 L351 170 L334 183 L340 204 L322 191 L304 204 L310 183 L293 170 L314 170 Z" },
+];
 function renderColourScene() {
-  const scene = COLOUR_SCENES[colourIndex % COLOUR_SCENES.length];
-  document.querySelectorAll(".colour-part").forEach((p) => {
-    const t = scene[p.dataset.part];
-    if (t) p.setAttribute("transform", t); else p.removeAttribute("transform");
+  const svg = $("colouringPicture"); if (!svg) return;
+  const picture = COLOUR_PICTURES[colourIndex % COLOUR_PICTURES.length];
+  colourFilled = 0;
+  if ($("colouringFeedback")) $("colouringFeedback").textContent = "";
+  svg.innerHTML = picture.parts.split(";").map((x) => { const [t, part, s] = x.split(":");
+    const v = s.split(",");
+    const a = t === "c" ? `cx="${v[0]}" cy="${v[1]}" r="${v[2]}"`
+      : t === "e" ? `cx="${v[0]}" cy="${v[1]}" rx="${v[2]}" ry="${v[3]}"` +
+          (v[4] ? ` transform="rotate(${v[4]} ${v[0]} ${v[1]})"` : "")
+      : t === "r" ? `x="${v[0]}" y="${v[1]}" width="${v[2]}" height="${v[3]}" rx="${v[4]}"`
+      : `d="${s.split("|")[0]}"` + (s.includes("|") ? ` transform="${s.split("|")[1]}"` : "");
+    const tag = { c:"circle", e:"ellipse", r:"rect", p:"path" }[t];
+    return "<" + tag + ' class="colour-part" data-part="' + part + '" ' + a + "/>";
+  }).join("");
+  svg.querySelectorAll(".colour-part").forEach((p) => {
+    p.setAttribute("fill", "#ffffff");
+    p.setAttribute("tabindex", "0"); p.setAttribute("role", "button");
+    p.setAttribute("aria-label", picture.name + " " + (p.dataset.part || "picture part"));
+    p.addEventListener("click", () => colourPart(p));
+    p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); colourPart(p); } });
   });
 }
 function colourPart(part) {
@@ -1595,14 +1619,9 @@ if ($("tracingNext")) $("tracingNext").addEventListener("click", () => { traceIn
 if ($("tracingLetters")) $("tracingLetters").addEventListener("click", () => setTraceMode("letters"));
 if ($("tracingNumbers")) $("tracingNumbers").addEventListener("click", () => setTraceMode("numbers"));
 if ($("tracingClear")) $("tracingClear").addEventListener("click", resetTrace);
-document.querySelectorAll(".colour-part").forEach((p) => {
-  p.setAttribute("tabindex", "0"); p.setAttribute("role", "button");
-  p.setAttribute("aria-label", p.dataset.part || "picture part");
-  p.addEventListener("click", () => colourPart(p));
-  p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); colourPart(p); } });
-});
+renderColourScene();
 if ($("colouringClear")) $("colouringClear").addEventListener("click", clearColouring);
-if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { colourIndex++; clearColouring(); renderColourScene(); });
+if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { colourIndex++; renderColourScene(); });
 if ($("memoryNext")) $("memoryNext").addEventListener("click", newMemoryGame);
 if ($("puzzleNext")) $("puzzleNext").addEventListener("click", newPuzzle);
 if ($("rhymeNext")) $("rhymeNext").addEventListener("click", () => { rhymeIndex++; renderRhyme(); });
@@ -1701,7 +1720,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=57").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=58").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
