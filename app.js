@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=59";
+    script.src = "art.min.js?v=60";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -434,9 +434,6 @@ const UI_STRINGS = {
   match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"سجّل صوتك البشري لطفلك. يبقى على هذا الجهاز ولا يُرفع أبداً. احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",record:"سجّل صوتي",stop:"أوقف التسجيل",play:"شغّل التسجيل",del:"احذف التسجيل",saved:"صوتك محفوظ على هذا الجهاز.",none:"لا يوجد تسجيل بعد.",deleted:"حُذف التسجيل.",denied:"لم تُعطَ إذن الميكروفون. لم يُسجَّل شيء.",unsupported:"التسجيل غير مدعوم في هذا المتصفح.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
-function updateAgeLine() {
-  // Age note removed by Sultan: no visible footer age line.
-}
 function syncChoiceButtons() {
   const t = UI_STRINGS[uiLang()];
   document.querySelectorAll(".age-btn").forEach((b) => {
@@ -486,7 +483,6 @@ function applyLanguage() {
   const popupClose = $("popupClose");
   if (popupClose) popupClose.setAttribute("aria-label", t.close);
   syncChoiceButtons();
-  updateAgeLine();
   renderPraise();
 }
 function restoreSettings() {
@@ -554,7 +550,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=59";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=60";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -651,7 +647,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=59";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=60";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
@@ -1289,25 +1285,52 @@ function flipMemory(card) {
     setTimeout(() => { if (gen !== memoryGen) return; [first, second].forEach((c) => { c.classList.remove("open"); c.textContent = "?"; c.setAttribute("aria-label", "?"); }); memoryOpen = []; }, 800);
   }
 }
+// Puzzle shapes and order patterns (Sultan, 2026-12-22): 12 big
+// shapes; each New puzzle moves to the next pattern, so a child
+// sees plain sequences and repeating orders, not one 4-shape shuffle.
+// Shape rows: symbol|English|Urdu|Arabic.
+const PUZZLE_SHAPES = ("●|circle|دائرہ|دائرة;▲|triangle|مثلث|مثلث;" +
+  "■|square|مربع|مربع;★|star|ستارہ|نجمة;♥|heart|دل|قلب;◆|diamond|ہیرا|معيّن;" +
+  "⬟|pentagon|پانچ کونے|خماسي;⬢|hexagon|چھ کونے|سداسي;✚|cross|جمع|زائد;" +
+  "☀|sun|سورج|شمس;☾|moon|چاند|قمر;❀|flower|پھول|زهرة")
+  .split(";").map((row, i) => { const [symbol,en,ur,ar] = row.split("|");
+    return {symbol,en,ur,ar,i}; });
+// 0123 plain, 0101 ABAB, 0011 AABB, 01234 plain, 012012 ABCABC,
+// 0110 ABBA, 012345 plain, 001001 AABAAB.
+const PUZZLE_PATTERNS = "0123,0101,0011,01234,012012,0110,012345,001001".split(",");
 let puzzleOrder = [], puzzleStep = 0, puzzleStarted = false;
+let puzzlePatternIndex = Math.floor(Math.random() * PUZZLE_PATTERNS.length);
+function renderPuzzleOrder() {
+  const order = $("puzzleOrder"); if (!order) return;
+  order.innerHTML = puzzleOrder.map((shape, i) =>
+    `<span class="puzzle-order-chip pc-${shape.i % 6}` +
+    (i < puzzleStep ? " done" : i === puzzleStep ? " current" : "") +
+    `" aria-label="${shape[uiLang()] || shape.en}">${shape.symbol}</span>`).join("");
+}
 function newPuzzle() {
   const board = $("puzzleBoard"); if (!board) return;
   puzzleStarted = true; puzzleStep = 0;
-  puzzleOrder = shuffled(["●","▲","■","★"]);
-  if ($("puzzleOrder")) $("puzzleOrder").textContent = puzzleOrder.join("  ");
+  const pattern = PUZZLE_PATTERNS[puzzlePatternIndex++ % PUZZLE_PATTERNS.length];
+  const picked = shuffled(PUZZLE_SHAPES);
+  puzzleOrder = [...pattern].map((slot) => picked[Number(slot)]);
+  renderPuzzleOrder();
   if ($("puzzleFeedback")) $("puzzleFeedback").textContent = "";
-  board.innerHTML = "";
-  shuffled(puzzleOrder).forEach((symbol) => {
-    const tile = document.createElement("button"); tile.type = "button";
-    tile.className = "puzzle-tile"; tile.dataset.symbol = symbol; tile.textContent = symbol;
-    tile.addEventListener("click", () => tapPuzzle(tile));
-    board.appendChild(tile);
-  });
+  board.className = "puzzle-board puzzle-board-" + puzzleOrder.length;
+  let tiles = shuffled(puzzleOrder);
+  for (let tries = 0; tries < 12 &&
+      tiles.every((shape, i) => shape === puzzleOrder[i]); tries++)
+    tiles = shuffled(puzzleOrder);
+  board.innerHTML = tiles.map((shape) =>
+    `<button type="button" class="puzzle-tile pc-${shape.i % 6}" ` +
+    `data-symbol="${shape.symbol}" aria-label="${shape[uiLang()] || shape.en}">` +
+    `${shape.symbol}</button>`).join("");
 }
 function tapPuzzle(tile) {
-  if (tile.classList.contains("done")) return;
-  if (tile.dataset.symbol === puzzleOrder[puzzleStep]) {
-    tile.classList.add("done"); puzzleStep++;
+  if (!tile.classList.contains("puzzle-tile") ||
+      tile.classList.contains("done") || puzzleStep >= puzzleOrder.length) return;
+  if (tile.dataset.symbol === puzzleOrder[puzzleStep].symbol) {
+    tile.classList.add("done"); tile.setAttribute("aria-disabled", "true");
+    puzzleStep++; renderPuzzleOrder();
     if (puzzleStep === puzzleOrder.length) { lastPraiseIndex = praiseIndex++; renderPraise();
       if ($("puzzleFeedback")) $("puzzleFeedback").innerHTML = $("praise").innerHTML; }
   } else {
@@ -1486,7 +1509,6 @@ function closePopup() {
   if (currentAudio) currentAudio.pause();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (popupReturnFocus && popupReturnFocus.focus) popupReturnFocus.focus();
-  updateAgeLine();
   renderPraise();
 }
 
@@ -1611,7 +1633,6 @@ $("ageMode").addEventListener("change", () => {
   // Sultan 2026-12-21: selected age button colour changes on click,
   // never on refresh. Sync highlight now, at click time.
   syncChoiceButtons();
-  updateAgeLine();
 });
 if ($("matchingNext")) $("matchingNext").addEventListener("click", newMatchRound);
 if ($("differentNext")) $("differentNext").addEventListener("click", newDiffRound);
@@ -1624,6 +1645,7 @@ if ($("colouringClear")) $("colouringClear").addEventListener("click", clearColo
 if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { colourIndex++; renderColourScene(); });
 if ($("memoryNext")) $("memoryNext").addEventListener("click", newMemoryGame);
 if ($("puzzleNext")) $("puzzleNext").addEventListener("click", newPuzzle);
+if ($("puzzleBoard")) $("puzzleBoard").addEventListener("click", (e) => tapPuzzle(e.target));
 if ($("rhymeNext")) $("rhymeNext").addEventListener("click", () => { rhymeIndex++; renderRhyme(); });
 if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => { const list = RHYMES[uiLang()] || RHYMES.en; ++speakSeq; speakWithPhoneVoice("rhyme", "rhyme", uiLang(), list[rhymeIndex % list.length].text); });
 if ($("storyNext")) $("storyNext").addEventListener("click", () => { storyIndex++; renderStory(); });
@@ -1720,7 +1742,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=59").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=60").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
