@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=62";
+    script.src = "art.min.js?v=63";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -421,17 +421,17 @@ const UI_STRINGS = {
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
-  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Record your own human voice for your child. It stays on this device and is never uploaded. Save a backup file and keep it in your Google Drive.",record:"Record my voice",stop:"Stop recording",play:"Play recording",del:"Delete recording",saved:"Your voice is saved on this device.",none:"No recording yet.",deleted:"Recording deleted.",denied:"Microphone permission was not given. Nothing was recorded.",unsupported:"Recording is not supported in this browser.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
+  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Save a backup file and keep it in your Google Drive.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
  ur:{dir:"rtl",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
-  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"اپنی انسانی آواز بچے کے لیے ریکارڈ کریں۔ یہ اسی آلے پر رہے گی اور کہیں نہیں بھیجی جائے گی۔ بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",record:"میری آواز ریکارڈ کریں",stop:"ریکارڈنگ روکیں",play:"ریکارڈنگ سنائیں",del:"ریکارڈنگ حذف کریں",saved:"آپ کی آواز اس آلے پر محفوظ ہے۔",none:"ابھی کوئی ریکارڈنگ نہیں۔",deleted:"ریکارڈنگ حذف ہو گئی۔",denied:"مائیک کی اجازت نہیں ملی۔ کچھ ریکارڈ نہیں ہوا۔",unsupported:"اس براؤزر میں ریکارڈنگ ممکن نہیں۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
+  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
  ar:{dir:"rtl",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
-  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"سجّل صوتك البشري لطفلك. يبقى على هذا الجهاز ولا يُرفع أبداً. احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",record:"سجّل صوتي",stop:"أوقف التسجيل",play:"شغّل التسجيل",del:"احذف التسجيل",saved:"صوتك محفوظ على هذا الجهاز.",none:"لا يوجد تسجيل بعد.",deleted:"حُذف التسجيل.",denied:"لم تُعطَ إذن الميكروفون. لم يُسجَّل شيء.",unsupported:"التسجيل غير مدعوم في هذا المتصفح.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
+  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
 function syncChoiceButtons() {
@@ -464,7 +464,7 @@ function applyLanguage() {
   if (t.puzzle) { set("puzzleTitle", t.puzzle.title); set("puzzlePrompt", t.puzzle.prompt); set("puzzleNext", t.puzzle.next); }
   if (t.rhymes) { set("rhymesTitle", t.rhymes.title); set("rhymeListen", t.rhymes.listen); set("rhymeNext", t.rhymes.next); }
   if (t.stories) { set("storiesTitle", t.stories.title); set("storyListen", t.stories.listen); set("storyNext", t.stories.next); }
-  if (t.parent) { set("parentTitle", t.parent.title); set("grownupText", t.parent.text); set("voiceRecord", voiceRecording ? t.parent.stop : t.parent.record); set("voicePlay", t.parent.play); set("voiceDelete", t.parent.del); set("backupExport", t.parent.exportBtn); set("backupImportBtn", t.parent.importBtn); }
+  if (t.parent) { set("parentTitle", t.parent.title); set("grownupText", t.parent.text); set("backupExport", t.parent.exportBtn); set("backupImportBtn", t.parent.importBtn); }
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
   document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
@@ -550,7 +550,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=62";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=63";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -647,7 +647,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=62";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=63";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
@@ -1379,69 +1379,6 @@ function applyActivitiesVisibility() {
   if (show) { renderColouring(); if (!memoryStarted) newMemoryGame();
     if (!puzzleStarted) newPuzzle(); renderRhyme(); renderStory(); }
 }
-// Parent human voice: microphone opens only when the parent taps
-// Record. The recording is stored in this device's IndexedDB only;
-// it is never uploaded, sent or shared by the app.
-let voiceRecording = false, voiceRecorder = null, voiceChunks = [], voiceBlob = null, voiceDiscard = false;
-function voiceDb() {
-  return new Promise((resolve, reject) => {
-    if (typeof indexedDB === "undefined") { reject(new Error("no indexeddb")); return; }
-    const req = indexedDB.open("firststep96-parent-voice", 1);
-    req.onupgradeneeded = () => req.result.createObjectStore("voice");
-    req.onsuccess = () => resolve(req.result);
-    req.onerror = () => reject(req.error);
-  });
-}
-async function voiceStore(mode, blob) {
-  const db = await voiceDb();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction("voice", mode === "get" ? "readonly" : "readwrite");
-    const store = tx.objectStore("voice");
-    const req = mode === "put" ? store.put(blob, "parent") :
-      mode === "delete" ? store.delete("parent") : store.get("parent");
-    req.onsuccess = () => resolve(req.result || null);
-    req.onerror = () => reject(req.error);
-  });
-}
-function voiceStatus(key) {
-  const t = UI_STRINGS[uiLang()].parent;
-  if ($("voiceStatus") && t) $("voiceStatus").textContent = t[key] || "";
-}
-async function toggleVoiceRecord() {
-  const t = UI_STRINGS[uiLang()].parent;
-  if (voiceRecording && voiceRecorder) { voiceRecorder.stop(); return; }
-  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") { voiceStatus("unsupported"); return; }
-  try {
-    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-    voiceChunks = [];
-    voiceRecorder = new MediaRecorder(stream);
-    voiceRecorder.ondataavailable = (e) => { if (e.data && e.data.size) voiceChunks.push(e.data); };
-    voiceRecorder.onstop = async () => {
-      voiceRecording = false;
-      stream.getTracks().forEach((track) => track.stop());
-      if (voiceDiscard) { voiceDiscard = false; voiceBlob = null; if ($("voiceRecord") && t) $("voiceRecord").textContent = t.record; voiceStatus("deleted"); return; }
-      voiceBlob = new Blob(voiceChunks, { type: voiceRecorder.mimeType || "audio/webm" });
-      try { await voiceStore("put", voiceBlob); } catch (e) { /* memory only */ }
-      if ($("voiceRecord") && t) $("voiceRecord").textContent = t.record;
-      voiceStatus("saved");
-    };
-    voiceRecorder.start(); voiceRecording = true;
-    if ($("voiceRecord") && t) $("voiceRecord").textContent = t.stop;
-  } catch (e) { voiceRecording = false; voiceStatus("denied"); }
-}
-async function playVoice() {
-  if (voiceRecording) return;
-  if (!voiceBlob) { try { voiceBlob = await voiceStore("get"); } catch (e) { /* none */ } }
-  if (!voiceBlob) { voiceStatus("none"); return; }
-  const audio = new Audio(URL.createObjectURL(voiceBlob));
-  audio.play().catch(() => voiceStatus("none"));
-}
-async function deleteVoice() {
-  if (voiceRecording && voiceRecorder) { voiceDiscard = true; voiceRecorder.stop(); }
-  voiceBlob = null;
-  try { await voiceStore("delete"); } catch (e) { /* already gone */ }
-  voiceStatus("deleted");
-}
 // Backup file for the parent's own Google Drive: the app has no
 // account and uploads nothing. The parent saves this file and
 // keeps it in Drive; restoring reads the same file back.
@@ -1657,9 +1594,6 @@ if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => {
 });
 if ($("storyNext")) $("storyNext").addEventListener("click", () => { storyIndex++; renderStory(); });
 if ($("storyListen")) $("storyListen").addEventListener("click", () => { const list = STORIES[uiLang()] || STORIES.en; const item = list[storyIndex % list.length]; ++speakSeq; speakWithPhoneVoice("story", "story", uiLang(), item.text + " " + item.moral); });
-if ($("voiceRecord")) $("voiceRecord").addEventListener("click", toggleVoiceRecord);
-if ($("voicePlay")) $("voicePlay").addEventListener("click", playVoice);
-if ($("voiceDelete")) $("voiceDelete").addEventListener("click", deleteVoice);
 if ($("backupExport")) $("backupExport").addEventListener("click", exportBackup);
 if ($("backupImportBtn")) $("backupImportBtn").addEventListener("click", () => { if ($("backupImport")) $("backupImport").click(); });
 if ($("backupImport")) $("backupImport").addEventListener("change", (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; importBackup(f); });
@@ -1749,7 +1683,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=62").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=63").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
