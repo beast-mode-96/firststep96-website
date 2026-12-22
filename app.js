@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=61";
+    script.src = "art.min.js?v=62";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -550,7 +550,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=61";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=62";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -647,7 +647,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=61";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=62";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
@@ -1341,13 +1341,14 @@ function tapPuzzle(tile) {
 // Own-language originals written for FirstStep96. Urdu material is
 // Urdu's own, Arabic is Arabic's own, English is English's own.
 // Nothing here is a translation of another language's rhyme/story.
+// Rhymes are real recordings (credits.html), click-only packs.
 const RHYMES = {
- en:[{name:"Little Sun",text:"Little sun, wake up bright,\nShine on us with warm soft light.\nBirds are singing, time to play,\nSmile and learn a happy day!"},
-     {name:"Rain Drops",text:"Rain drops tap, tap, tap,\nOn my hat and on my lap.\nPuddles shine, boots go splish,\nMake a happy rainy wish!"}],
- ur:[{name:"ننھا چاند",text:"ننھا چاند آسمان پر آیا،\nچمک چمک کر مسکرایا۔\nامی نے لوری سنائی،\nنیند نے آنکھیں بند کرائیں۔"},
-     {name:"رنگ برنگی تتلی",text:"رنگ برنگی تتلی آئی،\nپھولوں پر وہ مسکرائی۔\nادھر اُدھر اُڑتی جائے،\nبچوں کے دل کو بھائے۔"}],
- ar:[{name:"نجمة صغيرة",text:"نجمةٌ صغيرةٌ في السماء،\nتلمعُ في الليلِ ببهاء.\nأعدُّ النجومَ واحداً اثنين،\nوأبتسمُ قبلَ النومِ بعينين."},
-     {name:"قطرة مطر",text:"قطرةُ مطرٍ نزلتْ بهدوء،\nعلى الوردةِ وعلى الضوء.\nشربتِ الأرضُ وابتسمتْ،\nوالعصافيرُ غنّتْ وفرحتْ."}]};
+ en:[{name:"Twinkle Twinkle Star",audio:"rhyme-twinkle",text:"Twinkle, twinkle, little star,\nHow I wonder what you are!\nUp above the world so high,\nLike a diamond in the sky.\nTwinkle, twinkle, little star,\nHow I wonder what you are!"},
+     {name:"Baa Baa Black Sheep",audio:"rhyme-baa-baa",text:"Baa, baa, black sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full!"}],
+ ur:[{name:"ننھا چاند",audio:"rhyme-nanha-chand",text:"ننھا چاند آسمان پر آیا،\nچمک چمک کر مسکرایا۔\nامی نے لوری سنائی،\nنیند نے آنکھیں بند کرائیں۔"},
+     {name:"رنگ برنگی تتلی",audio:"rhyme-titli",text:"رنگ برنگی تتلی آئی،\nپھولوں پر وہ مسکرائی۔\nادھر اُدھر اُڑتی جائے،\nبچوں کے دل کو بھائے۔"}],
+ ar:[{name:"أغنية للأطفال",audio:"rhyme-lullaby",text:"أغنية تقليدية من لبنان،\nيغنيها الأهل للأطفال بحب."},
+     {name:"قطرة مطر",audio:"rhyme-qatra",text:"قطرةُ مطرٍ نزلتْ بهدوء،\nعلى الوردةِ وعلى الضوء.\nشربتِ الأرضُ وابتسمتْ،\nوالعصافيرُ غنّتْ وفرحتْ."}]};
 const STORIES = {
  en:[{name:"Mina Shares Her Seeds",text:"Mina the little bird found many seeds. Her friend was hungry, so Mina shared half. Soon both birds sang together, full and happy.",moral:"Sharing makes happiness grow."},
      {name:"Tom Washes His Hands",text:"Tom came in from playing. Before eating, he washed his hands with soap and water. His tummy stayed happy and strong.",moral:"Clean hands keep us healthy."}],
@@ -1648,7 +1649,12 @@ if ($("memoryNext")) $("memoryNext").addEventListener("click", newMemoryGame);
 if ($("puzzleNext")) $("puzzleNext").addEventListener("click", newPuzzle);
 if ($("puzzleBoard")) $("puzzleBoard").addEventListener("click", (e) => tapPuzzle(e.target));
 if ($("rhymeNext")) $("rhymeNext").addEventListener("click", () => { rhymeIndex++; renderRhyme(); });
-if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => { const list = RHYMES[uiLang()] || RHYMES.en; ++speakSeq; speakWithPhoneVoice("rhyme", "rhyme", uiLang(), list[rhymeIndex % list.length].text); });
+if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => {
+  const list = RHYMES[uiLang()] || RHYMES.en, item = list[rhymeIndex % list.length], seq = ++speakSeq;
+  playAudioKey(item.audio, uiLang(), seq).then((ok) => {
+    if (!ok && seq === speakSeq) speakWithPhoneVoice("rhyme", "rhyme", uiLang(), item.text);
+  });
+});
 if ($("storyNext")) $("storyNext").addEventListener("click", () => { storyIndex++; renderStory(); });
 if ($("storyListen")) $("storyListen").addEventListener("click", () => { const list = STORIES[uiLang()] || STORIES.en; const item = list[storyIndex % list.length]; ++speakSeq; speakWithPhoneVoice("story", "story", uiLang(), item.text + " " + item.moral); });
 if ($("voiceRecord")) $("voiceRecord").addEventListener("click", toggleVoiceRecord);
@@ -1743,7 +1749,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=61").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=62").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
