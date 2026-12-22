@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=48";
+    script.src = "art.min.js?v=49";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -547,7 +547,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=48";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=49";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => resolve(null);
     document.head.appendChild(script);
@@ -642,7 +642,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=48";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=49";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => resolve("");
     document.head.appendChild(script);
@@ -1335,15 +1335,24 @@ applyAge();
 loadVoices();
 // SEO category pages link here with ?category=<id>: open that
 // category directly. Age 2-3 stays identification only, so a
-// learning/habits category switches the age to 3-5 first.
+// learning/habits category shows age 3-5 for this visit only.
+// Sultan 2026-12-22: refresh must never shift the saved age, so
+// the deep link does NOT save the forced age and the category
+// parameter is removed from the address bar once handled.
 try {
-  const wanted = new URLSearchParams(location.search).get("category");
+  const params = new URLSearchParams(location.search);
+  const wanted = params.get("category");
   if (wanted && ALL_CATEGORIES.includes(wanted)) {
     if ($("ageMode").value === "2-3" &&
         !CATEGORY_GROUPS[0].cats.includes(wanted)) {
       $("ageMode").value = "3-5";
-      saveSettings(); applyAge();
+      applyAge(); syncChoiceButtons();
     }
+    params.delete("category");
+    const clean = location.pathname +
+      (params.toString() ? "?" + params.toString() : "") + location.hash;
+    if (window.history && history.replaceState)
+      history.replaceState(null, "", clean);
     openSubgroup = CATEGORY_SUBGROUP[wanted];
     activeCategory = wanted;
     refreshCategories();
@@ -1390,7 +1399,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=48").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=49").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
