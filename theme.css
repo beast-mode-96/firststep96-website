@@ -203,3 +203,43 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
    switch on Chrome Android. Boxes always render normally. */
 #categories{min-height:100vh}
 #installSection{min-height:60px}
+
+.activity-box{display:grid;gap:.7rem;width:100%;margin:0;padding:1rem;border-radius:28px;border:6px solid #0ea5e9;background:linear-gradient(180deg,#e0f2fe,#f0f9ff);box-shadow:0 0 0 4px #ffffff,0 10px 0 #0369a1,0 18px 28px #0369a155;text-align:center}
+.activity-box h2{margin:.2rem 0;color:#075985;font-size:1.8rem}
+.activity-box[hidden]{display:none}
+.colouring-game{border-color:#db2777;background:linear-gradient(180deg,#fce7f3,#fdf2f8);box-shadow:0 0 0 4px #ffffff,0 10px 0 #9d174d,0 18px 28px #9d174d55}
+.colouring-game h2{color:#9d174d}
+.memory-game{border-color:#16a34a;background:linear-gradient(180deg,#dcfce7,#f0fdf4);box-shadow:0 0 0 4px #ffffff,0 10px 0 #166534,0 18px 28px #16653455}
+.memory-game h2{color:#166534}
+.puzzle-game{border-color:#d97706;background:linear-gradient(180deg,#fef3c7,#fffbeb);box-shadow:0 0 0 4px #ffffff,0 10px 0 #92400e,0 18px 28px #92400e55}
+.puzzle-game h2{color:#92400e}
+.rhymes-box{border-color:#7c3aed;background:linear-gradient(180deg,#ede9fe,#f5f3ff);box-shadow:0 0 0 4px #ffffff,0 10px 0 #5b21b6,0 18px 28px #5b21b655}
+.stories-box{border-color:#0d9488;background:linear-gradient(180deg,#ccfbf1,#f0fdfa);box-shadow:0 0 0 4px #ffffff,0 10px 0 #115e59,0 18px 28px #115e5955}
+.parent-tools{border-color:#475569;background:linear-gradient(180deg,#e2e8f0,#f8fafc);box-shadow:0 0 0 4px #ffffff,0 10px 0 #334155,0 18px 28px #33415555}
+.parent-tools h2{color:#334155;font-size:1.4rem}
+.activity-buttons{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.activity-buttons button,.activity-box>button{min-height:52px;padding:.6rem 1.1rem;border-radius:999px;border:3px solid #075985;background:#ffffff;color:#075985;font-size:1.05rem;font-weight:800;cursor:pointer}
+.colour-palette{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center}
+.colour-swatch{width:52px;height:52px;border-radius:50%;border:4px solid #ffffff;box-shadow:0 0 0 2px #94a3b8;cursor:pointer}
+.colour-swatch.active{box-shadow:0 0 0 5px #111827}
+#colouringPicture{width:100%;max-width:480px;height:auto;margin:0 auto;background:#ffffff;border-radius:20px}
+.colour-part{stroke:#334155;stroke-width:5;cursor:pointer}
+.memory-board{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;max-width:480px;margin:0 auto;width:100%}
+.memory-card{min-height:96px;border-radius:20px;border:4px solid #16a34a;background:#ffffff;font-size:2.4rem;font-weight:900;color:#166534;cursor:pointer}
+.memory-card.open{background:#bbf7d0}
+.memory-card.matched{background:#86efac;border-color:#166534}
+.puzzle-order{font-size:2rem;font-weight:900;letter-spacing:.4rem;margin:.2rem}
+.puzzle-board{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;max-width:360px;margin:0 auto;width:100%}
+.puzzle-tile{min-height:96px;border-radius:20px;border:4px solid #d97706;background:#ffffff;font-size:2.6rem;font-weight:900;color:#92400e;cursor:pointer}
+.puzzle-tile.done{background:#fde68a;border-color:#92400e}
+.story-text{white-space:pre-line;font-size:1.25rem;line-height:1.7;margin:.3rem auto;max-width:34rem}
+.story-moral{font-size:1.15rem;font-weight:800;color:#115e59}
+
+.colour-swatch-0{background:#ef4444}
+.colour-swatch-1{background:#f97316}
+.colour-swatch-2{background:#facc15}
+.colour-swatch-3{background:#22c55e}
+.colour-swatch-4{background:#38bdf8}
+.colour-swatch-5{background:#8b5cf6}
+.colour-swatch-6{background:#ec4899}
+.colour-swatch-7{background:#92400e}
