@@ -11,7 +11,8 @@ ABC, Urdu letters, Arabic letters, good habits and safety — 343 items
 with recorded name audio in all three languages.
 
 - Ages 2 to 3: identification only — tap a photo, hear its name.
-- Ages 3 to 5: everything, plus matching, find-the-different and tracing games.
+- Ages 3 to 5: everything, plus matching, find-the-different, tracing,
+  colouring, memory, puzzle, rhymes and moral stories.
 - No ads, no accounts, no tracking, strictly educational content.
 - Works offline after first load (PWA, installable on Android and iPhone).
 - All categories: https://firststep.msr4096.com/learn/index.html
@@ -24,7 +25,11 @@ with recorded name audio in all three languages.
 
 ## Android app
 
-Signed APK is on the releases page:
+Latest signed APK, v1.1.0 (installs over v1.0.0 as an update,
+works fully offline):
+https://github.com/beast-mode-96/firststep96-website/releases/download/v1.1.0/firststep96-v1.1.0.apk
+
+All releases:
 https://github.com/beast-mode-96/firststep96-website/releases
 
 ## Notes for developers
@@ -41,8 +46,9 @@ fail on a stale minified file). Mouse click, touch and keyboard all
 work. Open `index.html`.
 
 Roadmap (day-wise, all for ages 2 to 5): Day 1 matching (done),
-Day 2 find different (done), Day 3 tracing (done), Day 4 colouring/drawing,
-Day 5 memory, Day 6 puzzle, Day 7 rhymes, Day 8 moral stories,
-Day 9 human audio, Day 10 Drive backup. Rhymes/stories are each
+Day 2 find different (done), Day 3 tracing (done), Day 4 colouring
+(done), Day 5 memory (done), Day 6 puzzle (done), Day 7 rhymes
+(done), Day 8 moral stories (done), Day 10 backup file save/restore
+(done). Rhymes/stories are each
 language's own original material (Urdu for Urdu, Arabic for Arabic,
 English for English), never translated from another language.
