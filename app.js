@@ -1,9 +1,11 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 
-// Real WebP photo pack for recognition categories. Live website uses
-// embedded data URIs from photos-data.js (cached once for offline play);
-// the Android app bundles photos/*.webp. Abstract categories keep SVG.
+// Real WebP photos for recognition categories, click-only (Sultan
+// 2026-12-22): initial load downloads no photo and no audio. Pressing
+// a category downloads only its photos, tapping an item downloads
+// only its recorded name; the service worker caches each downloaded
+// pack file, so it then plays offline. Abstract categories keep SVG.
 const data = {
     animals: [["Cat", "cat", "Meow"], ["Dog", "dog", "Woof"], ["Lion", "lion", "Roar"], ["Elephant", "elephant", "Trumpet"], ["Horse", "horse", "Neigh"], ["Cow", "cow", "Moo"], ["Monkey", "monkey", "Chatter"], ["Rabbit", "rabbit", "Hop hop"],["Bear", "bear"],["Tiger", "tiger"],["Zebra", "zebra"],["Giraffe", "giraffe"],["Kangaroo", "kangaroo"],["Penguin", "penguin"],["Owl", "owl"],["Fish", "fish"],["Butterfly", "butterfly"],["Frog", "frog"],["Duck", "duck"],["Goat", "goat"],["Sheep", "sheep"]],
     fruits: [["Apple", "apple"], ["Banana", "banana"], ["Mango", "mango"], ["Orange", "orange"], ["Grapes", "grapes"], ["Strawberry", "strawberry"], ["Pineapple", "pineapple"], ["Watermelon", "watermelon"],["Pear", "pear"],["Peach", "peach"],["Plum", "plum"],["Lemon", "lemon"],["Kiwi", "kiwi"],["Cherry", "cherry"],["Coconut", "coconut"],["Dates", "dates"]],
@@ -759,7 +761,6 @@ function applyLanguage() {
   syncChoiceButtons();
   updateAgeLine();
   renderPraise();
-  loadAudioPack(lang);
 }
 function restoreSettings() {
   try {
@@ -793,9 +794,8 @@ function pickVoice(lang) {
 function updateVoiceNote() {
   const note = $("voiceNote");
   if (!note) return;
-  const lang = $("language").value;
-  loadAudioPack(lang);
-  // Recorded audio pack is attached offline, so no voice note is shown.
+  // Recorded name audio downloads on item tap only, so no voice
+  // note is shown and nothing is fetched here.
   note.textContent = ""; note.hidden = true;
 }
 function speakText(text, lang) {
@@ -809,36 +809,38 @@ function speakText(text, lang) {
   speechSynthesis.cancel();
   speechSynthesis.speak(utterance);
 }
-// Recorded audio pack: Urdu/Arabic/English name audio attached offline.
-// Website loads audio-<lang>.js (embedded Opus data URIs, cached once);
-// Android bundles audio/<lang>/<key>.opus. Phone TTS is fallback only.
-const audioPacks = {};
+// Recorded name audio, click-only: tapping an item downloads only
+// that one clip (packs/audio/<lang>/<key>.js, an embedded Opus data
+// URI so text-only pushes work), then the service worker cache keeps
+// it for offline play. Phone TTS is fallback only.
+const audioClipLoads = {};
 let currentAudio = null;
 function audioKey(category, name) {
   const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   return slug(category) + "-" + slug(name);
 }
-function loadAudioPack(lang) {
-  if (audioPacks[lang]) return audioPacks[lang];
-  audioPacks[lang] = new Promise((resolve) => {
-    const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
-    if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
+function loadAudioClip(key, lang) {
+  const id = lang + "/" + key;
+  const clips = window.FIRSTSTEP_AUDIO_CLIPS || {};
+  if (clips[id]) return Promise.resolve(clips[id]);
+  if (audioClipLoads[id]) return audioClipLoads[id];
+  audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=45";
-    script.onload = done; script.onerror = () => resolve(null);
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=46";
+    script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
+    script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
-  return audioPacks[lang];
+  return audioClipLoads[id];
 }
 async function playRecorded(category, name, lang) {
   return playAudioKey(audioKey(category, name), lang);
 }
 async function playAudioKey(key, lang) {
-  const pack = await loadAudioPack(lang);
-  // Embedded pack is the live route. The audio/ file fallback only
-  // exists in the local/Android bundle (file:), never on the website,
-  // so do not request it over http(s) where it would 404.
-  const src = (pack && pack[key]) ||
+  const clip = await loadAudioClip(key, lang);
+  // The audio/ file fallback only exists in the local/Android bundle
+  // (file:), never on the website, so do not request it over http(s).
+  const src = clip ||
     (location.protocol === "file:" ? "audio/" + lang + "/" + key + ".opus" : "");
   if (!src) return false;
   return new Promise((resolve) => {
@@ -890,23 +892,62 @@ if ("speechSynthesis" in window && speechSynthesis.addEventListener) {
   speechSynthesis.addEventListener("voiceschanged", loadVoices);
 }
 
-const PHOTO_SET = new Set(window.FIRSTSTEP_PHOTOS || []);
-const PHOTO_DATA = window.FIRSTSTEP_PHOTO_DATA || {};
+const PHOTO_CATS = new Set(["animals","fruits","vegetables","food",
+  "body","family","home","clothes","transport","weather","dayNight"]);
+const photoLoads = {};
 function photoSlug(text) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
+function photoFile(category, name) {
+  return photoSlug(category) + "-" + photoSlug(name) + ".webp";
+}
+function photoSrc(category, name) {
+  if (!PHOTO_CATS.has(category)) return "";
+  const file = photoFile(category, name);
+  const data = window.FIRSTSTEP_PHOTO_DATA || {};
+  // Downloaded pack file first. The bundled photos/ file only exists
+  // in the local/Android bundle (file:), never on the website.
+  return data[file] ||
+    (location.protocol === "file:" ? "photos/" + file : "");
+}
+function loadPhoto(category, name) {
+  // Download only this one photo, first time it is needed; the
+  // service worker caches the pack file for offline play after that.
+  if (!PHOTO_CATS.has(category) || location.protocol === "file:")
+    return Promise.resolve(photoSrc(category, name));
+  const file = photoFile(category, name);
+  const data = window.FIRSTSTEP_PHOTO_DATA || {};
+  if (data[file]) return Promise.resolve(data[file]);
+  if (photoLoads[file]) return photoLoads[file];
+  photoLoads[file] = new Promise((resolve) => {
+    const script = document.createElement("script");
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=46";
+    script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
+    script.onerror = () => resolve("");
+    document.head.appendChild(script);
+  });
+  return photoLoads[file];
+}
 function photoPicture(category, name) {
-  const file = photoSlug(category) + "-" + photoSlug(name) + ".webp";
-  // Prefer the embedded data URI (live website). The bundled photos/
-  // file only exists in the local/Android bundle (file:), never on the
-  // website, so do not request it over http(s) where it would 404;
-  // SVG fallback in makeTile() covers a missing embedded photo.
-  const src = PHOTO_DATA[file] ||
-    (location.protocol === "file:" && PHOTO_SET.has(file) ? "photos/" + file : "");
+  const src = photoSrc(category, name);
   if (!src) return "";
   const alt = localizedName(category, name, $("language").value);
   return '<img class="photo" src="' + src + '" alt="' + alt +
     '" width="256" height="256" loading="lazy" decoding="async">';
+}
+function lazyPhotoInto(el, category, name, pic, labelText) {
+  // Card shows its SVG instantly; the real photo swaps in when its
+  // own pack file arrives. Nothing else is downloaded.
+  if (photoSrc(category, name) || !PHOTO_CATS.has(category)) return;
+  loadPhoto(category, name).then((src) => {
+    if (!src) return;
+    el.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
+    if (labelText !== undefined) {
+      const span = document.createElement("span");
+      span.textContent = labelText;
+      el.appendChild(span);
+    }
+  });
 }
 
 // Why each group exists, spoken when its heading button is pressed (Sultan).
@@ -986,13 +1027,18 @@ function makeTile(category, name, pic, sound, index) {
   // Native button + click: works with mouse click, touch tap and keyboard.
   button.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
   const labelText = label === "Orange colour" ? "Orange" : label;
-  button.append(document.createTextNode(labelText));
+  const labelSpan = document.createElement("span");
+  labelSpan.textContent = labelText;
+  button.appendChild(labelSpan);
+  lazyPhotoInto(button, category, name, pic, labelText);
   const img = button.querySelector("img.photo");
   if (img) img.addEventListener("error", () => {
     // Photo not uploaded yet / offline first load: clear SVG fallback,
     // never a broken-image icon for the child.
     button.innerHTML = svgPicture(category, name, pic);
-    button.append(document.createTextNode(labelText));
+    const span = document.createElement("span");
+    span.textContent = labelText;
+    button.appendChild(span);
   });
   button.addEventListener("click", () => {
     celebrate(button);
@@ -1134,6 +1180,7 @@ function makeMatchCard(item, isChoice) {
   const label = localizedName(item.cat, item.name, $("language").value);
   card.setAttribute("aria-label", label);
   card.innerHTML = photoPicture(item.cat, item.name) || svgPicture(item.cat, item.name, item.pic);
+  lazyPhotoInto(card, item.cat, item.name, item.pic, label);
   const text = document.createElement("span");
   text.textContent = label;
   card.appendChild(text);
@@ -1187,12 +1234,25 @@ function answerMatch(item, card) {
     $("matchingFeedback").textContent = t ? t.tryAgain : "Try again!";
   }
 }
+let matchStarted = false;
+function startMatchingWhenSeen() {
+  // No game photo downloads during page load: the first round (and
+  // its photos) starts only when the game is scrolled into view.
+  if (matchStarted) return;
+  matchStarted = true;
+  const section = $("matchingGame");
+  if (typeof IntersectionObserver === "undefined") { newMatchRound(); return; }
+  const io = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); newMatchRound(); }
+  }, { rootMargin: "200px" });
+  io.observe(section);
+}
 function applyMatchingVisibility() {
   const section = $("matchingGame");
   if (!section) return;
   const show = $("ageMode").value === "3-5";
   section.hidden = !show;
-  if (show && !matchRound) newMatchRound();
+  if (show && !matchRound) startMatchingWhenSeen();
   else if (show) renderMatchRound();
 }
 
@@ -1242,12 +1302,23 @@ function answerDiff(item, card) {
     $("differentFeedback").textContent = t ? t.tryAgain : "Try again!";
   }
 }
+let diffStarted = false;
+function startDifferentWhenSeen() {
+  if (diffStarted) return;
+  diffStarted = true;
+  const section = $("differentGame");
+  if (typeof IntersectionObserver === "undefined") { newDiffRound(); return; }
+  const io = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); newDiffRound(); }
+  }, { rootMargin: "200px" });
+  io.observe(section);
+}
 function applyDifferentVisibility() {
   const section = $("differentGame");
   if (!section) return;
   const show = $("ageMode").value === "3-5";
   section.hidden = !show;
-  if (show && !diffRound) newDiffRound();
+  if (show && !diffRound) startDifferentWhenSeen();
   else if (show) renderDiffRound();
 }
 
@@ -1358,6 +1429,12 @@ function openPopup(category, name, pic, label) {
   const popup = $("photoPopup");
   if (!popup) return;
   $("popupPicture").innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
+  if (!photoSrc(category, name) && PHOTO_CATS.has(category)) {
+    loadPhoto(category, name).then((src) => {
+      if (src && $("popupName").textContent === label)
+        $("popupPicture").innerHTML = photoPicture(category, name);
+    });
+  }
   const img = $("popupPicture").querySelector("img.photo");
   if (img) img.addEventListener("error", () => {
     $("popupPicture").innerHTML = svgPicture(category, name, pic);
@@ -1502,13 +1579,6 @@ $("ageMode").addEventListener("change", () => {
   syncChoiceButtons();
   updateAgeLine();
 });
-if (window.FIRSTSTEP_ICONS) {
-  const brandLogo = $("brandLogo");
-  if (brandLogo && window.FIRSTSTEP_ICONS["icon-192.png"]) brandLogo.src = window.FIRSTSTEP_ICONS["icon-192.png"];
-  document.querySelectorAll('link[rel="apple-touch-icon"],link[rel="icon"]').forEach((l) => {
-    const f = l.getAttribute("href"); if (window.FIRSTSTEP_ICONS[f]) l.href = window.FIRSTSTEP_ICONS[f];
-  });
-}
 if ($("matchingNext")) $("matchingNext").addEventListener("click", newMatchRound);
 if ($("differentNext")) $("differentNext").addEventListener("click", newDiffRound);
 if ($("tracingNext")) $("tracingNext").addEventListener("click", () => { traceIndex++; renderTrace(); });
@@ -1585,10 +1655,11 @@ $("installBtn").addEventListener("click", async () => {
 });
 if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 
-// Offline pack: cache once after first load, then play repeatedly offline.
+// Offline: shell cached on first load; each photo/audio pack file
+// is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=45").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=46").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
