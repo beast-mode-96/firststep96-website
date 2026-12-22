@@ -175,8 +175,8 @@ nav button.category-btn.cat-c3,nav button.category-btn.cat-c4{color:#713f12}
 .tracing-tab.active{background:#db2777;color:#ffffff;border-color:#9d174d;outline:3px solid #facc15;outline-offset:1px}
 #tracingCanvas{width:min(100%,520px);height:auto;aspect-ratio:4/3;margin:0 auto;background:#ffffff;border:5px dashed #a78bfa;border-radius:24px;touch-action:none;cursor:crosshair}
 #tracingFeedback{min-height:2.2rem;font-size:1.5rem;font-weight:900;color:#db2777;margin:.7rem 0}
-.tracing-buttons{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
-#tracingClear,#tracingNext{min-height:64px;min-width:150px;border-radius:999px;font-size:1.3rem;font-weight:900}
+.tracing-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:100%}
+#tracingClear,#tracingNext{min-height:64px;min-width:0;width:100%;border-radius:999px;font-size:1.3rem;font-weight:900}
 
 /* Phone overflow fix + header logo/name only (Sultan screenshot 2026-12-22) */
 html,body{max-width:100%;overflow-x:hidden}
@@ -220,7 +220,7 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 .stories-box{border-color:#0d9488;background:linear-gradient(180deg,#ccfbf1,#f0fdfa);box-shadow:0 0 0 4px #ffffff,0 10px 0 #115e59,0 18px 28px #115e5955}
 .parent-tools{border-color:#475569;background:linear-gradient(180deg,#e2e8f0,#f8fafc);box-shadow:0 0 0 4px #ffffff,0 10px 0 #334155,0 18px 28px #33415555}
 .parent-tools h2{color:#334155;font-size:1.4rem}
-.activity-buttons{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.activity-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:100%}
 .activity-buttons button,.activity-box>button{min-height:52px;padding:.6rem 1.1rem;border-radius:999px;border:3px solid #075985;background:#ffffff;color:#075985;font-size:1.05rem;font-weight:800;cursor:pointer}
 .colour-palette{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center}
 .colour-swatch{width:52px;height:52px;border-radius:50%;border:4px solid #ffffff;box-shadow:0 0 0 2px #94a3b8;cursor:pointer}
@@ -246,3 +246,14 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 .colour-swatch-5{background:#8b5cf6}
 .colour-swatch-6{background:#ec4899}
 .colour-swatch-7{background:#92400e}
+
+/* Two buttons in one box side by side (Sultan, 2026-12-22): every
+   pair in a box stays in one row on phone too, never stacked.
+   Covers tracing Clear/Next, colouring Clear/Next, rhymes and
+   stories Listen/Next, parent backup Save/Restore. Age, tracing
+   Letters/Numbers and category pairs already use 1fr 1fr grids.
+   The parent voice row has three buttons: first two side by side,
+   third full width below. */
+.tracing-buttons button,.activity-buttons button{width:100%;min-width:0;overflow-wrap:break-word}
+.activity-buttons button:last-child:nth-child(3){grid-column:1/-1}
+@media(max-width:520px){.tracing-buttons,.activity-buttons{gap:.5rem}.activity-buttons button{padding:.6rem .4rem;font-size:1rem}#tracingClear,#tracingNext{font-size:1.15rem}}
