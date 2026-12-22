@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "firststep96-v53";
+const CACHE_NAME = "firststep96-v54";
 // Click-only packs (Sultan, 2026-12-22): initial load precaches only
 // the small shell. No photo and no audio is precached. A photo/audio
 // pack file is downloaded the first time its category/item is

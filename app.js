@@ -421,17 +421,17 @@ const UI_STRINGS = {
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
-  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",picker:"Choose a letter or number",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Record your own human voice for your child. It stays on this device and is never uploaded. Save a backup file and keep it in your Google Drive.",record:"Record my voice",stop:"Stop recording",play:"Play recording",del:"Delete recording",saved:"Your voice is saved on this device.",none:"No recording yet.",deleted:"Recording deleted.",denied:"Microphone permission was not given. Nothing was recorded.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
+  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Record your own human voice for your child. It stays on this device and is never uploaded. Save a backup file and keep it in your Google Drive.",record:"Record my voice",stop:"Stop recording",play:"Play recording",del:"Delete recording",saved:"Your voice is saved on this device.",none:"No recording yet.",deleted:"Recording deleted.",denied:"Microphone permission was not given. Nothing was recorded.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
  ur:{dir:"rtl",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
-  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",picker:"حرف یا عدد چنو",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"اپنی انسانی آواز بچے کے لیے ریکارڈ کریں۔ یہ اسی آلے پر رہے گی اور کہیں نہیں بھیجی جائے گی۔ بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",record:"میری آواز ریکارڈ کریں",stop:"ریکارڈنگ روکیں",play:"ریکارڈنگ سنائیں",del:"ریکارڈنگ حذف کریں",saved:"آپ کی آواز اس آلے پر محفوظ ہے۔",none:"ابھی کوئی ریکارڈنگ نہیں۔",deleted:"ریکارڈنگ حذف ہو گئی۔",denied:"مائیک کی اجازت نہیں ملی۔ کچھ ریکارڈ نہیں ہوا۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
+  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"اپنی انسانی آواز بچے کے لیے ریکارڈ کریں۔ یہ اسی آلے پر رہے گی اور کہیں نہیں بھیجی جائے گی۔ بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",record:"میری آواز ریکارڈ کریں",stop:"ریکارڈنگ روکیں",play:"ریکارڈنگ سنائیں",del:"ریکارڈنگ حذف کریں",saved:"آپ کی آواز اس آلے پر محفوظ ہے۔",none:"ابھی کوئی ریکارڈنگ نہیں۔",deleted:"ریکارڈنگ حذف ہو گئی۔",denied:"مائیک کی اجازت نہیں ملی۔ کچھ ریکارڈ نہیں ہوا۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
  ar:{dir:"rtl",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
-  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",picker:"اختر حرفاً أو عدداً",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"سجّل صوتك البشري لطفلك. يبقى على هذا الجهاز ولا يُرفع أبداً. احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",record:"سجّل صوتي",stop:"أوقف التسجيل",play:"شغّل التسجيل",del:"احذف التسجيل",saved:"صوتك محفوظ على هذا الجهاز.",none:"لا يوجد تسجيل بعد.",deleted:"حُذف التسجيل.",denied:"لم تُعطَ إذن الميكروفون. لم يُسجَّل شيء.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
+  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"سجّل صوتك البشري لطفلك. يبقى على هذا الجهاز ولا يُرفع أبداً. احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",record:"سجّل صوتي",stop:"أوقف التسجيل",play:"شغّل التسجيل",del:"احذف التسجيل",saved:"صوتك محفوظ على هذا الجهاز.",none:"لا يوجد تسجيل بعد.",deleted:"حُذف التسجيل.",denied:"لم تُعطَ إذن الميكروفون. لم يُسجَّل شيء.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
 function updateAgeLine() {
@@ -1061,8 +1061,9 @@ function applyDifferentVisibility() {
 // or sent anywhere; strokes live only on this canvas.
 let traceIndex = 0, traceDrawing = false, traceLast = null,
     traceDistance = 0, traceDone = false;
-// Separate Letters / Numbers subcategory buttons (Sultan,
-// 2026-12-22): one subcategory at a time, its own buttons below.
+// Separate Letters / Numbers subcategory buttons side by side
+// (Sultan, 2026-12-22): no small letter/number buttons; Next
+// steps through the chosen subcategory on the tracing board.
 let traceMode = "letters";
 function traceNumbers(lang) {
   // Numbers 1 to 20 in every language (Sultan, 2026-12-22): Urdu and
@@ -1091,27 +1092,6 @@ function setTraceMode(mode) {
 function traceItem() {
   const items = traceItems();
   return items[traceIndex % items.length];
-}
-function renderTracePicker() {
-  // Direct letter/number buttons (Sultan, 2026-12-22): tap any
-  // letter or number to trace it at once, no Next-only stepping.
-  const box = $("tracingPicker");
-  if (!box) return;
-  const items = traceItems();
-  const active = ((traceIndex % items.length) + items.length) % items.length;
-  box.innerHTML = "";
-  items.forEach((item, index) => {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "tracing-pick" + (index === active ? " active" : "");
-    b.textContent = item.glyph;
-    b.dataset.traceIndex = String(index);
-    b.dataset.traceGlyph = item.glyph;
-    b.setAttribute("aria-pressed", String(index === active));
-    b.setAttribute("aria-label", item.glyph);
-    b.addEventListener("click", () => { traceIndex = index; renderTrace(); });
-    box.appendChild(b);
-  });
 }
 function drawTraceBoard() {
   const canvas = $("tracingCanvas");
@@ -1149,8 +1129,6 @@ function renderTrace() {
     $("tracingPrompt").textContent = t.prompt;
     $("tracingClear").textContent = t.clear;
     $("tracingNext").textContent = t.next;
-    if ($("tracingPicker") && t.picker)
-      $("tracingPicker").setAttribute("aria-label", t.picker);
     if ($("tracingLetters") && t.letters)
       $("tracingLetters").textContent = t.letters;
     if ($("tracingNumbers") && t.numbers)
@@ -1160,7 +1138,6 @@ function renderTrace() {
       const on = traceMode === mode;
       tab.classList.toggle("active", on);
       tab.setAttribute("aria-pressed", String(on)); });
-  renderTracePicker();
   resetTrace();
 }
 function tracePoint(event) {
