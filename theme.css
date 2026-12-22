@@ -257,3 +257,23 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 .tracing-buttons button,.activity-buttons button{width:100%;min-width:0;overflow-wrap:break-word}
 .activity-buttons button:last-child:nth-child(3){grid-column:1/-1}
 @media(max-width:520px){.tracing-buttons,.activity-buttons{gap:.5rem}.activity-buttons button{padding:.6rem .4rem;font-size:1rem}#tracingClear,#tracingNext{font-size:1.15rem}}
+
+/* Easier for little hands (Sultan, 2026-12-22): looks unchanged,
+   every tap target bigger, press gives instant squash feedback so a
+   child knows the tap worked, no double-tap zoom delay. One clear
+   next step per game: the Next button is full width and tallest. */
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:active,.tile:active,.match-card:active{transform:scale(.96)}
+.choice-btn{min-height:68px;font-size:1.2rem}
+nav button.category-btn{min-height:72px;font-size:1.3rem}
+nav button.group-sound-btn{flex-basis:64px;width:64px;min-height:64px;font-size:1.5rem}
+.tile{min-height:205px}
+.activity-buttons button,.activity-box>button{min-height:64px;font-size:1.15rem}
+.colour-swatch{width:64px;height:64px}
+.memory-card,.puzzle-tile{min-height:112px}
+#matchingNext,#differentNext{width:100%;min-height:72px;font-size:1.4rem}
+.tracing-tab{min-height:72px;font-size:1.45rem}
+#tracingClear,#tracingNext{min-height:72px}
+#popupClose{width:72px;height:72px;min-height:72px}
+section[id]{scroll-margin-top:12px}
+@media(max-width:520px){.choice-btn{min-height:64px;font-size:1.1rem}nav button.category-btn{min-height:68px;font-size:1.15rem}.tile{min-height:185px}.match-card{min-height:145px}}
