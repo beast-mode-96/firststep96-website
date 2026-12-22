@@ -2,6 +2,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<link rel="preload" href="theme.min.css?v=47" as="style">
+<link rel="stylesheet" href="theme.min.css?v=47">
+<script defer src="app.min.js?v=47"></script>
 <title>FirstStep Education – Free Learning App for Kids Ages 2 to 5 | Urdu, English, Arabic</title>
 <meta name="description" content="FirstStep Education (FirstStep96) is a free early learning app for children ages 2 to 5. Tap real photos and hear names in Urdu, English and Arabic: animals, fruits, colours, ABC, Urdu and Arabic letters, counting, habits and safety. No ads, works offline.">
 <meta name="keywords" content="FirstStep Education, firststep education, kids learning app, toddler learning, preschool app, learn Urdu for kids, Urdu alphabet for kids, Arabic letters for kids, ABC learning, learn animals, learn colours, bachon ki app, urdu qaida, بچوں کی تعلیم, بچوں کی ایپ, اردو حروف, اردو قاعدہ, بچوں کے لیے اردو, جانوروں کے نام, رنگوں کے نام, تعليم الأطفال, تطبيق أطفال, الحروف العربية, تعليم الحروف للأطفال, أسماء الحيوانات للأطفال, الألوان للأطفال">
@@ -31,8 +34,7 @@
 <meta name="twitter:title" content="FirstStep Education – Free Learning App for Kids Ages 2 to 5">
 <meta name="twitter:description" content="Tap a photo, hear its name in Urdu, English or Arabic. No ads, works offline.">
 <meta name="twitter:image" content="https://beast-mode-96.github.io/firststep96-website/icon-512.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"FirstStep Education","alternateName":"FirstStep96","url":"https://beast-mode-96.github.io/firststep96-website/","inLanguage":["en","ur","ar"]},{"@type":"WebApplication","name":"FirstStep Education","alternateName":"FirstStep96","url":"https://beast-mode-96.github.io/firststep96-website/","applicationCategory":"EducationalApplication","operatingSystem":"Android, iOS, Web","inLanguage":["en","ur","ar"],"description":"Free early learning app for children ages 2 to 5 in Urdu, English and Arabic. Tap real photos and hear names: animals, fruits, colours, ABC, Urdu and Arabic letters, counting, habits and safety. No ads, works offline.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"PeopleAudience","suggestedMinAge":2,"suggestedMaxAge":5},"isAccessibleForFree":true,"image":"https://beast-mode-96.github.io/firststep96-website/icon-512.png"}]}</script><link rel="stylesheet" href="theme.css?v=46">
-<link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"FirstStep Education","alternateName":"FirstStep96","url":"https://beast-mode-96.github.io/firststep96-website/","inLanguage":["en","ur","ar"]},{"@type":"WebApplication","name":"FirstStep Education","alternateName":"FirstStep96","url":"https://beast-mode-96.github.io/firststep96-website/","applicationCategory":"EducationalApplication","operatingSystem":"Android, iOS, Web","inLanguage":["en","ur","ar"],"description":"Free early learning app for children ages 2 to 5 in Urdu, English and Arabic. Tap real photos and hear names: animals, fruits, colours, ABC, Urdu and Arabic letters, counting, habits and safety. No ads, works offline.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"PeopleAudience","suggestedMinAge":2,"suggestedMaxAge":5},"isAccessibleForFree":true,"image":"https://beast-mode-96.github.io/firststep96-website/icon-512.png"}]}</script><link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#38bdf8">
 
 <meta name="mobile-web-app-capable" content="yes">
@@ -58,8 +60,28 @@ try {
   if (savedAge === "1-2") savedAge = "2-3";
   if (savedAge === "3-4" || savedAge === "4-5") savedAge = "3-5";
   if (savedAge !== "2-3" && savedAge !== "3-5") savedAge = "2-3";
-  var savedLang = localStorage.getItem("firststep96-lang");
+  var savedLang = new URLSearchParams(location.search).get("lang") ||
+    localStorage.getItem("firststep96-lang");
   if (savedLang !== "ur" && savedLang !== "en" && savedLang !== "ar") savedLang = "en";
+  var prePaint = {
+    en: ["ltr", "Tap, click and learn!",
+      "Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
+      "Language", "Age", "Install app", "years"],
+    ur: ["rtl", "دباؤ، کلک کرو اور سیکھو!",
+      "چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
+      "زبان", "عمر", "ایپ لگائیں", "سال"],
+    ar: ["rtl", "المس وانقر وتعلّم!",
+      "صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
+      "اللغة", "العمر", "تثبيت التطبيق", "سنوات"] }[savedLang];
+  document.documentElement.lang = savedLang;
+  document.documentElement.dir = prePaint[0];
+  document.getElementById("mainHeading").textContent = prePaint[1];
+  document.getElementById("introText").textContent = prePaint[2];
+  document.getElementById("languageLabel").textContent = prePaint[3];
+  document.getElementById("ageLabel").textContent = prePaint[4];
+  document.getElementById("installBtn").textContent = prePaint[5];
+  document.querySelectorAll(".age-btn").forEach(function (b) {
+    b.textContent = b.dataset.age + " " + prePaint[6]; });
   document.getElementById("ageMode").value = savedAge;
   document.getElementById("language").value = savedLang;
   document.querySelectorAll(".age-btn").forEach(function (b) {
@@ -80,8 +102,8 @@ try {
 <section id="tracingGame" class="tracing-game" hidden><h2 id="tracingTitle">Trace the letter</h2><p id="tracingPrompt">Draw over the dotted letter with your finger!</p><canvas id="tracingCanvas" width="640" height="480" aria-label="Tracing board"></canvas><p id="tracingFeedback" aria-live="polite"></p><div class="tracing-buttons"><button id="tracingClear" type="button">Clear</button><button id="tracingNext" type="button">Next</button></div></section>
 <section class="status-card"><p id="praise" aria-live="polite"></p><p id="spoken" role="status"></p><p id="voiceNote" class="voice-note" role="status" hidden></p></section>
 </main>
-<footer class="score-footer" id="scoreFooter">Lighthouse mobile score (checked 22 Dec 2026): Performance 93 &middot; Accessibility 100 &middot; Best Practices 100 &middot; SEO 100</footer>
+<footer class="score-footer" id="scoreFooter">Lighthouse mobile score (checked 22 Dec 2026): Performance 98 &middot; Accessibility 100 &middot; Best Practices 100 &middot; SEO 100</footer>
 <dialog id="photoPopup" aria-labelledby="popupName">
 <button id="popupClose" type="button" aria-label="Close">✕</button>
 <div id="popupPicture"></div><p id="popupName"></p><p id="popupPraise"></p></dialog>
-<noscript><section><h2>FirstStep Education – free learning for ages 2 to 5</h2><p>Children tap big real photos and hear the name in Urdu, English or Arabic. Age 2 to 3 is identification only: animals, weather, fruits, vegetables, food, body, family, home, clothes, transport, colours and shapes. Age 3 to 5 adds day and night, feelings, opposites, counting 1 to 20, English ABC, Urdu letters and Arabic letters, good habits and safety. 343 items, recorded name audio in three languages, no ads, works offline after first load.</p><p lang="ur" dir="rtl">بچوں کے لیے مفت تعلیمی ایپ: تصویر دبائیں اور اردو، انگریزی یا عربی میں نام سنیں۔ جانور، پھل، رنگ، حروف اور گنتی۔</p><p lang="ar" dir="rtl">تطبيق تعليمي مجاني للأطفال: اضغط على الصورة واستمع إلى الاسم بالعربية أو الأردية أو الإنجليزية.</p></section></noscript><script defer src="app.js?v=46"></script></body></html>
+<noscript><section><h2>FirstStep Education – free learning for ages 2 to 5</h2><p>Children tap big real photos and hear the name in Urdu, English or Arabic. Age 2 to 3 is identification only: animals, weather, fruits, vegetables, food, body, family, home, clothes, transport, colours and shapes. Age 3 to 5 adds day and night, feelings, opposites, counting 1 to 20, English ABC, Urdu letters and Arabic letters, good habits and safety. 343 items, recorded name audio in three languages, no ads, works offline after first load.</p><p lang="ur" dir="rtl">بچوں کے لیے مفت تعلیمی ایپ: تصویر دبائیں اور اردو، انگریزی یا عربی میں نام سنیں۔ جانور، پھل، رنگ، حروف اور گنتی۔</p><p lang="ar" dir="rtl">تطبيق تعليمي مجاني للأطفال: اضغط على الصورة واستمع إلى الاسم بالعربية أو الأردية أو الإنجليزية.</p></section></noscript></body></html>

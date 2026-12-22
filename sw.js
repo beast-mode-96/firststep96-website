@@ -1,12 +1,12 @@
 "use strict";
-const CACHE_NAME = "firststep96-v46";
+const CACHE_NAME = "firststep96-v47";
 // Click-only packs (Sultan, 2026-12-22): initial load precaches only
 // the small shell. No photo and no audio is precached. A photo/audio
 // pack file is downloaded the first time its category/item is
 // pressed, runtime-cached by the fetch handler below, and then
 // plays offline. Shell pages stay network-first so updates show.
-const CACHE_FILES = ["./", "index.html", "theme.css?v=46", "app.js?v=46",
-  "manifest.webmanifest", "icon.svg"];
+const CACHE_FILES = ["./", "index.html", "theme.min.css?v=47",
+  "app.min.js?v=47", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -31,9 +31,11 @@ self.addEventListener("fetch", (event) => {
   // Child safety: never intercept or cache cross-origin requests.
   if (new URL(event.request.url).origin !== self.location.origin) return;
   const url = new URL(event.request.url);
-  // Downloaded packs are versioned and never change: cache-first, so
-  // a clicked photo/audio replays offline with no network wait.
-  if (url.pathname.includes("/packs/")) {
+  // Downloaded packs and ?v= versioned shell/art files never change
+  // for that version: cache-first, so a clicked photo/audio and the
+  // app itself replay offline with no network wait. A new version
+  // number in index.html is how updates arrive.
+  if (url.pathname.includes("/packs/") || url.searchParams.has("v")) {
     event.respondWith(
       caches.match(event.request, { ignoreSearch: true }).then((hit) => {
         if (hit) return hit;

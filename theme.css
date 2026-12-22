@@ -191,3 +191,13 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 
 /* Verified Lighthouse score footer (Sultan, 2026-12-22): score only. */
 .score-footer{max-width:980px;margin:0 auto;padding:.8rem 1rem 1.2rem;text-align:center;font-size:.85rem;font-weight:700;color:#475569;overflow-wrap:break-word}
+
+/* PageSpeed layout-shift fix (2026-12-22): categories are built by
+   app.js after first paint. Reserving a full viewport for them keeps
+   the score footer below the fold until the boxes exist, so it never
+   visibly jumps (measured CLS culprit was the footer). The install
+   row keeps its height when the button hides on iPhone/installed.
+   Off-screen boxes skip rendering until scrolled near. */
+#categories{min-height:100vh}
+#installSection{min-height:60px}
+.group-box,.matching-game,.different-game,.tracing-game{content-visibility:auto;contain-intrinsic-size:auto 640px}
