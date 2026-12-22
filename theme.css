@@ -39,7 +39,7 @@ select{width:100%;min-height:56px;padding:.8rem;border-radius:18px;border:3px so
 /* No outer wrapper box: groups sit directly in main, spaced apart,
    each .group-box visually separate with its own heading. */
 #categories{display:grid;gap:2.2rem;width:100%}
-.status-card{background:#ffffffcc;border:3px solid #fde68a;border-radius:28px;padding:.6rem 1rem}
+.status-card{display:none}.status-card:has(>p:not(:empty)){display:block}.status-card{background:#ffffffcc;border:3px solid #fde68a;border-radius:28px;padding:.6rem 1rem}
 .group-box[data-group="learning"] .category-group-heading{color:#6d28d9;background:linear-gradient(180deg,#ede9fe,#c4b5fd);box-shadow:0 4px 0 #8b5cf6}
 .group-box[data-group="habitsSafety"] .category-group-heading{color:#be185d;background:linear-gradient(180deg,#fce7f3,#f9a8d4);box-shadow:0 4px 0 #ec4899}
 .category-group{display:grid;gap:.55rem;width:100%}
@@ -88,9 +88,7 @@ nav button:not(.tile){width:100%;min-height:64px;display:flex;align-items:center
 #praise{min-height:3.2rem;text-align:center;font-size:1.8rem;font-weight:900;color:#db2777;margin:.6rem 0 0}
 #praise .star{display:inline-block;color:#f59e0b;animation:star-pop .5s ease both}
 .voice-note{text-align:center;font-size:1rem;font-weight:700;color:#b45309;background:#fffbeb;border:3px solid #fcd34d;border-radius:18px;padding:.7rem}
-.age-line{text-align:center;font-size:1.15rem;font-weight:800;color:#7c3aed;margin:.2rem 0}
 #spoken{text-align:center;font-size:1.5rem;font-weight:800;color:#0369a1;min-height:2rem}
-footer{text-align:center;padding:1rem;color:#475569;font-weight:700}
 @media(max-width:520px){main{padding:.75rem}.card{padding:.95rem}.intro{font-size:1.05rem;margin:.35rem 0 0}.choice-btn{min-height:58px;font-size:1.02rem;padding:.6rem .2rem}.choice-row{gap:.5rem}.header-controls{gap:.85rem}.group-box{padding:.75rem;border-radius:22px}.grid{grid-template-columns:1fr 1fr;gap:.75rem}.tile{min-height:165px;font-size:1.2rem;border-radius:26px}.tile svg{width:88px;height:88px}.tile img.photo{width:104px;height:104px}
  h1{font-size:1.8rem}.topbar{font-size:1.1rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
