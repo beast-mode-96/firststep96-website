@@ -5,8 +5,8 @@ const CACHE_NAME = "firststep96-v54";
 // pack file is downloaded the first time its category/item is
 // pressed, runtime-cached by the fetch handler below, and then
 // plays offline. Shell pages stay network-first so updates show.
-const CACHE_FILES = ["./", "index.html", "theme.min.css?v=53",
-  "app.min.js?v=53", "manifest.webmanifest", "icon.svg"];
+const CACHE_FILES = ["./", "index.html", "theme.min.css?v=54",
+  "app.min.js?v=54", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
