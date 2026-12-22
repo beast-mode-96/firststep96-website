@@ -824,7 +824,7 @@ function loadAudioPack(lang) {
     const done = () => resolve(window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()] || null);
     if (window["FIRSTSTEP_AUDIO_" + lang.toUpperCase()]) { done(); return; }
     const script = document.createElement("script");
-    script.src = "audio-" + lang + ".js?v=41";
+    script.src = "audio-" + lang + ".js?v=42";
     script.onload = done; script.onerror = () => resolve(null);
     document.head.appendChild(script);
   });
@@ -1420,6 +1420,22 @@ restoreSettings();
 applyLanguage();
 applyAge();
 loadVoices();
+// SEO category pages link here with ?category=<id>: open that
+// category directly. Age 2-3 stays identification only, so a
+// learning/habits category switches the age to 3-5 first.
+try {
+  const wanted = new URLSearchParams(location.search).get("category");
+  if (wanted && ALL_CATEGORIES.includes(wanted)) {
+    if ($("ageMode").value === "2-3" &&
+        !CATEGORY_GROUPS[0].cats.includes(wanted)) {
+      $("ageMode").value = "3-5";
+      saveSettings(); applyAge();
+    }
+    openSubgroup = CATEGORY_SUBGROUP[wanted];
+    activeCategory = wanted;
+    refreshCategories();
+  }
+} catch (e) { /* deep link is optional; app opens normally */ }
 
 // PWA install: only the localized Install app button is shown;
 // Chrome/Edge/Android offer the install prompt. No store, no money.
@@ -1459,7 +1475,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // Offline pack: cache once after first load, then play repeatedly offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=41").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=42").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
