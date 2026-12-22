@@ -166,3 +166,11 @@ nav button.category-btn.cat-c3,nav button.category-btn.cat-c4{color:#713f12}
 #differentFeedback{min-height:2.2rem;font-size:1.5rem;font-weight:900;color:#db2777;margin:.7rem 0}
 #differentNext{min-height:64px;min-width:170px;border-radius:999px;font-size:1.3rem;font-weight:900}
 @media(max-width:520px){.different-choices{gap:.55rem}}
+
+/* Phone overflow fix + header logo/name only (Sultan screenshot 2026-12-22) */
+html,body{max-width:100%;overflow-x:hidden}
+main{grid-template-columns:minmax(0,1fr)}
+main>*,.card,.group-box,.category-group,.category-subgroup,#categories,.header-controls,.control-block,.choice-row{min-width:0;max-width:100%}
+img,svg{max-width:100%}
+h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-wrap:break-word}
+.topbar{flex-direction:row}
