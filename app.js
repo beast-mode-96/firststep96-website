@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=55";
+    script.src = "art.min.js?v=56";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -421,17 +421,17 @@ const UI_STRINGS = {
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
-  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Record your own human voice for your child. It stays on this device and is never uploaded. Save a backup file and keep it in your Google Drive.",record:"Record my voice",stop:"Stop recording",play:"Play recording",del:"Delete recording",saved:"Your voice is saved on this device.",none:"No recording yet.",deleted:"Recording deleted.",denied:"Microphone permission was not given. Nothing was recorded.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
+  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Record your own human voice for your child. It stays on this device and is never uploaded. Save a backup file and keep it in your Google Drive.",record:"Record my voice",stop:"Stop recording",play:"Play recording",del:"Delete recording",saved:"Your voice is saved on this device.",none:"No recording yet.",deleted:"Recording deleted.",denied:"Microphone permission was not given. Nothing was recorded.",unsupported:"Recording is not supported in this browser.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
  ur:{dir:"rtl",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
-  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"اپنی انسانی آواز بچے کے لیے ریکارڈ کریں۔ یہ اسی آلے پر رہے گی اور کہیں نہیں بھیجی جائے گی۔ بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",record:"میری آواز ریکارڈ کریں",stop:"ریکارڈنگ روکیں",play:"ریکارڈنگ سنائیں",del:"ریکارڈنگ حذف کریں",saved:"آپ کی آواز اس آلے پر محفوظ ہے۔",none:"ابھی کوئی ریکارڈنگ نہیں۔",deleted:"ریکارڈنگ حذف ہو گئی۔",denied:"مائیک کی اجازت نہیں ملی۔ کچھ ریکارڈ نہیں ہوا۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
+  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"اپنی انسانی آواز بچے کے لیے ریکارڈ کریں۔ یہ اسی آلے پر رہے گی اور کہیں نہیں بھیجی جائے گی۔ بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",record:"میری آواز ریکارڈ کریں",stop:"ریکارڈنگ روکیں",play:"ریکارڈنگ سنائیں",del:"ریکارڈنگ حذف کریں",saved:"آپ کی آواز اس آلے پر محفوظ ہے۔",none:"ابھی کوئی ریکارڈنگ نہیں۔",deleted:"ریکارڈنگ حذف ہو گئی۔",denied:"مائیک کی اجازت نہیں ملی۔ کچھ ریکارڈ نہیں ہوا۔",unsupported:"اس براؤزر میں ریکارڈنگ ممکن نہیں۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
  ar:{dir:"rtl",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
-  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"سجّل صوتك البشري لطفلك. يبقى على هذا الجهاز ولا يُرفع أبداً. احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",record:"سجّل صوتي",stop:"أوقف التسجيل",play:"شغّل التسجيل",del:"احذف التسجيل",saved:"صوتك محفوظ على هذا الجهاز.",none:"لا يوجد تسجيل بعد.",deleted:"حُذف التسجيل.",denied:"لم تُعطَ إذن الميكروفون. لم يُسجَّل شيء.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
+  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"سجّل صوتك البشري لطفلك. يبقى على هذا الجهاز ولا يُرفع أبداً. احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",record:"سجّل صوتي",stop:"أوقف التسجيل",play:"شغّل التسجيل",del:"احذف التسجيل",saved:"صوتك محفوظ على هذا الجهاز.",none:"لا يوجد تسجيل بعد.",deleted:"حُذف التسجيل.",denied:"لم تُعطَ إذن الميكروفون. لم يُسجَّل شيء.",unsupported:"التسجيل غير مدعوم في هذا المتصفح.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
 function updateAgeLine() {
@@ -541,6 +541,7 @@ function speakText(text, lang) {
 // URI so text-only pushes work), then the service worker cache keeps
 // it for offline play. Phone TTS is fallback only.
 const audioClipLoads = {};
+let speakSeq = 0;
 let currentAudio = null;
 function audioKey(category, name) {
   const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -553,18 +554,19 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=55";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=56";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
-    script.onerror = () => resolve(null);
+    script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
   });
   return audioClipLoads[id];
 }
-async function playRecorded(category, name, lang) {
-  return playAudioKey(audioKey(category, name), lang);
+async function playRecorded(category, name, lang, seq) {
+  return playAudioKey(audioKey(category, name), lang, seq);
 }
-async function playAudioKey(key, lang) {
+async function playAudioKey(key, lang, seq) {
   const clip = await loadAudioClip(key, lang);
+  if (seq !== undefined && seq !== speakSeq) return false;
   // The audio/ file fallback only exists in the local/Android bundle
   // (file:), never on the website, so do not request it over http(s).
   const src = clip ||
@@ -590,9 +592,10 @@ function speakItem(category, name, sound) {
     category === "arabic" ? "ar" : selected;
   const local = localizedName(category, name, lang);
   $("spoken").textContent = local;
+  const seq = ++speakSeq;
   // Recorded pack first (attached offline), phone TTS only as fallback.
-  playRecorded(category, name, lang).then((played) => {
-    if (played) return;
+  playRecorded(category, name, lang, seq).then((played) => {
+    if (played || seq !== speakSeq) return;
     speakWithPhoneVoice(category, name, lang, local);
   });
 }
@@ -648,9 +651,9 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=55";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=56";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
-    script.onerror = () => resolve("");
+    script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
   });
   return photoLoads[file];
@@ -687,10 +690,11 @@ function speakGroup(id) {
   const text = (GROUP_EXPLAIN[id] && GROUP_EXPLAIN[id][lang]) || "";
   if (!text) return;
   $("spoken").textContent = text;
+  const seq = ++speakSeq;
   // Recorded explanation first, phone TTS only as honest fallback:
   // never speak English pretending it is Urdu/Arabic.
-  playAudioKey(groupAudioKey(id), lang).then((played) => {
-    if (played) return;
+  playAudioKey(groupAudioKey(id), lang, seq).then((played) => {
+    if (played || seq !== speakSeq) return;
     speakWithPhoneVoice("group", id, lang, text);
   });
 }
@@ -944,6 +948,7 @@ function renderMatchRound() {
   box.innerHTML = "";
   matchRound.choices.forEach((item) => {
     const card = makeMatchCard(item, true);
+    if (matchRound.done && item.cat === matchRound.target.cat && item.name === matchRound.target.name) card.classList.add("correct");
     card.addEventListener("click", () => answerMatch(item, card));
     box.appendChild(card);
   });
@@ -1012,6 +1017,7 @@ function renderDiffRound() {
   box.innerHTML = "";
   diffRound.choices.forEach((item) => {
     const card = makeMatchCard(item, true);
+    if (diffRound.done && item.cat === diffRound.different.cat && item.name === diffRound.different.name) card.classList.add("correct");
     card.addEventListener("click", () => answerDiff(item, card));
     box.appendChild(card);
   });
@@ -1154,6 +1160,7 @@ function traceStroke(event) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
   const p = tracePoint(event);
+  if (!traceLast) { ctx.fillStyle = "#7c3aed"; ctx.beginPath(); ctx.arc(p.x, p.y, 10, 0, Math.PI * 2); ctx.fill(); }
   if (traceLast) {
     ctx.strokeStyle = "#7c3aed";
     ctx.lineWidth = 20;
@@ -1202,10 +1209,22 @@ function renderColouring() {
     box.appendChild(b);
   });
 }
+const COLOUR_SCENES = [
+  { sun:"", roof:"translate(-18 18)", house:"", door:"", tree:"", trunk:"" },
+  { sun:"translate(185 8)", roof:"translate(-118 30)", house:"translate(-105 0)", door:"translate(-105 0)", tree:"translate(150 22)", trunk:"translate(150 22)" },
+  { sun:"translate(95 105) scale(0.72)", roof:"translate(8 -6)", house:"translate(18 8)", door:"translate(18 8)", tree:"translate(-38 -72)", trunk:"translate(-38 -72)" }];
+function renderColourScene() {
+  const scene = COLOUR_SCENES[colourIndex % COLOUR_SCENES.length];
+  document.querySelectorAll(".colour-part").forEach((p) => {
+    const t = scene[p.dataset.part];
+    if (t) p.setAttribute("transform", t); else p.removeAttribute("transform");
+  });
+}
 function colourPart(part) {
   if (!part || part.dataset.filled === colourChoice) return;
+  const firstFill = !part.dataset.filled;
   part.setAttribute("fill", colourChoice); part.dataset.filled = colourChoice;
-  colourFilled++;
+  if (firstFill) colourFilled++;
   if (colourFilled === 3) { lastPraiseIndex = praiseIndex++; renderPraise();
     if ($("colouringFeedback")) $("colouringFeedback").innerHTML = $("praise").innerHTML; }
 }
@@ -1214,10 +1233,10 @@ function clearColouring() {
   document.querySelectorAll(".colour-part").forEach((p) => { p.setAttribute("fill", "#ffffff"); delete p.dataset.filled; });
   if ($("colouringFeedback")) $("colouringFeedback").textContent = "";
 }
-let memoryOpen = [], memoryMatched = 0, memoryStarted = false;
+let memoryOpen = [], memoryMatched = 0, memoryStarted = false, memoryGen = 0;
 function newMemoryGame() {
   const board = $("memoryBoard"); if (!board) return;
-  memoryStarted = true; memoryOpen = []; memoryMatched = 0;
+  memoryStarted = true; memoryOpen = []; memoryMatched = 0; memoryGen++;
   if ($("memoryFeedback")) $("memoryFeedback").textContent = "";
   board.innerHTML = "";
   shuffled(["★","♥","●","★","♥","●"]).forEach((symbol) => {
@@ -1230,7 +1249,7 @@ function newMemoryGame() {
 }
 function flipMemory(card) {
   if (card.classList.contains("matched") || card.classList.contains("open") || memoryOpen.length >= 2) return;
-  card.classList.add("open"); card.textContent = card.dataset.symbol;
+  card.classList.add("open"); card.textContent = card.dataset.symbol; card.setAttribute("aria-label", card.dataset.symbol);
   memoryOpen.push(card);
   if (memoryOpen.length < 2) return;
   const [first, second] = memoryOpen;
@@ -1242,7 +1261,8 @@ function flipMemory(card) {
   } else {
     const t = UI_STRINGS[uiLang()].memory;
     if ($("memoryFeedback")) $("memoryFeedback").textContent = t ? t.tryAgain : "Try again!";
-    setTimeout(() => { [first, second].forEach((c) => { c.classList.remove("open"); c.textContent = "?"; }); memoryOpen = []; }, 800);
+    const gen = memoryGen;
+    setTimeout(() => { if (gen !== memoryGen) return; [first, second].forEach((c) => { c.classList.remove("open"); c.textContent = "?"; c.setAttribute("aria-label", "?"); }); memoryOpen = []; }, 800);
   }
 }
 let puzzleOrder = [], puzzleStep = 0, puzzleStarted = false;
@@ -1314,7 +1334,7 @@ function applyActivitiesVisibility() {
 // Parent human voice: microphone opens only when the parent taps
 // Record. The recording is stored in this device's IndexedDB only;
 // it is never uploaded, sent or shared by the app.
-let voiceRecording = false, voiceRecorder = null, voiceChunks = [], voiceBlob = null;
+let voiceRecording = false, voiceRecorder = null, voiceChunks = [], voiceBlob = null, voiceDiscard = false;
 function voiceDb() {
   return new Promise((resolve, reject) => {
     if (typeof indexedDB === "undefined") { reject(new Error("no indexeddb")); return; }
@@ -1342,6 +1362,7 @@ function voiceStatus(key) {
 async function toggleVoiceRecord() {
   const t = UI_STRINGS[uiLang()].parent;
   if (voiceRecording && voiceRecorder) { voiceRecorder.stop(); return; }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") { voiceStatus("unsupported"); return; }
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     voiceChunks = [];
@@ -1350,6 +1371,7 @@ async function toggleVoiceRecord() {
     voiceRecorder.onstop = async () => {
       voiceRecording = false;
       stream.getTracks().forEach((track) => track.stop());
+      if (voiceDiscard) { voiceDiscard = false; voiceBlob = null; if ($("voiceRecord") && t) $("voiceRecord").textContent = t.record; voiceStatus("deleted"); return; }
       voiceBlob = new Blob(voiceChunks, { type: voiceRecorder.mimeType || "audio/webm" });
       try { await voiceStore("put", voiceBlob); } catch (e) { /* memory only */ }
       if ($("voiceRecord") && t) $("voiceRecord").textContent = t.record;
@@ -1360,12 +1382,14 @@ async function toggleVoiceRecord() {
   } catch (e) { voiceRecording = false; voiceStatus("denied"); }
 }
 async function playVoice() {
+  if (voiceRecording) return;
   if (!voiceBlob) { try { voiceBlob = await voiceStore("get"); } catch (e) { /* none */ } }
   if (!voiceBlob) { voiceStatus("none"); return; }
   const audio = new Audio(URL.createObjectURL(voiceBlob));
   audio.play().catch(() => voiceStatus("none"));
 }
 async function deleteVoice() {
+  if (voiceRecording && voiceRecorder) { voiceDiscard = true; voiceRecorder.stop(); }
   voiceBlob = null;
   try { await voiceStore("delete"); } catch (e) { /* already gone */ }
   voiceStatus("deleted");
@@ -1389,11 +1413,11 @@ function importBackup(file) {
   const t = UI_STRINGS[uiLang()].parent;
   const done = (ok) => { if ($("backupStatus") && t)
     $("backupStatus").textContent = ok ? t.restored : t.badFile; };
-  if (!file || !file.text) { done(false); return; }
+  if (!file || !file.text || file.size > 102400) { done(false); return; }
   file.text().then((text) => {
     try {
       const data = JSON.parse(text);
-      if (data.app !== "FirstStep96") { done(false); return; }
+      if (data.app !== "FirstStep96" || !UI_STRINGS[data.lang] || !["2-3","3-5"].includes(data.age)) { done(false); return; }
       if (UI_STRINGS[data.lang]) $("language").value = data.lang;
       if (["2-3","3-5"].includes(data.age)) $("ageMode").value = data.age;
       saveSettings(); applyLanguage(); applyAge(); done(true);
@@ -1401,7 +1425,9 @@ function importBackup(file) {
   }).catch(() => done(false));
 }
 
+let popupReturnFocus = null;
 function openPopup(category, name, pic, label) {
+  if (document.activeElement && document.activeElement.tagName === "BUTTON") popupReturnFocus = document.activeElement;
   const popup = $("photoPopup");
   if (!popup) return;
   $("popupPicture").innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
@@ -1432,7 +1458,10 @@ function closePopup() {
   if (!popup) return;
   if (typeof popup.close === "function" && popup.open) popup.close();
   else popup.removeAttribute("open");
+  speakSeq++;
   if (currentAudio) currentAudio.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (popupReturnFocus && popupReturnFocus.focus) popupReturnFocus.focus();
   updateAgeLine();
   renderPraise();
 }
@@ -1512,7 +1541,7 @@ CATEGORY_GROUPS.forEach((group) => {
       btn.dataset.categoryBtn = category;
       btn.setAttribute("aria-pressed", "false");
       btn.setAttribute("aria-expanded", "false");
-      btn.setAttribute("aria-controls", "cards-" + category);
+      btn.setAttribute("aria-controls", "cards-" + sub.id);
       const title = document.createElement("span");
       title.dataset.catTitle = category;
       title.textContent = UI_STRINGS[uiLang()].cats[category] || category;
@@ -1566,21 +1595,26 @@ if ($("tracingNext")) $("tracingNext").addEventListener("click", () => { traceIn
 if ($("tracingLetters")) $("tracingLetters").addEventListener("click", () => setTraceMode("letters"));
 if ($("tracingNumbers")) $("tracingNumbers").addEventListener("click", () => setTraceMode("numbers"));
 if ($("tracingClear")) $("tracingClear").addEventListener("click", resetTrace);
-document.querySelectorAll(".colour-part").forEach((p) => p.addEventListener("click", () => colourPart(p)));
+document.querySelectorAll(".colour-part").forEach((p) => {
+  p.setAttribute("tabindex", "0"); p.setAttribute("role", "button");
+  p.setAttribute("aria-label", p.dataset.part || "picture part");
+  p.addEventListener("click", () => colourPart(p));
+  p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); colourPart(p); } });
+});
 if ($("colouringClear")) $("colouringClear").addEventListener("click", clearColouring);
-if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { colourIndex++; clearColouring(); });
+if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { colourIndex++; clearColouring(); renderColourScene(); });
 if ($("memoryNext")) $("memoryNext").addEventListener("click", newMemoryGame);
 if ($("puzzleNext")) $("puzzleNext").addEventListener("click", newPuzzle);
 if ($("rhymeNext")) $("rhymeNext").addEventListener("click", () => { rhymeIndex++; renderRhyme(); });
-if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => { const list = RHYMES[uiLang()] || RHYMES.en; speakText(list[rhymeIndex % list.length].text, uiLang()); });
+if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => { const list = RHYMES[uiLang()] || RHYMES.en; ++speakSeq; speakWithPhoneVoice("rhyme", "rhyme", uiLang(), list[rhymeIndex % list.length].text); });
 if ($("storyNext")) $("storyNext").addEventListener("click", () => { storyIndex++; renderStory(); });
-if ($("storyListen")) $("storyListen").addEventListener("click", () => { const list = STORIES[uiLang()] || STORIES.en; const item = list[storyIndex % list.length]; speakText(item.text + " " + item.moral, uiLang()); });
+if ($("storyListen")) $("storyListen").addEventListener("click", () => { const list = STORIES[uiLang()] || STORIES.en; const item = list[storyIndex % list.length]; ++speakSeq; speakWithPhoneVoice("story", "story", uiLang(), item.text + " " + item.moral); });
 if ($("voiceRecord")) $("voiceRecord").addEventListener("click", toggleVoiceRecord);
 if ($("voicePlay")) $("voicePlay").addEventListener("click", playVoice);
 if ($("voiceDelete")) $("voiceDelete").addEventListener("click", deleteVoice);
 if ($("backupExport")) $("backupExport").addEventListener("click", exportBackup);
 if ($("backupImportBtn")) $("backupImportBtn").addEventListener("click", () => { if ($("backupImport")) $("backupImport").click(); });
-if ($("backupImport")) $("backupImport").addEventListener("change", (e) => importBackup(e.target.files && e.target.files[0]));
+if ($("backupImport")) $("backupImport").addEventListener("change", (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; importBackup(f); });
 if ($("tracingCanvas")) {
   const tc = $("tracingCanvas");
   tc.addEventListener("pointerdown", (e) => { traceDrawing = true; traceLast = null; if (e.preventDefault) e.preventDefault(); traceStroke(e); });
@@ -1667,7 +1701,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=55").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=56").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });

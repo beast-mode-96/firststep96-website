@@ -205,7 +205,7 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
    skipped tall identification box can stay blank after an age
    switch on Chrome Android. Boxes always render normally. */
 #categories{min-height:100vh}
-#installSection{min-height:60px}
+#installSection{min-height:0}
 
 .activity-box{display:grid;gap:.7rem;width:100%;margin:0;padding:1rem;border-radius:28px;border:6px solid #0ea5e9;background:linear-gradient(180deg,#e0f2fe,#f0f9ff);box-shadow:0 0 0 4px #ffffff,0 10px 0 #0369a1,0 18px 28px #0369a155;text-align:center}
 .activity-box h2{margin:.2rem 0;color:#075985;font-size:1.8rem}
