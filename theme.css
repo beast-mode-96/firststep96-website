@@ -69,7 +69,7 @@ button:focus-visible,select:focus-visible{outline:4px solid #2563eb;outline-offs
 nav button:not(.tile){width:100%;min-height:64px;display:flex;align-items:center;justify-content:center;text-align:center;padding:.7rem .5rem;line-height:1.15}
 .category-subgroup{scroll-margin-top:1rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));grid-auto-rows:1fr;gap:1rem;width:100%}
-.tile{width:100%;height:100%;min-height:190px;text-align:center;align-items:center;border-radius:32px;color:#1e3a5f;font-size:1.45rem;font-weight:800;
+.tile{width:100%;height:100%;min-height:205px;text-align:center;align-items:center;border-radius:32px;color:#1e3a5f;font-size:1.45rem;font-weight:800;
  display:grid;justify-items:center;align-content:center;gap:.5rem;padding:1rem;
  border:4px solid #fff;box-shadow:0 8px 18px #0002}
 .tile svg{display:block;width:110px;height:110px;pointer-events:none}
@@ -223,10 +223,11 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 .activity-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:100%}
 .activity-buttons button,.activity-box>button{min-height:52px;padding:.6rem 1.1rem;border-radius:999px;border:3px solid #075985;background:#ffffff;color:#075985;font-size:1.05rem;font-weight:800;cursor:pointer}
 .colour-palette{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem;justify-items:center;width:100%;max-width:560px;margin:0 auto}
-.colour-swatch{width:100%;max-width:72px;aspect-ratio:1/1;border-radius:50%;border:4px solid #ffffff;box-shadow:0 0 0 2px #94a3b8;cursor:pointer;padding:0}
+.colour-swatch{width:100%;max-width:72px;aspect-ratio:1/1;border-radius:50%;border:4px solid #ffffff;box-shadow:0 0 0 2px #94a3b8;cursor:pointer;padding:0;min-width:52px;min-height:52px}
 .colour-swatch.active{box-shadow:0 0 0 5px #111827}
 #colouringPicture{width:100%;max-width:720px;height:auto;aspect-ratio:5/4;margin:0 auto;background:#ffffff;border-radius:20px}
 .colour-part{stroke:#334155;stroke-width:5;cursor:pointer}
+.colour-part:focus-visible{stroke:#2563eb}
 .memory-board{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;max-width:480px;margin:0 auto;width:100%}
 .memory-card{min-height:96px;border-radius:20px;border:4px solid #16a34a;background:#ffffff;font-size:2.4rem;font-weight:900;color:#166534;cursor:pointer}
 .memory-card.open{background:#bbf7d0}
@@ -266,14 +267,12 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
    every tap target bigger, press gives instant squash feedback so a
    child knows the tap worked, no double-tap zoom delay. One clear
    next step per game: the Next button is full width and tallest. */
-button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,.colour-part{touch-action:manipulation;-webkit-tap-highlight-color:transparent;outline:none}
 button:active,.tile:active,.match-card:active{transform:scale(.96)}
 .choice-btn{min-height:68px;font-size:1.2rem}
 nav button.category-btn{min-height:72px;font-size:1.3rem}
 nav button.group-sound-btn{flex-basis:64px;width:64px;min-height:64px;font-size:1.5rem}
-.tile{min-height:205px}
 .activity-buttons button,.activity-box>button{min-height:64px;font-size:1.15rem}
-.colour-swatch{min-width:52px;min-height:52px}
 .memory-card,.puzzle-tile{min-height:112px}
 #matchingNext,#differentNext{width:100%;min-height:72px;font-size:1.4rem}
 .tracing-tab{min-height:72px;font-size:1.45rem}
