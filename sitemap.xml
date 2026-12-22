@@ -1,215 +1,3041 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beast-mode-96.github.io/firststep96-website/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://beast-mode-96.github.io/firststep96-website/?lang=ur"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://beast-mode-96.github.io/firststep96-website/?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beast-mode-96.github.io/firststep96-website/"/>
+    <loc>https://firststep.msr4096.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/?lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/index.html</loc>
+    <loc>https://firststep.msr4096.com/learn/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/index-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/index-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/index.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/animals-and-nature.html</loc>
+    <loc>https://firststep.msr4096.com/learn/animals-and-nature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/animals-and-nature.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/animals-and-nature-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/animals-and-nature-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/animals-and-nature.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/food-to-eat.html</loc>
+    <loc>https://firststep.msr4096.com/learn/food-to-eat.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/food-to-eat.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/food-to-eat-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/food-to-eat-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/food-to-eat.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/body-and-family.html</loc>
+    <loc>https://firststep.msr4096.com/learn/body-and-family.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/body-and-family.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/body-and-family-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/body-and-family-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/body-and-family.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/home-and-things.html</loc>
+    <loc>https://firststep.msr4096.com/learn/home-and-things.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/home-and-things.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/home-and-things-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/home-and-things-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/home-and-things.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/colours-and-shapes.html</loc>
+    <loc>https://firststep.msr4096.com/learn/colours-and-shapes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/colours-and-shapes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/colours-and-shapes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/colours-and-shapes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/colours-and-shapes.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/day-night-and-feelings.html</loc>
+    <loc>https://firststep.msr4096.com/learn/day-night-and-feelings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/day-night-and-feelings.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/day-night-and-feelings-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/day-night-and-feelings-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/day-night-and-feelings.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/words-and-numbers.html</loc>
+    <loc>https://firststep.msr4096.com/learn/words-and-numbers.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/words-and-numbers.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/words-and-numbers-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/words-and-numbers-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/words-and-numbers.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/letters.html</loc>
+    <loc>https://firststep.msr4096.com/learn/letters.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/letters.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/letters-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/letters-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/letters.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/good-habits.html</loc>
+    <loc>https://firststep.msr4096.com/learn/good-habits.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/good-habits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/good-habits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/good-habits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/good-habits.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/stay-safe.html</loc>
+    <loc>https://firststep.msr4096.com/learn/stay-safe.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/stay-safe.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/stay-safe-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/stay-safe-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/stay-safe.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/animals.html</loc>
+    <loc>https://firststep.msr4096.com/learn/animals.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/animals.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/animals-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/animals-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/animals.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/fruits.html</loc>
+    <loc>https://firststep.msr4096.com/learn/fruits.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/fruits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/fruits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/fruits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/fruits.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/vegetables.html</loc>
+    <loc>https://firststep.msr4096.com/learn/vegetables.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/vegetables-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/vegetables-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/vegetables.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/food.html</loc>
+    <loc>https://firststep.msr4096.com/learn/food.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/food.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/food-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/food-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/food.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/colours.html</loc>
+    <loc>https://firststep.msr4096.com/learn/colours.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/colours.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/colours-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/colours-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/colours.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/shapes.html</loc>
+    <loc>https://firststep.msr4096.com/learn/shapes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/shapes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/shapes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/shapes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/shapes.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/body.html</loc>
+    <loc>https://firststep.msr4096.com/learn/body.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/body.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/body-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/body-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/body.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/family.html</loc>
+    <loc>https://firststep.msr4096.com/learn/family.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/family.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/family-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/family-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/family.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/home.html</loc>
+    <loc>https://firststep.msr4096.com/learn/home.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/home.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/home-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/home-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/home.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/clothes.html</loc>
+    <loc>https://firststep.msr4096.com/learn/clothes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/clothes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/clothes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/clothes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/clothes.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/transport.html</loc>
+    <loc>https://firststep.msr4096.com/learn/transport.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/transport.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/transport-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/transport-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/transport.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/weather.html</loc>
+    <loc>https://firststep.msr4096.com/learn/weather.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/weather.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/weather-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/weather-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/weather.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/day-night.html</loc>
+    <loc>https://firststep.msr4096.com/learn/day-night.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/day-night.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/day-night-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/day-night-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/day-night.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/feelings.html</loc>
+    <loc>https://firststep.msr4096.com/learn/feelings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/feelings.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/feelings-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/feelings-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/feelings.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/opposites.html</loc>
+    <loc>https://firststep.msr4096.com/learn/opposites.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/opposites.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/opposites-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/opposites-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/opposites.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/counting.html</loc>
+    <loc>https://firststep.msr4096.com/learn/counting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/counting.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/counting-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/counting-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/counting.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/abc.html</loc>
+    <loc>https://firststep.msr4096.com/learn/abc.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/abc.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/abc-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/abc-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/abc.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/urdu.html</loc>
+    <loc>https://firststep.msr4096.com/learn/urdu.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/urdu.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/urdu-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/urdu-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/urdu.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/arabic.html</loc>
+    <loc>https://firststep.msr4096.com/learn/arabic.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/arabic.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/arabic-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/arabic-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/arabic.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/habits.html</loc>
+    <loc>https://firststep.msr4096.com/learn/habits.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/habits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/habits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/habits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/habits.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/learn/safety.html</loc>
+    <loc>https://firststep.msr4096.com/learn/safety.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/safety.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/safety-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/safety-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/safety.html"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/privacy.html</loc>
+    <loc>https://firststep.msr4096.com/learn/index-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/index-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/index-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/index.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-and-nature-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/animals-and-nature.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/animals-and-nature-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/animals-and-nature-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/animals-and-nature.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-to-eat-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/food-to-eat.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/food-to-eat-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/food-to-eat-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/food-to-eat.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-and-family-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/body-and-family.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/body-and-family-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/body-and-family-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/body-and-family.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-and-things-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/home-and-things.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/home-and-things-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/home-and-things-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/home-and-things.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-and-shapes-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/colours-and-shapes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/colours-and-shapes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/colours-and-shapes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/colours-and-shapes.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-and-feelings-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/day-night-and-feelings.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/day-night-and-feelings-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/day-night-and-feelings-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/day-night-and-feelings.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/words-and-numbers-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/words-and-numbers.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/words-and-numbers-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/words-and-numbers-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/words-and-numbers.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/letters-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/letters.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/letters-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/letters-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/letters.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/good-habits-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/good-habits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/good-habits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/good-habits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/good-habits.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/stay-safe-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/stay-safe.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/stay-safe-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/stay-safe-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/stay-safe.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/animals.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/animals-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/animals-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/animals.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/fruits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/fruits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/fruits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/fruits.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/vegetables-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/vegetables-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/vegetables.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/food.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/food-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/food-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/food.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/colours.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/colours-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/colours-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/colours.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/shapes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/shapes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/shapes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/shapes.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/body.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/body-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/body-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/body.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/family.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/family-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/family-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/family.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/home.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/home-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/home-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/home.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/clothes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/clothes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/clothes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/clothes.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/transport.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/transport-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/transport-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/transport.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/weather.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/weather-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/weather-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/weather.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/day-night.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/day-night-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/day-night-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/day-night.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/feelings.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/feelings-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/feelings-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/feelings.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/opposites.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/opposites-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/opposites-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/opposites.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/counting.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/counting-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/counting-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/counting.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/abc.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/abc-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/abc-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/abc.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/urdu.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/urdu-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/urdu-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/urdu.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/arabic.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/arabic-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/arabic-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/arabic.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/habits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/habits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/habits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/habits.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-ur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/safety.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/safety-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/safety-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/safety.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/index-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/index-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/index-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/index.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-and-nature-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/animals-and-nature.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/animals-and-nature-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/animals-and-nature-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/animals-and-nature.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-to-eat-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/food-to-eat.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/food-to-eat-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/food-to-eat-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/food-to-eat.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-and-family-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/body-and-family.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/body-and-family-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/body-and-family-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/body-and-family.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-and-things-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/home-and-things.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/home-and-things-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/home-and-things-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/home-and-things.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-and-shapes-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/colours-and-shapes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/colours-and-shapes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/colours-and-shapes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/colours-and-shapes.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-and-feelings-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/day-night-and-feelings.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/day-night-and-feelings-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/day-night-and-feelings-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/day-night-and-feelings.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/words-and-numbers-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/words-and-numbers.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/words-and-numbers-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/words-and-numbers-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/words-and-numbers.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/letters-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/letters.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/letters-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/letters-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/letters.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/good-habits-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/good-habits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/good-habits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/good-habits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/good-habits.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/stay-safe-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/stay-safe.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/stay-safe-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/stay-safe-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/stay-safe.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/animals.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/animals-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/animals-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/animals.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/fruits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/fruits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/fruits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/fruits.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/vegetables.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/vegetables-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/vegetables-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/vegetables.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/food.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/food-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/food-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/food.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/colours.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/colours-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/colours-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/colours.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/shapes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/shapes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/shapes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/shapes.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/body.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/body-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/body-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/body.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/family.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/family-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/family-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/family.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/home.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/home-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/home-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/home.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/clothes.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/clothes-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/clothes-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/clothes.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/transport.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/transport-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/transport-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/transport.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/weather.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/weather-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/weather-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/weather.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/day-night.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/day-night-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/day-night-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/day-night.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/feelings.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/feelings-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/feelings-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/feelings.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/opposites.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/opposites-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/opposites-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/opposites.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/counting.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/counting-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/counting-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/counting.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/abc.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/abc-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/abc-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/abc.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/urdu.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/urdu-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/urdu-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/urdu.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/arabic.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/arabic-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/arabic-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/arabic.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/habits.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/habits-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/habits-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/habits.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://firststep.msr4096.com/learn/safety.html"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://firststep.msr4096.com/learn/safety-ur.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://firststep.msr4096.com/learn/safety-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://firststep.msr4096.com/learn/safety.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-cat.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-dog.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-lion.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-elephant.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-horse.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-cow.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-monkey.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-rabbit.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-bear.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-tiger.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-zebra.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-giraffe.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-kangaroo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-penguin.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-owl.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-fish.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-butterfly.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-frog.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-duck.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-goat.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/animals-sheep.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-apple.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-banana.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-mango.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-orange.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-grapes.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-strawberry.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-pineapple.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-watermelon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-pear.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-peach.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-plum.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-lemon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-kiwi.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-cherry.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-coconut.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/fruits-dates.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-carrot.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-potato.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-tomato.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-pea.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-onion.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-cucumber.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-pumpkin.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-cauliflower.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-garlic.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-ginger.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-chili.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-brinjal.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-okra.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-spinach.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-corn.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/vegetables-cabbage.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-milk.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-water.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-bread.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-egg.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-cheese.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-rice.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-juice.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-cake.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-honey.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-jam.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-soup.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-salad.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-yogurt.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-butter.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-sandwich.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/food-biscuit.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-red.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-blue.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-green.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-yellow.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-pink.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-purple.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-white.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-brown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-orange-colour.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-grey.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-black.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/colours-golden.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-circle.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-square.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-triangle.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-star.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-rectangle.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-oval.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-diamond.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-heart.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-pentagon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-hexagon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-crescent.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/shapes-cross.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-eye.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-ear.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-nose.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-hand.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-foot.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-hair.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-mouth.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-teeth.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-leg.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-arm.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-finger.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-toe.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-knee.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-shoulder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-neck.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/body-cheek.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-mother.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-father.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-sister.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-brother.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-baby.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-grandmother.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-grandfather.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-uncle.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-aunt.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-cousin.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-daughter.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/family-son.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-chair.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-table.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-door.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-bed.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-lamp.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-clock.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-sofa.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-window.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-fridge.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-fan.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-television.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-cup.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-plate.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-spoon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-key.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/home-bag.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-shirt.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-shoes.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-cap.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-dress.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-socks.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-jacket.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-pants.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-gloves.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-coat.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-scarf.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-belt.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/clothes-watch.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-car.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-bus.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-train.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-bicycle.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-aeroplane.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-boat.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-truck.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-motorcycle.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-helicopter.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-ship.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-scooter.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-rickshaw.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-ambulance.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/transport-fire-truck.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-sun.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-rain.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-cloud.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-snow.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-wind.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-rainbow.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-lightning.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-fog.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-storm.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-hail.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-hot-weather.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/weather-cold-weather.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-day.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-night.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-morning.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-evening.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-sunrise.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-sunset.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-noon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/day-night-midnight.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-happy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-sad.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-angry.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-sleepy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-surprised.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-scared.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-hungry.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-thirsty.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-proud.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-shy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-sick.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/feelings-tired.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-big.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-small.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-more.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-less.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-up.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-down.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-inside.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-outside.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-fast.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-slow.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-open.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/opposites-closed.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-1.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-2.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-3.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-4.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-5.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-6.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-7.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-8.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-9.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-10.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-11.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-12.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-13.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-14.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-15.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-16.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-17.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-18.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-19.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/counting-20.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-a.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-b.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-c.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-d.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-e.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-f.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-g.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-h.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-i.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-j.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-k.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-l.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-m.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-n.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-o.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-p.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-q.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-r.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-s.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-t.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-u.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-v.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-w.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-x.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-y.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/abc-z.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-alif.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-bay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-pay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-tay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ttay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-say.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-jeem.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-chay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-hay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-khay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-daal.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ddaal.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-zaal.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ray.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-rray.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-zay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-zhay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-seen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-sheen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-suaad.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-zuaad.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-toay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-zoay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ain.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-ghain.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-fay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-qaaf.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-kaaf.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-gaaf.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-laam.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-meem.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-noon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-wao.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-choti-hay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-do-chashmi-hay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-hamza.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-choti-yay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/urdu-bari-yay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-alif.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ba.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ta.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-tha.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-jeem.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ha.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-kha.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-dal.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-dhal.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ra.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-zay.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-seen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-sheen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-sad.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-dad.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ta2.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-za.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ain.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ghain.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-fa.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-qaf.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-kaf.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-lam.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-meem.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-noon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ha2.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-waw.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/arabic-ya.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-salaam.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-thank-you.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-please.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-sorry.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-wash-hands.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-brush-teeth.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-eat-well.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-sleep-well.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-share.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-help-others.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-listen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/habits-tidy-up.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-road-safety.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-hot-stay-away.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-tell-parents.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-school-routine.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-look-both-ways.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-hold-parent-hand.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-wear-seat-belt.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-stay-away-from-fire.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-wear-helmet.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-do-not-run.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-stay-with-parents.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/learn/safety-safe-crossing.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://firststep.msr4096.com/privacy.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://beast-mode-96.github.io/firststep96-website/credits.html</loc>
+    <loc>https://firststep.msr4096.com/credits.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>

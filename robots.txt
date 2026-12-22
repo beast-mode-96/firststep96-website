@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://beast-mode-96.github.io/firststep96-website/sitemap.xml
+Sitemap: https://firststep.msr4096.com/sitemap.xml
