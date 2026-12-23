@@ -1,7 +1,7 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 
-// Real WebP photos for recognition categories, click-only (Sultan
+// WebP illustrations for all 343 items, click-only (Sultan
 // 2026-12-22): initial load downloads no photo and no audio. Pressing
 // a category downloads only its photos, tapping an item downloads
 // only its recorded name; the service worker caches each downloaded
@@ -367,7 +367,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=63";
+    script.src = "art.min.js?v=64";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -550,7 +550,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=63";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=64";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -619,7 +619,9 @@ if ("speechSynthesis" in window && speechSynthesis.addEventListener) {
 }
 
 const PHOTO_CATS = new Set(["animals","fruits","vegetables","food",
-  "body","family","home","clothes","transport","weather","dayNight"]);
+  "colours","shapes","body","family","home","clothes","transport",
+  "weather","dayNight","feelings","habits","safety","opposites",
+  "counting","abc","urdu","arabic"]);
 const photoLoads = {};
 function photoSlug(text) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -647,7 +649,7 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=63";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=64";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
@@ -1683,7 +1685,7 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 // is cached the first time it is clicked, then plays offline.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=63").then((reg) => reg.update()).catch(() => {
+    navigator.serviceWorker.register("sw.js?v=64").then((reg) => reg.update()).catch(() => {
       // Offline cache is optional in the prototype; the page still works online.
     });
   });
