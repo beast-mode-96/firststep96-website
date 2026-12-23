@@ -1,5 +1,11 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
+// Reduced motion (DeepSeek must-fix, 2026-12-23): CSS stops
+// animation/transition; JS must also stop smooth scrolling and the
+// tile bounce, which CSS alone cannot reach.
+const REDUCED_MOTION = !!(window.matchMedia &&
+  matchMedia("(prefers-reduced-motion: reduce)").matches);
+function scrollBehavior() { return REDUCED_MOTION ? "auto" : "smooth"; }
 
 // WebP illustrations for all 343 items, click-only (Sultan
 // 2026-12-22): initial load downloads no photo and no audio. Pressing
@@ -347,6 +353,16 @@ const LETTER_NAMES = {
   urdu: {"Alif": "الف", "Bay": "بے", "Pay": "پے", "Tay": "تے", "Ttay": "ٹے", "Say": "ثے", "Jeem": "جیم", "Chay": "چے", "Hay": "حے", "Khay": "خے", "Daal": "دال", "Ddaal": "ڈال", "Zaal": "ذال", "Ray": "رے", "Rray": "ڑے", "Zay": "زے", "Zhay": "ژے", "Seen": "سین", "Sheen": "شین", "Suaad": "صاد", "Zuaad": "ضاد", "Toay": "طوئے", "Zoay": "ظوئے", "Ain": "عین", "Ghain": "غین", "Fay": "فے", "Qaaf": "قاف", "Kaaf": "کاف", "Gaaf": "گاف", "Laam": "لام", "Meem": "میم", "Noon": "نون", "Wao": "واؤ", "Choti Hay": "چھوٹی ہے", "Do Chashmi Hay": "دو چشمی ہے", "Hamza": "ہمزہ", "Choti Yay": "چھوٹی یے", "Bari Yay": "بڑی یے"},
   arabic: {"Alif": "ألف", "Ba": "باء", "Ta": "تاء", "Tha": "ثاء", "Jeem": "جيم", "Ha": "حاء", "Kha": "خاء", "Dal": "دال", "Dhal": "ذال", "Ra": "راء", "Zay": "زاي", "Seen": "سين", "Sheen": "شين", "Sad": "صاد", "Dad": "ضاد", "Ta2": "طاء", "Za": "ظاء", "Ain": "عين", "Ghain": "غين", "Fa": "فاء", "Qaf": "قاف", "Kaf": "كاف", "Lam": "لام", "Meem": "ميم", "Noon": "نون", "Ha2": "هاء", "Waw": "واو", "Ya": "ياء", "Hamza": "همزة"}
 };
+// Urdu/Arabic counting numerals in their own digit forms
+// (Urdu ۰۱۲۳۴۵۶۷۸۹, Arabic ٠١٢٣٤٥٦٧٨٩). The logical string keeps
+// tens before units (10 -> ۱۰ / ١٠); <bdi> isolation in tiles and
+// direction:"ltr" on the tracing canvas keep that order on screen
+// inside RTL pages, so 10 never renders as 01.
+function localizedNumeral(value, lang) {
+  const digits = lang === "ur" ? "۰۱۲۳۴۵۶۷۸۹" :
+    lang === "ar" ? "٠١٢٣٤٥٦٧٨٩" : "0123456789";
+  return String(value).replace(/\d/g, (d) => digits[Number(d)]);
+}
 function localizedName(category, name, lang) {
   if (lang === "en" || category === "abc") return name;
   if (category === "counting") return COUNT_WORDS[lang][Number(name) - 1] || name;
@@ -367,7 +383,7 @@ function ensureArt() {
   if (artLoad) return artLoad;
   artLoad = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "art.min.js?v=64";
+    script.src = "art.min.js?v=65";
     script.onload = () => resolve(!!window.FirstStepArt);
     script.onerror = () => { artLoad = null; resolve(false); };
     document.head.appendChild(script);
@@ -406,9 +422,11 @@ function celebrate(tile) {
   });
   tile.classList.add("active");
   tile.setAttribute("aria-pressed", "true");
-  tile.classList.remove("bounce");
-  void tile.offsetWidth; // restart the gentle bounce animation
-  tile.classList.add("bounce");
+  if (!REDUCED_MOTION) {
+    tile.classList.remove("bounce");
+    void tile.offsetWidth; // restart the gentle bounce animation
+    tile.classList.add("bounce");
+  }
   lastPraiseIndex = praiseIndex++;
   renderPraise();
 }
@@ -421,17 +439,17 @@ const UI_STRINGS = {
   intro:"Big happy pictures for little learners. Touch, mouse click and keyboard all work. After first load it can play offline.",
   language:"Language",age:"Age",years:"years",close:"Close",installBtn:"Install app",voiceNote:"Note: this phone has no voice installed for this language, so it cannot speak yet. Install the voice in phone text-to-speech settings.",
   groups:{identification:"Identification — Things",learning:"Learning",habitsSafety:"Habits & Safety",goodHabits:"Good Habits",staySafe:"Stay Safe",animalsNature:"Animals & Nature",foodGroup:"Food to Eat",bodyFamily:"Body & Family",homeThings:"Home & Things",coloursShapes:"Colours & Shapes",timeFeelings:"Day, Night & Feelings",wordsNumbers:"Words & Numbers",lettersGroup:"Letters"},catsLabel:"Groups",cats:{animals:"Animals",fruits:"Fruits",vegetables:"Vegetables",food:"Food",colours:"Colours",shapes:"Shapes",body:"Body",family:"Family",home:"Home",clothes:"Clothes",transport:"Transport",weather:"Weather",dayNight:"Day Night",feelings:"Feelings",habits:"Habits",safety:"Safety",opposites:"Opposites",counting:"Counting",abc:"ABC",urdu:"Urdu",arabic:"Arabic"},
-  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",text:"Save a backup file and keep it in your Google Drive.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
+  match:{title:"Matching game",prompt:"Find the same picture!",next:"Next",tryAgain:"Try again, you can do it!"},diff:{title:"Find the different one",prompt:"Three are the same. Tap the different picture!",next:"Next",tryAgain:"Try again, you can do it!"},trace:{title:"Trace the letter or number",prompt:"Draw over the dotted letter or number with your finger!",clear:"Clear",next:"Next",letters:"Letters",numbers:"Numbers"},colour:{title:"Colouring",prompt:"Pick a colour, then tap a part of the picture!",clear:"Clear",next:"Next picture"},memory:{title:"Memory game",prompt:"Tap two cards. Find the same pair!",next:"New game",tryAgain:"Try again, you can do it!"},puzzle:{title:"Puzzle",prompt:"Tap the shapes in this order:",next:"New puzzle",tryAgain:"Try again, you can do it!"},rhymes:{title:"Rhymes",listen:"Listen",next:"Next rhyme"},stories:{title:"Moral stories",listen:"Listen",next:"Next story",moral:"Lesson: "},parent:{title:"For parents",trust:"No ads \u00b7 No purchases \u00b7 No account needed \u00b7 Opened pictures and sounds play offline",update:"Update ready. Tap to update.",privacy:"Privacy and child safety",text:"Save a backup file and keep it in your Google Drive.",exportBtn:"Save backup file for Google Drive",importBtn:"Restore backup file",exported:"Backup file saved. Keep it in your Google Drive.",restored:"Backup restored.",badFile:"That file is not a FirstStep96 backup."}},
  ur:{dir:"rtl",heading:"دباؤ، کلک کرو اور سیکھو!",
   intro:"چھوٹے بچوں کے لیے بڑی خوش تصاویر۔ چھونا، ماؤس کلک اور کی بورڈ سب چلتے ہیں۔ پہلی بار کھلنے کے بعد آف لائن بھی چلے گا۔",
   language:"زبان",age:"عمر",years:"سال",close:"بند کریں",installBtn:"ایپ لگائیں",voiceNote:"نوٹ: اس فون میں اس زبان کی آواز نہیں ہے، اس لیے ابھی نہیں بول سکتا۔ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں آواز لگائیں۔",
   groups:{identification:"پہچان — چیزیں",learning:"سیکھنا",habitsSafety:"عادات اور حفاظت",goodHabits:"اچھی عادات",staySafe:"محفوظ رہو",animalsNature:"جانور اور قدرت",foodGroup:"کھانے کی چیزیں",bodyFamily:"جسم اور خاندان",homeThings:"گھر اور چیزیں",coloursShapes:"رنگ اور شکلیں",timeFeelings:"دن، رات اور احساسات",wordsNumbers:"الفاظ اور گنتی",lettersGroup:"حروف"},catsLabel:"گروپ",cats:{animals:"جانور",fruits:"پھل",vegetables:"سبزیاں",food:"کھانا",colours:"رنگ",shapes:"شکلیں",body:"جسم",family:"خاندان",home:"گھر",clothes:"کپڑے",transport:"سواریاں",weather:"موسم",dayNight:"دن رات",feelings:"احساسات",habits:"عادات",safety:"حفاظت",opposites:"الٹ الفاظ",counting:"گنتی",abc:"انگریزی حروف",urdu:"اردو حروف",arabic:"عربی حروف"},
-  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",text:"بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
+  match:{title:"ملانے والا کھیل",prompt:"وہی تصویر تلاش کرو!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},diff:{title:"الگ تصویر تلاش کرو",prompt:"تین ایک جیسی ہیں۔ الگ تصویر دباؤ!",next:"اگلا",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},trace:{title:"حرف یا عدد پر لکیر پھیرو",prompt:"نقطوں والے حرف یا عدد پر انگلی سے لکیر پھیرو!",clear:"صاف کرو",next:"اگلا",letters:"حروف",numbers:"اعداد"},colour:{title:"رنگ بھرو",prompt:"رنگ چنو، پھر تصویر کے حصے کو دباؤ!",clear:"صاف کرو",next:"اگلی تصویر"},memory:{title:"یاد والا کھیل",prompt:"دو کارڈ دباؤ۔ ایک جیسا جوڑا تلاش کرو!",next:"نیا کھیل",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},puzzle:{title:"پہیلی",prompt:"شکلیں اس ترتیب سے دباؤ:",next:"نئی پہیلی",tryAgain:"پھر کوشش کرو، تم کر سکتے ہو!"},rhymes:{title:"نظمیں",listen:"سنو",next:"اگلی نظم"},stories:{title:"اخلاقی کہانیاں",listen:"سنو",next:"اگلی کہانی",moral:"سبق: "},parent:{title:"والدین کے لیے",trust:"کوئی اشتہار نہیں \u00b7 کوئی خریداری نہیں \u00b7 اکاؤنٹ کی ضرورت نہیں \u00b7 کھلی ہوئی تصویریں اور آوازیں آف لائن چلیں گی",update:"اپڈیٹ تیار ہے۔ اپڈیٹ کے لیے دبائیں۔",privacy:"پرائیویسی اور بچوں کی حفاظت",text:"بیک اپ فائل محفوظ کر کے اپنی گوگل ڈرائیو میں رکھیں۔",exportBtn:"گوگل ڈرائیو کے لیے بیک اپ فائل محفوظ کریں",importBtn:"بیک اپ فائل واپس لائیں",exported:"بیک اپ فائل محفوظ ہو گئی۔ اسے اپنی گوگل ڈرائیو میں رکھیں۔",restored:"بیک اپ واپس آ گیا۔",badFile:"یہ فائل FirstStep96 کا بیک اپ نہیں ہے۔"}},
  ar:{dir:"rtl",heading:"المس وانقر وتعلّم!",
   intro:"صور كبيرة سعيدة للمتعلمين الصغار. اللمس ونقر الفأرة ولوحة المفاتيح كلها تعمل. بعد أول تحميل يعمل دون إنترنت.",
   language:"اللغة",age:"العمر",years:"سنوات",close:"إغلاق",installBtn:"تثبيت التطبيق",voiceNote:"ملاحظة: لا يوجد صوت لهذه اللغة في هذا الهاتف، لذلك لا يستطيع النطق بعد. ثبّت الصوت من إعدادات تحويل النص إلى كلام في الهاتف.",
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
-  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",text:"احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
+  match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",trust:"لا إعلانات \u00b7 لا مشتريات \u00b7 لا حاجة لحساب \u00b7 الصور والأصوات المفتوحة تعمل دون إنترنت",update:"التحديث جاهز. اضغط للتحديث.",privacy:"الخصوصية وسلامة الأطفال",text:"احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
 };
 function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
 function syncChoiceButtons() {
@@ -464,7 +482,7 @@ function applyLanguage() {
   if (t.puzzle) { set("puzzleTitle", t.puzzle.title); set("puzzlePrompt", t.puzzle.prompt); set("puzzleNext", t.puzzle.next); }
   if (t.rhymes) { set("rhymesTitle", t.rhymes.title); set("rhymeListen", t.rhymes.listen); set("rhymeNext", t.rhymes.next); }
   if (t.stories) { set("storiesTitle", t.stories.title); set("storyListen", t.stories.listen); set("storyNext", t.stories.next); }
-  if (t.parent) { set("parentTitle", t.parent.title); set("grownupText", t.parent.text); set("backupExport", t.parent.exportBtn); set("backupImportBtn", t.parent.importBtn); }
+  if (t.parent) { set("parentTitle", t.parent.title); set("parentTrust", t.parent.trust || ""); set("grownupText", t.parent.text); set("backupExport", t.parent.exportBtn); set("backupImportBtn", t.parent.importBtn); set("privacyLink", t.parent.privacy || "Privacy and child safety"); }
   document.querySelectorAll("#ageMode option").forEach((o) => {
     o.textContent = o.value; });
   document.querySelectorAll("#categories [data-group-title]").forEach((h) => {
@@ -522,6 +540,8 @@ function updateVoiceNote() {
   note.textContent = ""; note.hidden = true;
 }
 function speakText(text, lang) {
+  // One voice at a time: phone TTS never talks over a recorded clip.
+  if (currentAudio) currentAudio.pause();
   if (!("speechSynthesis" in window)) return;
   loadVoices();
   const utterance = new SpeechSynthesisUtterance(text);
@@ -539,6 +559,16 @@ function speakText(text, lang) {
 const audioClipLoads = {};
 let speakSeq = 0;
 let currentAudio = null;
+// Single stop point for every navigation change (category, subgroup,
+// language, age, Next/Listen change, popup close, page hidden):
+// invalidates any clip still downloading and any delayed TTS retry,
+// pauses the recorded clip and cancels phone TTS, so two voices can
+// never overlap and nothing starts after the child has moved on.
+function stopAudio() {
+  speakSeq++;
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+}
 function audioKey(category, name) {
   const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   return slug(category) + "-" + slug(name);
@@ -550,7 +580,7 @@ function loadAudioClip(key, lang) {
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/audio/" + lang + "/" + key + ".js?v=64";
+    script.src = "packs/audio/" + lang + "/" + key + ".js?v=65";
     script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
@@ -571,10 +601,15 @@ async function playAudioKey(key, lang, seq) {
   return new Promise((resolve) => {
     try {
       if (currentAudio) { currentAudio.pause(); }
-      currentAudio = new Audio(src);
-      currentAudio.onended = () => resolve(true);
-      currentAudio.onerror = () => resolve(false);
-      const p = currentAudio.play();
+      if (window.speechSynthesis) speechSynthesis.cancel();
+      const clipAudio = new Audio(src);
+      currentAudio = clipAudio;
+      clipAudio.onended = () => {
+        if (currentAudio === clipAudio) currentAudio = null;
+        resolve(true);
+      };
+      clipAudio.onerror = () => resolve(false);
+      const p = clipAudio.play();
       if (p && p.catch) p.catch(() => resolve(false));
       setTimeout(() => resolve(true), 9000);
     } catch (e) { resolve(false); }
@@ -592,15 +627,16 @@ function speakItem(category, name, sound) {
   // Recorded pack first (attached offline), phone TTS only as fallback.
   playRecorded(category, name, lang, seq).then((played) => {
     if (played || seq !== speakSeq) return;
-    speakWithPhoneVoice(category, name, lang, local);
+    speakWithPhoneVoice(category, name, lang, local, seq);
   });
 }
-function speakWithPhoneVoice(category, name, lang, local) {
+function speakWithPhoneVoice(category, name, lang, local, seq) {
   loadVoices();
   if (lang !== "en" && !pickVoice(lang)) {
     // Voices may still be loading (voiceschanged). Retry once, then show
     // the note and stay silent instead of speaking English.
     setTimeout(() => {
+      if (seq !== undefined && seq !== speakSeq) return; // moved on: stay silent
       loadVoices();
       if (pickVoice(lang)) { speakText(local, lang); return; }
       updateVoiceNote();
@@ -649,19 +685,50 @@ function loadPhoto(category, name) {
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
-    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=64";
+    script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=65";
     script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
   });
   return photoLoads[file];
 }
-function photoPicture(category, name) {
+function photoPicture(category, name, priority) {
   const src = photoSrc(category, name);
   if (!src) return "";
   const alt = localizedName(category, name, $("language").value);
+  // LCP: only the first visible picture (popup / first tile) loads
+  // eager with high priority; every other picture stays lazy and
+  // click-only packs are never precached.
+  const load = priority ?
+    '" loading="eager" fetchpriority="high" decoding="async">' :
+    '" loading="lazy" decoding="async">';
   return '<img class="photo" src="' + src + '" alt="' + alt +
-    '" width="256" height="256" loading="lazy" decoding="async">';
+    '" width="256" height="256' + load;
+}
+// One picture path for tiles, match cards and the popup: a broken
+// or missing illustration always falls back to the existing SVG art
+// (never a broken-image icon), including pictures swapped in later
+// by lazyPhotoInto, which previously had no error handler.
+function setPicture(el, category, name, pic, label, priority) {
+  el.innerHTML = photoPicture(category, name, priority) ||
+    svgPicture(category, name, pic);
+  const appendLabel = () => {
+    if (label === undefined || label === null) return;
+    if (typeof label === "function" || typeof label === "string") {
+      const span = document.createElement("span");
+      if (typeof label === "function") label(span);
+      else span.textContent = label;
+      el.appendChild(span);
+    } else el.appendChild(label);
+  };
+  appendLabel();
+  const img = el.querySelector("img.photo");
+  if (img) img.addEventListener("error", () => {
+    el.innerHTML = svgPicture(category, name, pic);
+    const svg = el.querySelector("svg");
+    if (svg) svg.classList.add("photo-fallback");
+    appendLabel();
+  });
 }
 function lazyPhotoInto(el, category, name, pic, labelText) {
   // Card shows its SVG instantly; the real photo swaps in when its
@@ -669,12 +736,7 @@ function lazyPhotoInto(el, category, name, pic, labelText) {
   if (photoSrc(category, name) || !PHOTO_CATS.has(category)) return;
   loadPhoto(category, name).then((src) => {
     if (!src) return;
-    el.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
-    if (labelText !== undefined) {
-      const span = document.createElement("span");
-      span.textContent = labelText;
-      el.appendChild(span);
-    }
+    setPicture(el, category, name, pic, labelText);
   });
 }
 
@@ -693,7 +755,7 @@ function speakGroup(id) {
   // never speak English pretending it is Urdu/Arabic.
   playAudioKey(groupAudioKey(id), lang, seq).then((played) => {
     if (played || seq !== speakSeq) return;
-    speakWithPhoneVoice("group", id, lang, text);
+    speakWithPhoneVoice("group", id, lang, text, seq);
   });
 }
 // Each main group in its own separate box (Sultan, photo structure):
@@ -754,21 +816,22 @@ function makeTile(category, name, pic, sound, index) {
     category === "urdu" ? "ur" : category === "arabic" ? "ar" : $("language").value);
   button.setAttribute("aria-label", label);
   // Native button + click: works with mouse click, touch tap and keyboard.
-  button.innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
-  const labelText = label === "Orange colour" ? "Orange" : label;
-  const labelSpan = document.createElement("span");
-  labelSpan.textContent = labelText;
-  button.appendChild(labelSpan);
-  lazyPhotoInto(button, category, name, pic, labelText);
-  const img = button.querySelector("img.photo");
-  if (img) img.addEventListener("error", () => {
-    // Photo not uploaded yet / offline first load: clear SVG fallback,
-    // never a broken-image icon for the child.
-    button.innerHTML = svgPicture(category, name, pic);
-    const span = document.createElement("span");
-    span.textContent = labelText;
-    button.appendChild(span);
-  });
+  const tileLang = $("language").value;
+  const countingNumeral = category === "counting" && tileLang !== "en"
+    ? localizedNumeral(name, tileLang) : "";
+  const labelText = countingNumeral ? countingNumeral + " " + label :
+    label === "Orange colour" ? "Orange" : label;
+  const fillLabel = (span) => {
+    if (!countingNumeral) { span.textContent = labelText; return; }
+    const bdi = document.createElement("bdi");
+    bdi.className = "numeral";
+    bdi.textContent = countingNumeral;
+    span.appendChild(bdi);
+    span.appendChild(document.createTextNode(" " + label));
+  };
+  // First tile of an opened category is its first visible picture.
+  setPicture(button, category, name, pic, fillLabel, index === 0);
+  lazyPhotoInto(button, category, name, pic, fillLabel);
   button.addEventListener("click", () => {
     celebrate(button);
     openPopup(category, name, pic, labelText);
@@ -834,6 +897,7 @@ function refreshCategories() {
   renderCategoryCards();
 }
 function toggleSubgroup(id) {
+  stopAudio();
   // Buttons never hide: pressing a subgroup only colours it and
   // scrolls to it. Cards stay as the pressed category left them.
   openSubgroup = id;
@@ -841,9 +905,10 @@ function toggleSubgroup(id) {
   const section = document.querySelectorAll(
     '#categories .category-subgroup[data-subgroup="' + id + '"]')[0];
   if (section && section.scrollIntoView)
-    section.scrollIntoView({ behavior: "smooth", block: "start" });
+    section.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
 }
 function toggleCategory(category) {
+  stopAudio();
   // Pressed button: strong colouring + its cards open underneath.
   // Another button switches cards; same button again closes them.
   openSubgroup = CATEGORY_SUBGROUP[category];
@@ -856,7 +921,7 @@ function toggleCategory(category) {
   if (activeCategory) {
     const section = document.getElementById("cards-" + category);
     if (section && section.scrollIntoView)
-      section.scrollIntoView({ behavior: "smooth", block: "start" });
+      section.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   }
 }
 function applyAge() {
@@ -912,16 +977,10 @@ function makeMatchCard(item, isChoice) {
   card.dataset.matchCategory = item.cat;
   const label = localizedName(item.cat, item.name, $("language").value);
   card.setAttribute("aria-label", label);
-  card.innerHTML = photoPicture(item.cat, item.name) || svgPicture(item.cat, item.name, item.pic);
-  lazyPhotoInto(card, item.cat, item.name, item.pic, label);
   const text = document.createElement("span");
   text.textContent = label;
-  card.appendChild(text);
-  const img = card.querySelector("img.photo");
-  if (img) img.addEventListener("error", () => {
-    card.innerHTML = svgPicture(item.cat, item.name, item.pic);
-    card.appendChild(text);
-  });
+  setPicture(card, item.cat, item.name, item.pic, text);
+  lazyPhotoInto(card, item.cat, item.name, item.pic, label);
   return card;
 }
 function newMatchRound() {
@@ -1073,10 +1132,8 @@ function traceNumbers(lang) {
   // Numbers 1 to 20 in every language (Sultan, 2026-12-22): Urdu and
   // Arabic show their own numerals, name stays "1".."20" so the
   // recorded counting audio for that language plays.
-  const digits = lang === "ur" ? "۰۱۲۳۴۵۶۷۸۹" :
-    lang === "ar" ? "٠١٢٣٤٥٦٧٨٩" : "0123456789";
   return data.counting.map(([name]) => ({ cat: "counting", name,
-    glyph: name.replace(/\d/g, (d) => digits[Number(d)]) }));
+    glyph: localizedNumeral(name, lang) }));
 }
 function traceLetters() {
   const lang = uiLang();
@@ -1110,6 +1167,7 @@ function drawTraceBoard() {
   ctx.fillStyle = "#ffffff";
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   ctx.font = "900 " + (item.glyph.length > 1 ? 260 : 340) + "px Arial, sans-serif";
+  ctx.direction = traceMode === "numbers" ? "ltr" : "inherit";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   ctx.fillStyle = "#ede9fe";
@@ -1413,26 +1471,27 @@ function importBackup(file) {
 }
 
 let popupReturnFocus = null;
+let popupSeq = 0;
 function openPopup(category, name, pic, label) {
+  // One popup only: reopening replaces its content in the same
+  // <dialog> (showModal is guarded by popup.open below), and the
+  // token stops a late photo from an earlier tap painting over it.
+  const token = ++popupSeq;
   if (document.activeElement && document.activeElement.tagName === "BUTTON") popupReturnFocus = document.activeElement;
   const popup = $("photoPopup");
   if (!popup) return;
-  $("popupPicture").innerHTML = photoPicture(category, name) || svgPicture(category, name, pic);
+  setPicture($("popupPicture"), category, name, pic, null, true);
   if (!window.FirstStepArt && !photoSrc(category, name))
     ensureArt().then((ok) => {
-      if (ok && $("popupName").textContent === label)
+      if (ok && token === popupSeq)
         $("popupPicture").innerHTML = svgPicture(category, name, pic);
     });
   if (!photoSrc(category, name) && PHOTO_CATS.has(category)) {
     loadPhoto(category, name).then((src) => {
-      if (src && $("popupName").textContent === label)
-        $("popupPicture").innerHTML = photoPicture(category, name);
+      if (src && token === popupSeq)
+        setPicture($("popupPicture"), category, name, pic, null, true);
     });
   }
-  const img = $("popupPicture").querySelector("img.photo");
-  if (img) img.addEventListener("error", () => {
-    $("popupPicture").innerHTML = svgPicture(category, name, pic);
-  });
   $("popupName").textContent = label;
   $("popupPraise").innerHTML = $("praise").innerHTML;
   $("popupClose").setAttribute("aria-label", UI_STRINGS[uiLang()].close);
@@ -1443,12 +1502,13 @@ function openPopup(category, name, pic, label) {
 function closePopup() {
   const popup = $("photoPopup");
   if (!popup) return;
+  const wasOpen = !!popup.open || popup.getAttribute("open") !== null;
+  popupSeq++;
   if (typeof popup.close === "function" && popup.open) popup.close();
   else popup.removeAttribute("open");
-  speakSeq++;
-  if (currentAudio) currentAudio.pause();
-  if ("speechSynthesis" in window) speechSynthesis.cancel();
-  if (popupReturnFocus && popupReturnFocus.focus) popupReturnFocus.focus();
+  stopAudio();
+  if (wasOpen && popupReturnFocus && popupReturnFocus.focus)
+    popupReturnFocus.focus();
   renderPraise();
 }
 
@@ -1556,6 +1616,12 @@ CATEGORY_GROUPS.forEach((group, groupIndex) => {
 });
 
 $("popupClose").addEventListener("click", closePopup);
+// Native close (Escape / browser UI) stops the voice too.
+$("photoPopup").addEventListener("close", () => { popupSeq++; stopAudio(); });
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) stopAudio();
+});
+window.addEventListener("pagehide", stopAudio);
 $("photoPopup").addEventListener("click", (event) => {
   const r = $("photoPopup").getBoundingClientRect();
   if (event.clientX < r.left || event.clientX > r.right ||
@@ -1565,37 +1631,39 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closePopup();
 });
 $("language").addEventListener("change", () => {
+  stopAudio(); closePopup();
   activeCategory = null; openSubgroup = null; // language change: buttons stay visible, cards close
   saveSettings(); applyLanguage(); loadVoices(); refreshCategories(); applyMatchingVisibility(); applyDifferentVisibility(); applyTracingVisibility(); applyActivitiesVisibility(); renderRhyme(); renderStory();
 });
 $("ageMode").addEventListener("change", () => {
+  stopAudio(); closePopup();
   activeCategory = null; openSubgroup = null; // age change: buttons visible age-wise, cards close
   saveSettings(); applyAge();
   // Sultan 2026-12-21: selected age button colour changes on click,
   // never on refresh. Sync highlight now, at click time.
   syncChoiceButtons();
 });
-if ($("matchingNext")) $("matchingNext").addEventListener("click", newMatchRound);
-if ($("differentNext")) $("differentNext").addEventListener("click", newDiffRound);
-if ($("tracingNext")) $("tracingNext").addEventListener("click", () => { traceIndex++; renderTrace(); });
-if ($("tracingLetters")) $("tracingLetters").addEventListener("click", () => setTraceMode("letters"));
-if ($("tracingNumbers")) $("tracingNumbers").addEventListener("click", () => setTraceMode("numbers"));
-if ($("tracingClear")) $("tracingClear").addEventListener("click", resetTrace);
+if ($("matchingNext")) $("matchingNext").addEventListener("click", () => { stopAudio(); newMatchRound(); });
+if ($("differentNext")) $("differentNext").addEventListener("click", () => { stopAudio(); newDiffRound(); });
+if ($("tracingNext")) $("tracingNext").addEventListener("click", () => { stopAudio(); traceIndex++; renderTrace(); });
+if ($("tracingLetters")) $("tracingLetters").addEventListener("click", () => { stopAudio(); setTraceMode("letters"); });
+if ($("tracingNumbers")) $("tracingNumbers").addEventListener("click", () => { stopAudio(); setTraceMode("numbers"); });
+if ($("tracingClear")) $("tracingClear").addEventListener("click", () => { stopAudio(); resetTrace(); });
 renderColourScene();
-if ($("colouringClear")) $("colouringClear").addEventListener("click", clearColouring);
-if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { colourIndex++; renderColourScene(); });
-if ($("memoryNext")) $("memoryNext").addEventListener("click", newMemoryGame);
-if ($("puzzleNext")) $("puzzleNext").addEventListener("click", newPuzzle);
+if ($("colouringClear")) $("colouringClear").addEventListener("click", () => { stopAudio(); clearColouring(); });
+if ($("colouringNext")) $("colouringNext").addEventListener("click", () => { stopAudio(); colourIndex++; renderColourScene(); });
+if ($("memoryNext")) $("memoryNext").addEventListener("click", () => { stopAudio(); newMemoryGame(); });
+if ($("puzzleNext")) $("puzzleNext").addEventListener("click", () => { stopAudio(); newPuzzle(); });
 if ($("puzzleBoard")) $("puzzleBoard").addEventListener("click", (e) => tapPuzzle(e.target));
-if ($("rhymeNext")) $("rhymeNext").addEventListener("click", () => { rhymeIndex++; renderRhyme(); });
+if ($("rhymeNext")) $("rhymeNext").addEventListener("click", () => { stopAudio(); rhymeIndex++; renderRhyme(); });
 if ($("rhymeListen")) $("rhymeListen").addEventListener("click", () => {
   const list = RHYMES[uiLang()] || RHYMES.en, item = list[rhymeIndex % list.length], seq = ++speakSeq;
   playAudioKey(item.audio, uiLang(), seq).then((ok) => {
-    if (!ok && seq === speakSeq) speakWithPhoneVoice("rhyme", "rhyme", uiLang(), item.text);
+    if (!ok && seq === speakSeq) speakWithPhoneVoice("rhyme", "rhyme", uiLang(), item.text, seq);
   });
 });
-if ($("storyNext")) $("storyNext").addEventListener("click", () => { storyIndex++; renderStory(); });
-if ($("storyListen")) $("storyListen").addEventListener("click", () => { const list = STORIES[uiLang()] || STORIES.en; const item = list[storyIndex % list.length]; ++speakSeq; speakWithPhoneVoice("story", "story", uiLang(), item.text + " " + item.moral); });
+if ($("storyNext")) $("storyNext").addEventListener("click", () => { stopAudio(); storyIndex++; renderStory(); });
+if ($("storyListen")) $("storyListen").addEventListener("click", () => { const list = STORIES[uiLang()] || STORIES.en; const item = list[storyIndex % list.length]; const seq = ++speakSeq; speakWithPhoneVoice("story", "story", uiLang(), item.text + " " + item.moral, seq); });
 if ($("backupExport")) $("backupExport").addEventListener("click", exportBackup);
 if ($("backupImportBtn")) $("backupImportBtn").addEventListener("click", () => { if ($("backupImport")) $("backupImport").click(); });
 if ($("backupImport")) $("backupImport").addEventListener("change", (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; importBackup(f); });
@@ -1683,10 +1751,52 @@ if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;
 
 // Offline: shell cached on first load; each photo/audio pack file
 // is cached the first time it is clicked, then plays offline.
+// Coordinated update (DeepSeek must-fix, 2026-12-23): a new worker
+// waits; it never takes over or reloads the page by itself. A
+// parent taps the update button in the For parents box, the page
+// sends SKIP_WAITING, and controllerchange reloads exactly once.
+// If nobody taps, the update simply applies on the next visit
+// after all tabs are closed. Child-safe: no mid-play reload.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  const hadController = !!navigator.serviceWorker.controller;
+  let updateReloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!hadController || updateReloaded) return;
+    updateReloaded = true;
+    location.reload();
+  });
+  const offerUpdate = (worker) => {
+    if (!worker || $("updateBtn")) return;
+    const box = $("parentTools");
+    if (!box) return;
+    const btn = document.createElement("button");
+    btn.id = "updateBtn";
+    btn.type = "button";
+    btn.className = "update-btn";
+    const t = UI_STRINGS[uiLang()].parent;
+    btn.textContent = (t && t.update) || "Update ready. Tap to update.";
+    btn.addEventListener("click", () => {
+      btn.disabled = true;
+      worker.postMessage({ type: "SKIP_WAITING" });
+    });
+    box.appendChild(btn);
+  };
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js?v=64").then((reg) => reg.update()).catch(() => {
-      // Offline cache is optional in the prototype; the page still works online.
+    navigator.serviceWorker.register("sw.js?v=65").then((reg) => {
+      if (reg.waiting && navigator.serviceWorker.controller)
+        offerUpdate(reg.waiting);
+      reg.addEventListener("updatefound", () => {
+        const installing = reg.installing;
+        if (!installing) return;
+        installing.addEventListener("statechange", () => {
+          if (installing.state === "installed" &&
+              navigator.serviceWorker.controller)
+            offerUpdate(reg.waiting || installing);
+        });
+      });
+      return reg.update();
+    }).catch(() => {
+      // Offline cache is optional; the page still works online.
     });
   });
 }

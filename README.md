@@ -3,14 +3,14 @@
 **Live app: https://firststep.msr4096.com/**
 
 First Step Learning (FirstStep96) is a free early learning app for children ages 2 to 5 in
-Urdu, English and Arabic. Children tap big real photos and hear the
+Urdu, English and Arabic. Children tap big illustrations and hear the
 name spoken in the selected language: animals, weather, fruits,
 vegetables, food, body, family, home, clothes, transport, colours,
 shapes, day and night, feelings, opposites, counting 1 to 20, English
 ABC, Urdu letters, Arabic letters, good habits and safety — 343 items
 with recorded name audio in all three languages.
 
-- Ages 2 to 3: identification only — tap a photo, hear its name.
+- Ages 2 to 3: identification only — tap a picture, hear its name.
 - Ages 3 to 5: everything, plus matching, find-the-different, tracing,
   colouring, memory, puzzle, rhymes and moral stories.
 - No ads, no accounts, no tracking, strictly educational content.
