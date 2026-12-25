@@ -10,7 +10,7 @@ Public contract and client only for **FirstStep96** (`firststep96`), part of the
 |---|---|
 | Frontend | live - [live](https://firststep.msr4096.com/) |
 | Backend | none |
-| Auth | `none-child-surface` (one 96 login; no per-product password) |
+| Auth | `none-child-surface` (child surface: no login; parent uses one 96 login, no per-product password) |
 | Customer data | `sealed-or-none` - sealed on the customer device, never readable by us |
 | productionReady | `false` |
 
