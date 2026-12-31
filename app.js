@@ -1745,7 +1745,7 @@ $("installBtn").addEventListener("click", async () => {
   if (!deferredInstallPrompt) return;
   deferredInstallPrompt.prompt();
   const choice = await deferredInstallPrompt.userChoice.catch(() => null);
-  if (choice && choice.outcome === "accepted") $("installBtn").hidden = true;
+  if (choice) $("installBtn").hidden = true;
   deferredInstallPrompt = null;
 });
 if (isStandaloneApp() || isIOSDevice()) $("installBtn").hidden = true;

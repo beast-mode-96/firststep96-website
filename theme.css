@@ -190,7 +190,7 @@ h1,.intro,.category-group-heading,nav button.category-subgroup-heading{overflow-
 .activity-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:100%}
 .activity-buttons button,.activity-box>button{padding:.6rem 1.1rem;border-radius:999px;border:3px solid;font-size:1.05rem;font-weight:800;cursor:pointer}
 .colour-palette{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem;justify-items:center;width:100%;max-width:560px;margin:0 auto}
-.colour-swatch{width:100%;max-width:72px;aspect-ratio:1/1;border-radius:50%;border:4px solid #ffffff;box-shadow:0 0 0 2px #94a3b8;cursor:pointer;padding:0;min-width:52px;min-height:52px}
+.colour-swatch{width:100%;max-width:72px;aspect-ratio:1/1;border-radius:50%;border:4px solid #ffffff;box-shadow:0 0 0 2px #94a3b8;cursor:pointer;padding:0;min-width:0;min-height:44px}
 .colour-swatch.active{box-shadow:0 0 0 5px #111827}
 #colouringPicture{width:100%;max-width:720px;height:auto;aspect-ratio:5/4;margin:0 auto;background:#ffffff;border-radius:20px}
 .colour-part{stroke:#334155;stroke-width:5;cursor:pointer}
@@ -259,15 +259,15 @@ section[id]{scroll-margin-top:12px}
    own hue, only stronger, so the chosen one still stands out.
    One theme file only, no inline style. */
 .choice-btn{--h:210;background:linear-gradient(hsl(var(--h),90%,93%),hsl(var(--h),90%,82%));border-color:hsl(var(--h),85%,55%);box-shadow:0 4px 0 hsl(var(--h),85%,42%);color:hsl(var(--h),80%,24%)}
-.choice-btn.active{background:linear-gradient(hsl(var(--h),85%,58%),hsl(var(--h),85%,42%));color:#fff;border-color:#fff;outline:3px solid hsl(var(--h),90%,80%);box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
+.choice-btn.active{background:linear-gradient(hsl(var(--h),85%,38%),hsl(var(--h),85%,30%));color:#fff;border-color:#fff;outline:3px solid hsl(var(--h),90%,80%);box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
 .age-btn[data-age="2-3"]{--h:199}.age-btn[data-age="3-5"]{--h:262}.lang-btn[data-lang="ur"]{--h:152}.lang-btn[data-lang="en"]{--h:24}.lang-btn[data-lang="ar"]{--h:330}
 nav button.category-subgroup-heading{--h:330;background:linear-gradient(hsl(var(--h),90%,94%),hsl(var(--h),90%,84%));color:hsl(var(--h),80%,30%);box-shadow:0 4px 0 hsl(var(--h),85%,55%)}
-nav button.category-subgroup-heading.active{background:linear-gradient(hsl(var(--h),85%,58%),hsl(var(--h),85%,42%));color:#fff;box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
+nav button.category-subgroup-heading.active{background:linear-gradient(hsl(var(--h),85%,38%),hsl(var(--h),85%,30%));color:#fff;box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
 .sub-c0{--h:96}.sub-c1{--h:24}.sub-c2{--h:330}.sub-c3{--h:199}.sub-c4{--h:262}.sub-c5{--h:45}.sub-c6{--h:174}.sub-c7{--h:288}.sub-c8{--h:142}.sub-c9{--h:350}
 nav button.group-sound-btn{--h:42;background:linear-gradient(hsl(var(--h),95%,74%),hsl(var(--h),95%,54%));box-shadow:0 4px 0 hsl(var(--h),85%,34%)}
 .snd-c0{--h:204}.snd-c1{--h:272}.snd-c2{--h:322}.snd-c3{--h:120}.snd-c4{--h:36}.snd-c5{--h:306}.snd-c6{--h:187}.snd-c7{--h:238}.snd-c8{--h:58}.snd-c9{--h:160}.snd-c10{--h:264}.snd-c11{--h:128}.snd-c12{--h:338}
 .cat-c0{--h:0}.cat-c1{--h:17}.cat-c2{--h:34}.cat-c3{--h:51}.cat-c4{--h:68}.cat-c5{--h:85}.cat-c6{--h:102}.cat-c7{--h:119}.cat-c8{--h:136}.cat-c9{--h:153}.cat-c10{--h:170}.cat-c11{--h:187}.cat-c12{--h:204}.cat-c13{--h:221}.cat-c14{--h:238}.cat-c15{--h:255}.cat-c16{--h:272}.cat-c17{--h:289}.cat-c18{--h:306}.cat-c19{--h:323}.cat-c20{--h:340}
-nav button.category-btn,.category-cards-title{background:linear-gradient(hsl(var(--h),85%,55%),hsl(var(--h),85%,42%));box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
+nav button.category-btn,.category-cards-title{background:linear-gradient(hsl(var(--h),85%,38%),hsl(var(--h),85%,30%));box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
 .tile{--h:48;background:linear-gradient(hsl(var(--h),95%,88%),hsl(var(--h),95%,74%))}
 .tile-c0{--h:0}.tile-c1{--h:138}.tile-c2{--h:275}.tile-c3{--h:53}.tile-c4{--h:190}.tile-c5{--h:328}.tile-c6{--h:105}.tile-c7{--h:243}.tile-c8{--h:20}.tile-c9{--h:158}.tile-c10{--h:295}.tile-c11{--h:73}.tile-c12{--h:210}.tile-c13{--h:348}.tile-c14{--h:125}.tile-c15{--h:263}.tile-c16{--h:40}.tile-c17{--h:178}.tile-c18{--h:315}.tile-c19{--h:93}.tile-c20{--h:230}.tile-c21{--h:8}.tile-c22{--h:145}.tile-c23{--h:283}.tile-c24{--h:60}.tile-c25{--h:198}.tile-c26{--h:335}.tile-c27{--h:113}.tile-c28{--h:250}.tile-c29{--h:28}.tile-c30{--h:165}.tile-c31{--h:303}.tile-c32{--h:80}.tile-c33{--h:218}.tile-c34{--h:355}.tile-c35{--h:133}.tile-c36{--h:270}.tile-c37{--h:48}
 .match-card{--h:45;background:linear-gradient(hsl(var(--h),95%,95%),hsl(var(--h),95%,85%));border-color:hsl(var(--h),85%,55%)}
@@ -279,8 +279,8 @@ nav button.category-btn,.category-cards-title{background:linear-gradient(hsl(var
 .puzzle-tile{background:hsl(var(--h),90%,90%);border-color:hsl(var(--h),75%,45%)}
 .tracing-tab{--h:262;background:linear-gradient(hsl(var(--h),90%,94%),hsl(var(--h),90%,84%));border-color:hsl(var(--h),80%,58%);color:hsl(var(--h),80%,30%)}
 #tracingLetters{--h:262}#tracingNumbers{--h:174}
-.tracing-tab.active{background:linear-gradient(hsl(var(--h),85%,58%),hsl(var(--h),85%,42%));color:#fff;border-color:hsl(var(--h),85%,30%);outline:3px solid hsl(var(--h),95%,78%)}
-#matchingNext,#differentNext,#tracingClear,#tracingNext,#colouringClear,#colouringNext,#memoryNext,#puzzleNext,#rhymeListen,#rhymeNext,#storyListen,#storyNext,#backupExport,#backupImportBtn,#installBtn,#popupClose{--h:24;background:linear-gradient(hsl(var(--h),85%,58%),hsl(var(--h),85%,42%));color:#fff;border:3px solid hsl(var(--h),85%,32%);box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
+.tracing-tab.active{background:linear-gradient(hsl(var(--h),85%,38%),hsl(var(--h),85%,30%));color:#fff;border-color:hsl(var(--h),85%,30%);outline:3px solid hsl(var(--h),95%,78%)}
+#matchingNext,#differentNext,#tracingClear,#tracingNext,#colouringClear,#colouringNext,#memoryNext,#puzzleNext,#rhymeListen,#rhymeNext,#storyListen,#storyNext,#backupExport,#backupImportBtn,#installBtn,#popupClose{--h:24;background:linear-gradient(hsl(var(--h),85%,38%),hsl(var(--h),85%,30%));color:#fff;border:3px solid hsl(var(--h),85%,32%);box-shadow:0 5px 0 hsl(var(--h),85%,30%)}
 #matchingNext{--h:18}#differentNext{--h:174}#tracingClear{--h:210}#tracingNext{--h:262}#colouringClear{--h:330}#colouringNext{--h:142}#memoryNext{--h:96}#puzzleNext{--h:36}#rhymeListen{--h:288}#rhymeNext{--h:199}#storyListen{--h:160}#storyNext{--h:24}#backupExport{--h:222}#backupImportBtn{--h:58}#installBtn{--h:152}#popupClose{--h:340}
 
 /* Parent trust line + RTL numeral isolation (Top5, 2026-12-23). */
@@ -309,3 +309,6 @@ img.photo{aspect-ratio:1/1;object-fit:cover;background:#ede9fe}
  #photoPopup{animation:none!important;transition:none!important}
 }
 @media(max-width:520px){.tile svg.photo-fallback{width:104px;height:104px}}
+
+.ecosystem-slogan{box-sizing:border-box;width:100%;max-width:980px;margin:0 auto;padding:1rem 1rem .25rem;text-align:center;overflow-wrap:break-word}
+.score-footer{box-sizing:border-box;width:100%;text-align:center}

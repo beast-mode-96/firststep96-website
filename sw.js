@@ -1,13 +1,13 @@
 "use strict";
-const CACHE_NAME = "firststep96-v69";
+const CACHE_NAME = "firststep96-v70";
 const PACK_CACHE="firststep96-packs-v65";
 // Click-only packs (Sultan, 2026-12-22): initial load precaches only
 // the small shell. No photo and no audio is precached. A photo/audio
 // pack file is downloaded the first time its category/item is
 // pressed, runtime-cached by the fetch handler below, and then
 // plays offline. Shell pages stay network-first so updates show.
-const CACHE_FILES = ["./", "index.html", "theme.min.css?v=68",
-  "privacy-guard.js?v=69","app.js?v=69", "manifest.webmanifest", "icon.svg", "icon-192.png"];
+const CACHE_FILES = ["./", "index.html", "theme.min.css?v=70",
+  "privacy-guard.js?v=69","app.js?v=70", "manifest.webmanifest", "icon.svg", "icon-192.png"];
 
 self.addEventListener("install", (event) => {
   // Atomic shell precache (DeepSeek must-fix, 2026-12-23): addAll is
