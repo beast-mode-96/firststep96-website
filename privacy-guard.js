@@ -16,8 +16,8 @@ function parseBackup(text){
  return null;}catch{return null;}
 }
 function makeBackup(lang,mode){if(!language(lang)||!age(mode))throw Error("Invalid preferences");return {app:"FirstStep96",version:2,lang,age:mode}}
-function audioData(value){return typeof value==="string"&&value.length<=8000000&&/^data:audio\/ogg;codecs=opus;base64,[A-Za-z0-9+/]+={0,2}$/.test(value)?value:""}
-function photoData(value){return typeof value==="string"&&value.length<=2000000&&/^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(value)?value:""}
+function audioData(value){return typeof value==="string"&&value.length<=8000000&&/^data:audio\/ogg;codecs=opus;base64,[A-Za-z0-9+/]+=*$/.test(value)&&value.length%4===0?value:""}
+function photoData(value){return typeof value==="string"&&value.length<=2000000&&/^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(value)&&value.length%4===0?value:""}
 function assetKey(value){return typeof value==="string"&&/^[a-z0-9][a-z0-9-]{0,100}$/.test(value)}
 function localVoice(voices,locale){const lang=String(locale).toLowerCase(),prefix=lang.split("-")[0];const local=voices.filter(v=>v.localService===true);return local.find(v=>String(v.lang).toLowerCase()===lang)||local.find(v=>String(v.lang).toLowerCase().split("-")[0]===prefix)||null}
 const api=Object.freeze({language,age,categoriesForAge,categoryAllowed,parseBackup,makeBackup,audioData,photoData,assetKey,localVoice});
