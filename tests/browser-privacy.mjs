@@ -7,7 +7,7 @@ const server=spawn("python3",["-m","http.server",String(port),"--bind","127.0.0.
 let browser;
 try {
   for(let i=0;i<100;i++){try{if((await fetch(base)).ok)break}catch{}await new Promise(r=>setTimeout(r,50))}
-  browser=await chromium.launch({headless:true});
+  browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
   const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true,serviceWorkers:"block"});
   const errors=[];page.on("pageerror",e=>errors.push(e.message));
   await page.route("**/*",r=>r.request().url().startsWith(base)||r.request().url().startsWith("blob:")?r.continue():r.abort());
