@@ -12,3 +12,17 @@ jobs:
           node-version: 22
       - run: node api/test_client.mjs
       - run: node --test api/msr-integration.test.mjs
+      - run: node --check app.js && node --check privacy-guard.js && node --check sw.js
+      - run: node --test tests/privacy.test.cjs
+  browser-privacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --package-lock=false playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser-privacy.mjs

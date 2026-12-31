@@ -1,12 +1,13 @@
 "use strict";
-const CACHE_NAME = "firststep96-v68";
+const CACHE_NAME = "firststep96-v69";
+const PACK_CACHE="firststep96-packs-v65";
 // Click-only packs (Sultan, 2026-12-22): initial load precaches only
 // the small shell. No photo and no audio is precached. A photo/audio
 // pack file is downloaded the first time its category/item is
 // pressed, runtime-cached by the fetch handler below, and then
 // plays offline. Shell pages stay network-first so updates show.
 const CACHE_FILES = ["./", "index.html", "theme.min.css?v=68",
-  "app.min.js?v=65", "manifest.webmanifest", "icon.svg", "icon-192.png"];
+  "privacy-guard.js?v=69","app.js?v=69", "manifest.webmanifest", "icon.svg", "icon-192.png"];
 
 self.addEventListener("install", (event) => {
   // Atomic shell precache (DeepSeek must-fix, 2026-12-23): addAll is
@@ -27,51 +28,43 @@ self.addEventListener("message", (event) => {
   if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting();
 });
 
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((names) => Promise.all(
-        names.filter((name) => name !== CACHE_NAME).map((name) => caches.delete(name))
-      ))
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
-  // Child safety: never intercept or cache cross-origin requests.
-  if (new URL(event.request.url).origin !== self.location.origin) return;
-  const url = new URL(event.request.url);
-  // Downloaded packs and ?v= versioned shell/art files never change
-  // for that version: cache-first, so a clicked photo/audio and the
-  // app itself replay offline with no network wait. A new version
-  // number in index.html is how updates arrive.
-  if (url.pathname.includes("/packs/") || url.searchParams.has("v")) {
-    event.respondWith(
-      caches.match(event.request).then((hit) => {
-        if (hit) return hit;
-        return fetch(event.request).then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        });
-      })
-    );
-    return;
+const SHELL_URLS = new Set(CACHE_FILES.map(path=>new URL(path,self.registration.scope).href));
+const base=new URL(self.registration.scope);
+function assetType(value){
+ const url=new URL(value);
+ if(url.origin!==base.origin||!url.pathname.startsWith(base.pathname))return null;
+ const rel=url.pathname.slice(base.pathname.length);
+ if((/^packs\/(?:photos\/[a-z0-9-]+|audio\/(?:en|ur|ar)\/[a-z0-9-]+)\.js$/.test(rel)||rel==="art.min.js")&&url.search==="?v=65")return "pack";
+ if(SHELL_URLS.has(url.href))return "shell";
+ if((rel===""||rel==="index.html")&&url.search&&[...url.searchParams.keys()].every(k=>k==="lang"||k==="category"))return "navigation";
+ if(/^(?:privacy|credits|learn\/[a-z0-9-]+)\.html$/.test(rel)&&!url.search)return "shell";
+ return null;
+}
+self.addEventListener("activate",event=>{
+ event.waitUntil((async()=>{
+  const names=await caches.keys(),pack=await caches.open(PACK_CACHE);
+  // Preserve only validated original versioned public packs; never copy
+  // arbitrary old API/personal responses or unrelated same-origin caches.
+  for(const name of names.filter(n=>/^firststep96-v\d+$/.test(n)&&n!==CACHE_NAME)){
+   const old=await caches.open(name);
+   for(const req of await old.keys()){if(assetType(req.url)==="pack"){const r=await old.match(req);if(r?.ok&&!r.redirected)await pack.put(req,r);}}
+   await caches.delete(name);
   }
-  // Shell: network-first so new data shows immediately when online;
-  // cache fallback keeps offline play after the first load.
-  event.respondWith(
-    fetch(event.request)
-      .then((response) => {
-        if (response.ok) {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-        }
-        return response;
-      })
-      .catch(() => caches.match(event.request, { ignoreSearch: true }))
-  );
+  await self.clients.claim();
+ })());
+});
+self.addEventListener("fetch",event=>{
+ const req=event.request;if(req.method!=="GET"||req.headers.has("Authorization")||req.headers.has("Range"))return;
+ const kind=assetType(req.url);if(!kind)return;
+ const cacheName=kind==="pack"?PACK_CACHE:CACHE_NAME;
+ event.respondWith((async()=>{
+  const cache=await caches.open(cacheName);
+  if(kind==="navigation"){try{return await fetch(req)}catch{return await cache.match(new URL("index.html",base).href)||Response.error()}}
+  if(kind==="pack"){const hit=await cache.match(req);if(hit)return hit;}
+  try{
+   const res=await fetch(req);
+   if(res.ok&&!res.redirected&&res.type!=="opaque")await cache.put(req,res.clone());
+   return res;
+  }catch{return await cache.match(req)||Response.error();}
+ })());
 });

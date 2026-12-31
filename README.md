@@ -52,3 +52,6 @@ Day 2 find different (done), Day 3 tracing (done), Day 4 colouring
 (done). Rhymes/stories are each
 language's own original material (Urdu for Urdu, Arabic for Arabic,
 English for English), never translated from another language.
+
+
+Security/privacy development: child age mode is enforced at the category runtime and deep links cannot change the selected age. Settings backups export exactly age and language, with explicit confirmation; media packs must be local data URIs and fallback speech must be a local OS voice. Cache only approved shell and public asset paths, preserving downloaded public packs across versions. The web current release uses versioned app.js directly with privacy-guard.js (the older minified artifact is not served by the updated index). Previously signed APKs are unchanged; rebuilding and real mobile testing remain pending. No MSR login imposed on child learning; no parent-sensitive data or action execution enabled.

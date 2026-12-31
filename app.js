@@ -1,5 +1,6 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
+const privacy=window.FirstStep96Privacy; if(!privacy)throw new Error("Privacy policy unavailable");
 // Reduced motion (DeepSeek must-fix, 2026-12-23): CSS stops
 // animation/transition; JS must also stop smooth scrolling and the
 // tile bounce, which CSS alone cannot reach.
@@ -451,7 +452,7 @@ const UI_STRINGS = {
   groups:{identification:"التعرّف — الأشياء",learning:"التعلّم",habitsSafety:"العادات والسلامة",goodHabits:"العادات الحسنة",staySafe:"ابقَ آمناً",animalsNature:"الحيوانات والطبيعة",foodGroup:"الطعام",bodyFamily:"الجسم والعائلة",homeThings:"البيت والأشياء",coloursShapes:"الألوان والأشكال",timeFeelings:"النهار والليل والمشاعر",wordsNumbers:"الكلمات والعدّ",lettersGroup:"الحروف"},catsLabel:"المجموعات",cats:{animals:"الحيوانات",fruits:"الفواكه",vegetables:"الخضروات",food:"الطعام",colours:"الألوان",shapes:"الأشكال",body:"الجسم",family:"العائلة",home:"البيت",clothes:"الملابس",transport:"المواصلات",weather:"الطقس",dayNight:"النهار والليل",feelings:"المشاعر",habits:"العادات",safety:"السلامة",opposites:"الأضداد",counting:"العد",abc:"الحروف الإنجليزية",urdu:"الحروف الأردية",arabic:"الحروف العربية"},
   match:{title:"لعبة المطابقة",prompt:"ابحث عن الصورة نفسها!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},diff:{title:"ابحث عن المختلفة",prompt:"ثلاث صور متشابهة. المس الصورة المختلفة!",next:"التالي",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},trace:{title:"تتبّع الحرف أو العدد",prompt:"ارسم فوق الحرف أو العدد المنقّط بإصبعك!",clear:"امسح",next:"التالي",letters:"الحروف",numbers:"الأعداد"},colour:{title:"التلوين",prompt:"اختر لوناً ثم المس جزءاً من الصورة!",clear:"امسح",next:"الصورة التالية"},memory:{title:"لعبة الذاكرة",prompt:"المس بطاقتين. ابحث عن الزوج نفسه!",next:"لعبة جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},puzzle:{title:"الأحجية",prompt:"المس الأشكال بهذا الترتيب:",next:"أحجية جديدة",tryAgain:"حاول مرة أخرى، أنت تستطيع!"},rhymes:{title:"الأناشيد",listen:"استمع",next:"النشيد التالي"},stories:{title:"قصص أخلاقية",listen:"استمع",next:"القصة التالية",moral:"العبرة: "},parent:{title:"للأهل",trust:"لا إعلانات \u00b7 لا مشتريات \u00b7 لا حاجة لحساب \u00b7 الصور والأصوات المفتوحة تعمل دون إنترنت",update:"التحديث جاهز. اضغط للتحديث.",privacy:"الخصوصية وسلامة الأطفال",text:"احفظ ملف نسخة احتياطية وضعه في Google Drive الخاص بك.",exportBtn:"احفظ ملف النسخة الاحتياطية لـ Google Drive",importBtn:"استعد ملف النسخة الاحتياطية",exported:"حُفظ ملف النسخة الاحتياطية. ضعه في Google Drive الخاص بك.",restored:"استُعيدت النسخة الاحتياطية.",badFile:"هذا الملف ليس نسخة احتياطية من FirstStep96."}}
 };
-function uiLang() { return UI_STRINGS[$("language").value] ? $("language").value : "en"; }
+function uiLang() { return privacy.language($("language").value) || "en"; }
 function syncChoiceButtons() {
   const t = UI_STRINGS[uiLang()];
   document.querySelectorAll(".age-btn").forEach((b) => {
@@ -506,8 +507,8 @@ function applyLanguage() {
 function restoreSettings() {
   try {
     const urlLang = new URLSearchParams(location.search).get("lang");
-    const lang = (urlLang && UI_STRINGS[urlLang]) ? urlLang : localStorage.getItem("firststep96-lang");
-    if (lang && UI_STRINGS[lang]) $("language").value = lang;
+    const lang = privacy.language(urlLang) ? urlLang : localStorage.getItem("firststep96-lang");
+    if (privacy.language(lang)) $("language").value = lang;
     let age = localStorage.getItem("firststep96-age");
     if (age === "1-2") age = "2-3";
     if (age === "3-4" || age === "4-5") age = "3-5";
@@ -516,8 +517,8 @@ function restoreSettings() {
 }
 function saveSettings() {
   try {
-    localStorage.setItem("firststep96-lang", $("language").value);
-    localStorage.setItem("firststep96-age", $("ageMode").value);
+    localStorage.setItem("firststep96-lang", uiLang());
+    localStorage.setItem("firststep96-age", privacy.age($("ageMode").value)||"2-3");
   } catch (e) { /* ignore */ }
 }
 
@@ -527,11 +528,7 @@ function loadVoices() {
   phoneVoices = speechSynthesis.getVoices() || [];
   updateVoiceNote();
 }
-function pickVoice(lang) {
-  const prefix = langs[lang].split("-")[0];
-  return phoneVoices.find((v) => (v.lang || "").toLowerCase() === langs[lang].toLowerCase()) ||
-    phoneVoices.find((v) => (v.lang || "").toLowerCase().startsWith(prefix)) || null;
-}
+function pickVoice(lang) { return privacy.localVoice(phoneVoices,langs[lang]); }
 function updateVoiceNote() {
   const note = $("voiceNote");
   if (!note) return;
@@ -544,10 +541,11 @@ function speakText(text, lang) {
   if (currentAudio) currentAudio.pause();
   if (!("speechSynthesis" in window)) return;
   loadVoices();
+  const voice = pickVoice(lang);
+  if (!voice) { const note=$("voiceNote");if(note){note.hidden=false;note.textContent=UI_STRINGS[lang].voiceNote;} return; }
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = langs[lang];
-  const voice = pickVoice(lang);
-  if (voice) utterance.voice = voice;
+  utterance.voice = voice;
   utterance.rate = 0.85;
   speechSynthesis.cancel();
   speechSynthesis.speak(utterance);
@@ -574,14 +572,15 @@ function audioKey(category, name) {
   return slug(category) + "-" + slug(name);
 }
 function loadAudioClip(key, lang) {
+  if(!privacy.language(lang)||!privacy.assetKey(key))return Promise.resolve(null);
   const id = lang + "/" + key;
   const clips = window.FIRSTSTEP_AUDIO_CLIPS || {};
-  if (clips[id]) return Promise.resolve(clips[id]);
+  if (privacy.audioData(clips[id])) return Promise.resolve(privacy.audioData(clips[id]));
   if (audioClipLoads[id]) return audioClipLoads[id];
   audioClipLoads[id] = new Promise((resolve) => {
     const script = document.createElement("script");
     script.src = "packs/audio/" + lang + "/" + key + ".js?v=65";
-    script.onload = () => resolve((window.FIRSTSTEP_AUDIO_CLIPS || {})[id] || null);
+    script.onload = () => resolve(privacy.audioData((window.FIRSTSTEP_AUDIO_CLIPS || {})[id]) || null);
     script.onerror = () => { delete audioClipLoads[id]; script.remove(); resolve(null); };
     document.head.appendChild(script);
   });
@@ -616,6 +615,7 @@ async function playAudioKey(key, lang, seq) {
   });
 }
 function speakItem(category, name, sound) {
+  if(!categoryAllowed(category))return;
   // Sultan lock: click speaks ONLY the localized name. No animal sound
   // (no Meow/Woof/Roar), no praise spoken, no English fallback pretending.
   const selected = $("language").value;
@@ -632,7 +632,7 @@ function speakItem(category, name, sound) {
 }
 function speakWithPhoneVoice(category, name, lang, local, seq) {
   loadVoices();
-  if (lang !== "en" && !pickVoice(lang)) {
+  if (!pickVoice(lang)) {
     // Voices may still be loading (voiceschanged). Retry once, then show
     // the note and stay silent instead of speaking English.
     setTimeout(() => {
@@ -671,7 +671,7 @@ function photoSrc(category, name) {
   const data = window.FIRSTSTEP_PHOTO_DATA || {};
   // Downloaded pack file first. The bundled photos/ file only exists
   // in the local/Android bundle (file:), never on the website.
-  return data[file] ||
+  return privacy.photoData(data[file]) ||
     (location.protocol === "file:" ? "photos/" + file : "");
 }
 function loadPhoto(category, name) {
@@ -681,12 +681,12 @@ function loadPhoto(category, name) {
     return Promise.resolve(photoSrc(category, name));
   const file = photoFile(category, name);
   const data = window.FIRSTSTEP_PHOTO_DATA || {};
-  if (data[file]) return Promise.resolve(data[file]);
+  if (privacy.photoData(data[file])) return Promise.resolve(privacy.photoData(data[file]));
   if (photoLoads[file]) return photoLoads[file];
   photoLoads[file] = new Promise((resolve) => {
     const script = document.createElement("script");
     script.src = "packs/photos/" + file.replace(/\.webp$/, ".js") + "?v=65";
-    script.onload = () => resolve((window.FIRSTSTEP_PHOTO_DATA || {})[file] || "");
+    script.onload = () => resolve(privacy.photoData((window.FIRSTSTEP_PHOTO_DATA || {})[file]));
     script.onerror = () => { delete photoLoads[file]; script.remove(); resolve(""); };
     document.head.appendChild(script);
   });
@@ -785,8 +785,10 @@ const AGE_PLAN = {
  "2-3": { cats: CATEGORY_GROUPS[0].cats.slice(), limit:12 },
  "3-5": { cats:null, limit:999, counting:20 }
 };
-function agePlan() { return AGE_PLAN[$("ageMode").value] || AGE_PLAN["3-5"]; }
+function agePlan() { return AGE_PLAN[privacy.age($("ageMode").value)||"2-3"]; }
+function categoryAllowed(category){return privacy.categoryAllowed(privacy.age($("ageMode").value)||"2-3",category);}
 function ageItems(category) {
+  if(!categoryAllowed(category))return [];
   const plan = agePlan();
   const items = data[category] || [];
   const limit = category === "counting" && plan.counting ? plan.counting : plan.limit;
@@ -833,6 +835,7 @@ function makeTile(category, name, pic, sound, index) {
   setPicture(button, category, name, pic, fillLabel, index === 0);
   lazyPhotoInto(button, category, name, pic, fillLabel);
   button.addEventListener("click", () => {
+    if(!categoryAllowed(category))return;
     celebrate(button);
     openPopup(category, name, pic, labelText);
     speakItem(category, name, sound);
@@ -843,7 +846,7 @@ function renderCategoryCards() {
   // Cards only for the pressed category, under its buttons inside the
   // same group box. No category pressed = no cards anywhere.
   document.querySelectorAll("#categories .category-cards-panel").forEach((panel) => {
-    const show = !!activeCategory &&
+    const show = !!activeCategory && categoryAllowed(activeCategory) &&
       panel.dataset.cardsForSubgroup === CATEGORY_SUBGROUP[activeCategory];
     panel.innerHTML = "";
     panel.hidden = !show;
@@ -908,6 +911,7 @@ function toggleSubgroup(id) {
     section.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
 }
 function toggleCategory(category) {
+  if(!categoryAllowed(category))return;
   stopAudio();
   // Pressed button: strong colouring + its cards open underneath.
   // Another button switches cards; same button again closes them.
@@ -1443,14 +1447,14 @@ function applyActivitiesVisibility() {
 // account and uploads nothing. The parent saves this file and
 // keeps it in Drive; restoring reads the same file back.
 function exportBackup() {
-  const data = { app: "FirstStep96", version: 1,
-    lang: $("language").value, age: $("ageMode").value,
-    savedAt: new Date().toISOString() };
+  if(!window.confirm(({en:"Save only age and language preferences? No child details or progress will be included.",ur:"صرف عمر اور زبان کی ترتیبات محفوظ کریں؟ بچے کی معلومات یا پیش رفت شامل نہیں ہوگی۔",ar:"هل تحفظ إعدادات العمر واللغة فقط؟ لن يتم تضمين بيانات الطفل أو تقدمه."})[uiLang()]))return;
+  const data = privacy.makeBackup(uiLang(),privacy.age($("ageMode").value)||"2-3");
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
   link.download = "firststep96-backup.json";
   document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
   const t = UI_STRINGS[uiLang()].parent;
   if ($("backupStatus") && t) $("backupStatus").textContent = t.exported;
 }
@@ -1458,13 +1462,14 @@ function importBackup(file) {
   const t = UI_STRINGS[uiLang()].parent;
   const done = (ok) => { if ($("backupStatus") && t)
     $("backupStatus").textContent = ok ? t.restored : t.badFile; };
-  if (!file || !file.text || file.size > 102400) { done(false); return; }
+  if (!file || !file.text || file.size > 4096) { done(false); return; }
   file.text().then((text) => {
     try {
-      const data = JSON.parse(text);
-      if (data.app !== "FirstStep96" || !UI_STRINGS[data.lang] || !["2-3","3-5"].includes(data.age)) { done(false); return; }
-      if (UI_STRINGS[data.lang]) $("language").value = data.lang;
-      if (["2-3","3-5"].includes(data.age)) $("ageMode").value = data.age;
+      const data = privacy.parseBackup(text);
+      if(!data){done(false);return;}
+      if(!window.confirm(({en:"Restore age and language preferences from this local file?",ur:"اس مقامی فائل سے عمر اور زبان کی ترتیبات واپس لائیں؟",ar:"هل تستعيد إعدادات العمر واللغة من هذا الملف المحلي؟"})[uiLang()]))return;
+      stopAudio(); $("language").value = data.lang;
+      $("ageMode").value = data.age;
       saveSettings(); applyLanguage(); applyAge(); done(true);
     } catch (e) { done(false); }
   }).catch(() => done(false));
@@ -1473,6 +1478,7 @@ function importBackup(file) {
 let popupReturnFocus = null;
 let popupSeq = 0;
 function openPopup(category, name, pic, label) {
+  if(!categoryAllowed(category))return;
   // One popup only: reopening replaces its content in the same
   // <dialog> (showModal is guarded by popup.open below), and the
   // token stops a late photo from an earlier tap painting over it.
@@ -1689,28 +1695,23 @@ applyAge();
 loadVoices();
 // SEO category pages link here with ?category=<id>: open that
 // category directly. Age 2-3 stays identification only, so a
-// learning/habits category shows age 3-5 for this visit only.
+// learning/habits deep link never changes the selected age mode.
 // Sultan 2026-12-22: refresh must never shift the saved age, so
-// the deep link does NOT save the forced age and the category
+// the deep link does NOT force an age change and the category
 // parameter is removed from the address bar once handled.
 try {
   const params = new URLSearchParams(location.search);
   const wanted = params.get("category");
-  if (wanted && ALL_CATEGORIES.includes(wanted)) {
-    if ($("ageMode").value === "2-3" &&
-        !CATEGORY_GROUPS[0].cats.includes(wanted)) {
-      $("ageMode").value = "3-5";
-      applyAge(); syncChoiceButtons();
-    }
+  if (wanted) {
     params.delete("category");
     const clean = location.pathname +
       (params.toString() ? "?" + params.toString() : "") + location.hash;
     if (window.history && history.replaceState)
       history.replaceState(null, "", clean);
-    openSubgroup = CATEGORY_SUBGROUP[wanted];
+    if(categoryAllowed(wanted)){openSubgroup = CATEGORY_SUBGROUP[wanted];
     activeCategory = wanted;
     refreshCategories();
-    ensureArt().then((ok) => { if (ok) refreshCategories(); });
+    ensureArt().then((ok) => { if (ok) refreshCategories(); });}
   }
 } catch (e) { /* deep link is optional; app opens normally */ }
 
